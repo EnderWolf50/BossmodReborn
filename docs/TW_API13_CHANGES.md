@@ -2,11 +2,11 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/FFXIV-CombatReborn/BossmodReborn> (remote `origin`, default branch `main`). The local `main` branch tracks it.
+- Upstream: <https://github.com/FFXIV-CombatReborn/BossmodReborn> (remote `upstream`, default branch `main`). The fork is remote `origin`. The local `main` branch tracks `upstream/main`.
 - Base: `5f4602bc660770d206b8043f3e3101b2879f047b`, tag `7.3.5.0`, committed 2025-10-07. It pins submodule `FFXIVClientStructs` at `e279b05e9a6d3a0eff85e7bcaec0fe523358afba`.
-- The base is deliberately earlier than upstream's last API 13 revision. That revision is tag `7.3.8.4` (`eac2da11f567fa3163747090ff4ff24dbd2d350b`, 2025-12-16). `git log 5f4602b..origin/main -G'DalamudApiLevel' -- manifest.json` first finds `067b063ed` "Update manifest.json" (2025-12-18, tag `7.4.0.0`), which sets `DalamudApiLevel` to 14.
+- The base is deliberately earlier than upstream's last API 13 revision. That revision is tag `7.3.8.4` (`eac2da11f567fa3163747090ff4ff24dbd2d350b`, 2025-12-16). `git log 5f4602b..upstream/main -G'DalamudApiLevel' -- manifest.json` first finds `067b063ed` "Update manifest.json" (2025-12-18, tag `7.4.0.0`), which sets `DalamudApiLevel` to 14.
 - Why the base is earlier: `7.3.8.4` loads a mandatory `InventoryAck` hook from `WorldStateGameSync`. On the Taiwan client, Dalamud could not find its hard-coded signature, which aborted `WorldStateGameSync` and then the plugin constructor. `7.3.5.0` predates the hook and still has `DalamudApiLevel` 13, `net9.0-windows`, and `DalamudPackager` 13.1.0.
-- Compared against: `cycleapple/RotationSolverReborn` branch `api13-tw`, a Taiwan fork confirmed working in game. It is based on the official `7.3.5.0` game-version line and pins historical versions and dependencies instead of adding Taiwan-specific signatures. This branch follows the same version line.
+- Compared against: no other remote in this checkout. cycleapple's Traditional Chinese fork, `cycleapple/BossmodReborn` branch `api13-tw` (tip `b838d4c`, "Release Bossmod Reborn 7.3.8.8", 2026-08-18), is on the `7.3.8` line. It contains upstream `75f9a96` ("track inventory", the `InventoryAck` hook) and adds its own Taiwan fixes for that hook, `8cd49a6` ("Fix InventoryAck hook for Taiwan 7.3") and `84af3eb` ("Poll inventory safely on Taiwan 7.3"). This branch takes neither and stays on `7.3.5.0`.
 
 ## Changes
 
@@ -43,7 +43,7 @@ Earlier mechanical checks, not repeated for this build:
 
 ## Runtime verification
 
-Confirmed in game: `7.3.8.4` failed in the plugin constructor on the missing `InventoryAck` signature (date not recorded). The ffxiv_bossmod record describes the BossModReborn `7.3.5.0` line as previously runtime-validated on the Taiwan client. This record has no date or details for that check.
+Confirmed in game: `7.3.8.4` failed in the plugin constructor on the missing `InventoryAck` signature (date not recorded). No in-game check of `7.3.5.0` is recorded.
 
 Pending after each build:
 
