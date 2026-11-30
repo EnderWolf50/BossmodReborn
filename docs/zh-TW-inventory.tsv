@@ -4111,7 +4111,7 @@ a7009000b8	BossMod/Config/ColorConfig.cs	109	translate	P1	Cardinal: South	South=
 07cefd24d1	BossMod/Config/ColorConfig.cs	112	translate	P1	Cardinal: West	West=西#Addon:12296:0	方位：西	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 bc237df4a9	BossMod/Config/ColorConfig.cs	115	translate	P1	Positional colors	positional=身位#glossary	身位顏色	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 2dbbd61861	BossMod/Config/ColorConfig.cs	118	translate	P1	Planner: background		規劃器：背景	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-5c22ee11f1	BossMod/Config/ColorConfig.cs	121	translate	P1	Planner: background highlight		規劃器：背景醒目提示	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+5c22ee11f1	BossMod/Config/ColorConfig.cs	121	translate	P1	Planner: background highlight		規劃器：背景標示	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 42a77cbe35	BossMod/Config/ColorConfig.cs	124	translate	P1	Planner: cooldown		規劃器：冷卻	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 5f1e7a06d5	BossMod/Config/ColorConfig.cs	127	translate	P1	Planner: fallback color for options		規劃器：選項的備用顏色	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 1b361dc50c	BossMod/Config/ColorConfig.cs	130	translate	P1	Planner: effect		規劃器：效果	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
