@@ -22,7 +22,7 @@ public static class UIMisc
             }
         }
         using var disable = ImRaii.Disabled(isDisabled);
-        var res = ImGui.Button(label, new(width, default));
+        var res = ImGui.Button(Loc.T(label), new(width, default));
         if (isDisabled && ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled))
         {
             using var tooltip = ImRaii.Tooltip();
@@ -31,7 +31,7 @@ public static class UIMisc
                 ref readonly var d = ref disabled[i];
                 if (d.disabled)
                 {
-                    ImGui.TextUnformatted(d.reason);
+                    ImGui.TextUnformatted(Loc.T(d.reason));
                 }
             }
         }
@@ -112,7 +112,7 @@ public static class UIMisc
         {
             using var tooltip = ImRaii.Tooltip();
             using var wrap = ImRaii.TextWrapPos(ImGui.GetFontSize() * 35f);
-            ImGui.TextUnformatted(helpText());
+            ImGui.TextUnformatted(Loc.T(helpText()));
         }
     }
     public static void HelpMarker(string helpText, FontAwesomeIcon icon = FontAwesomeIcon.InfoCircle) => HelpMarker(() => helpText, icon);

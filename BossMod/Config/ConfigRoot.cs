@@ -93,8 +93,8 @@ public sealed class ConfigRoot
         List<string> result = [];
         if (args.Length == 0)
         {
-            result.Add("Usage: /bmr cfg <config-type> <field> <value>");
-            result.Add("Both config-type and field can be shortened. Valid config-types:");
+            result.Add(Loc.T("Usage: /bmr cfg <config-type> <field> <value>"));
+            result.Add(Loc.T("Both config-type and field can be shortened. Valid config-types:"));
             foreach (var t in _nodes.Keys)
                 result.Add($"- {t.Name}");
         }
@@ -106,20 +106,20 @@ public sealed class ConfigRoot
                     matchingNodes.Add(n);
             if (matchingNodes.Count == 0)
             {
-                result.Add("Config type not found. Valid types:");
+                result.Add(Loc.T("Config type not found. Valid types:"));
                 foreach (var t in _nodes.Keys)
                     result.Add($"- {t.Name}");
             }
             else if (matchingNodes.Count > 1)
             {
-                result.Add("Ambiguous config type, pass longer pattern. Matches:");
+                result.Add(Loc.T("Ambiguous config type, pass longer pattern. Matches:"));
                 foreach (var n in matchingNodes)
                     result.Add($"- {n.GetType().Name}");
             }
             else if (args.Length == 1)
             {
-                result.Add("Usage: /bmr cfg <config-type> <field> <value>");
-                result.Add($"Valid fields for {matchingNodes[0].GetType().Name}:");
+                result.Add(Loc.T("Usage: /bmr cfg <config-type> <field> <value>"));
+                result.Add(Loc.F("Valid fields for {0}:", matchingNodes[0].GetType().Name));
                 foreach (var f in matchingNodes[0].GetType().GetFields().Where(f => f.GetCustomAttribute<PropertyDisplayAttribute>() != null))
                     result.Add($"- {f.Name}");
             }
@@ -131,13 +131,13 @@ public sealed class ConfigRoot
                         matchingFields.Add(f);
                 if (matchingFields.Count == 0)
                 {
-                    result.Add($"Field not found {args[1]}, Valid fields:");
+                    result.Add(Loc.F("Field not found {0}, Valid fields:", args[1]));
                     foreach (var f in matchingNodes[0].GetType().GetFields().Where(f => f.GetCustomAttribute<PropertyDisplayAttribute>() != null))
                         result.Add($"- {f.Name}");
                 }
                 else if (matchingFields.Count > 1)
                 {
-                    result.Add("Ambiguous field name, pass longer pattern. Matches:");
+                    result.Add(Loc.T("Ambiguous field name, pass longer pattern. Matches:"));
                     foreach (var f in matchingFields)
                         result.Add($"- {f.Name}");
                 }
@@ -151,13 +151,13 @@ public sealed class ConfigRoot
                     try
                     {
                         if (args.Length == 2)
-                            result.Add(matchingFields[0].GetValue(matchingNodes[0])?.ToString() ?? $"Failed to get value of '{args[2]}'");
+                            result.Add(matchingFields[0].GetValue(matchingNodes[0])?.ToString() ?? Loc.F("Failed to get value of '{0}'", args[2]));
                         else
                         {
                             var val = FromConsoleString(args[2], matchingFields[0].FieldType);
                             if (val == null)
                             {
-                                result.Add($"Failed to convert '{args[2]}' to {matchingFields[0].FieldType}");
+                                result.Add(Loc.F("Failed to convert '{0}' to {1}", args[2], matchingFields[0].FieldType));
                             }
                             else
                             {
@@ -170,9 +170,9 @@ public sealed class ConfigRoot
                     catch (Exception e)
                     {
                         if (args.Length == 2)
-                            result.Add($"Failed to get value of {matchingNodes[0].GetType().Name}.{matchingFields[0].Name} : {e}");
+                            result.Add(Loc.F("Failed to get value of {0}.{1} : {2}", matchingNodes[0].GetType().Name, matchingFields[0].Name, e));
                         else
-                            result.Add($"Failed to set {matchingNodes[0].GetType().Name}.{matchingFields[0].Name} to {args[2]}: {e}");
+                            result.Add(Loc.F("Failed to set {0}.{1} to {2}: {3}", matchingNodes[0].GetType().Name, matchingFields[0].Name, args[2], e));
                     }
                 }
             }

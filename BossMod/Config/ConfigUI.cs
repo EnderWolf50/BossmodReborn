@@ -95,12 +95,12 @@ public sealed class ConfigUI : IDisposable
     private void DrawSettings()
     {
         ImGui.SetNextItemWidth(300);
-        if (ImGui.InputTextEx("", "Search for a setting...", ref _searchText))
+        if (ImGui.InputTextEx("", Loc.T("Search for a setting..."), ref _searchText))
             FilterNodes();
 
         ImGui.SameLine();
         using (ImRaii.Disabled(_searchText.Length == 0))
-            if (ImGui.Button("Clear"))
+            if (ImGui.Button(Loc.T("Clear")))
             {
                 _searchText = "";
                 FilterNodes();
@@ -166,30 +166,30 @@ public sealed class ConfigUI : IDisposable
 
     private static void DrawAvailableCommands()
     {
-        ImGui.Text("Available Commands:");
+        ImGui.Text(Loc.T("Available Commands:"));
         ImGui.Separator();
-        ImGui.Text("AI:");
+        ImGui.Text(Loc.T("AI:"));
         ImGui.Separator();
         for (var i = 0; i < 28; ++i)
         {
             ref readonly var text = ref _availableAICommands[i];
-            ImGui.Text($"/bmrai {text.Item1}: {text.Item2}");
+            ImGui.Text(Loc.F("/bmrai {0}: {1}", text.Item1, Loc.T(text.Item2)));
         }
         ImGui.Separator();
-        ImGui.Text("Autorotation commands:");
+        ImGui.Text(Loc.T("Autorotation commands:"));
         ImGui.Separator();
         for (var i = 0; i < 6; ++i)
         {
             ref readonly var text = ref _autorotationCommands[i];
-            ImGui.Text($"/bmr {text.Item1}: {text.Item2}");
+            ImGui.Text(Loc.F("/bmr {0}: {1}", text.Item1, Loc.T(text.Item2)));
         }
         ImGui.Separator();
-        ImGui.Text("Other commands:");
+        ImGui.Text(Loc.T("Other commands:"));
         ImGui.Separator();
         for (var i = 0; i < 7; ++i)
         {
             ref readonly var text = ref _availableOtherCommands[i];
-            ImGui.Text($"/bmr {text.Item1}: {text.Item2}");
+            ImGui.Text(Loc.F("/bmr {0}: {1}", text.Item1, Loc.T(text.Item2)));
         }
     }
 
@@ -216,7 +216,7 @@ public sealed class ConfigUI : IDisposable
 
     private void WalkNodesInternal(UINode node, List<string> path, List<List<string>> results)
     {
-        if (Utils.TextMatch(node.Name, _searchText) || TagsMatch(node.Tags))
+        if (Utils.TextMatch(Loc.T(node.Name), _searchText) || TagsMatch(node.Tags))
         {
             var matchPath = new List<string>(path) { node.Name, "*" };
             results.Add(matchPath);
@@ -225,7 +225,7 @@ public sealed class ConfigUI : IDisposable
 
         foreach (var (_, props) in GetFieldAttributes(node.Node.GetType()))
         {
-            if (Utils.TextMatch(props.Label, _searchText) || TagsMatch(props.Tags))
+            if (Utils.TextMatch(Loc.T(props.Label), _searchText) || TagsMatch(props.Tags))
             {
                 var matchPath = new List<string>(path) { node.Name, props.Label };
                 results.Add(matchPath);
@@ -280,7 +280,7 @@ public sealed class ConfigUI : IDisposable
                 continue;
 
             var value = field.GetValue(node);
-            if (DrawProperty(props.Label, props.Tooltip, node, field, value, root, tree, ws))
+            if (DrawProperty(Loc.T(props.Label), props.Tooltip, node, field, value, root, tree, ws))
             {
                 node.Modified.Fire();
             }
@@ -306,7 +306,7 @@ public sealed class ConfigUI : IDisposable
 
     private void DrawNodes(List<UINode> nodes)
     {
-        foreach (var n in _tree.Nodes(nodes.Where(n => MatchesFilter(n.Path)), n => new(n.Name)))
+        foreach (var n in _tree.Nodes(nodes.Where(n => MatchesFilter(n.Path)), n => new(Loc.T(n.Name))))
         {
             DrawNode(n.Node, _root, _tree, _ws, props => MatchesFilter([.. n.Path, props.Label]));
             DrawNodes(n.Children);
@@ -513,7 +513,7 @@ public sealed class ConfigUI : IDisposable
             foreach (var n in group.Names)
                 ImGui.TableSetupColumn(n);
             ImGui.TableSetupColumn("----");
-            ImGui.TableSetupColumn("Name");
+            ImGui.TableSetupColumn(Loc.T("Name"));
             ImGui.TableHeadersRow();
 
             var assignments = root.Get<PartyRolesConfig>().SlotsPerAssignment(ws.Party);

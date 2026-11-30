@@ -7,7 +7,7 @@ public sealed class ZoneModuleWindow : UIWindow
 {
     private readonly ZoneModuleManager _zmm;
 
-    public ZoneModuleWindow(ZoneModuleManager zmm) : base("Zone module###Zone module", false, new(400, 400))
+    public ZoneModuleWindow(ZoneModuleManager zmm) : base(Loc.T("Zone module###Zone module"), false, new(400, 400))
     {
         _zmm = zmm;
         RespectCloseHotkey = false;
@@ -20,7 +20,7 @@ public sealed class ZoneModuleWindow : UIWindow
         {
             var title = _zmm.ActiveModule!.WindowName();
             if (title.IsNullOrEmpty())
-                title = "Zone module###Zone module";
+                title = Loc.T("Zone module###Zone module");
             WindowName = title;
         }
     }

@@ -59,6 +59,7 @@ public sealed class Plugin : IDalamudPlugin
         InteropGenerator.Runtime.Resolver.GetInstance.Resolve();
 
         dalamud.Create<Service>();
+        Loc.Init(dalamud);
         Service.LogHandlerDebug = msg => Service.Logger.Debug(msg);
         Service.LogHandlerVerbose = msg => Service.Logger.Verbose(msg);
         Service.LuminaGameData = dataManager.GameData;
@@ -73,7 +74,7 @@ public sealed class Plugin : IDalamudPlugin
         Service.Config.Modified.Subscribe(() => Task.Run(() => Service.Config.SaveToFile(dalamud.ConfigFile)));
 
         CommandManager = commandManager;
-        CommandManager.AddHandler("/bmr", new CommandInfo(OnCommand) { HelpMessage = "Show boss mod settings UI" });
+        CommandManager.AddHandler("/bmr", new CommandInfo(OnCommand) { HelpMessage = Loc.T("Show boss mod settings UI") });
 
         ActionDefinitions.Instance.UnlockCheck = QuestUnlocked; // ensure action definitions are initialized and set unlock check functor (we don't really store the quest progress in clientstate, for now at least)
 
@@ -133,6 +134,7 @@ public sealed class Plugin : IDalamudPlugin
         ActionDefinitions.Instance.Dispose();
         CommandManager.RemoveHandler("/bmr");
         GarbageCollection();
+        Loc.Dispose();
     }
 
     private void OnCommand(string cmd, string args)
@@ -192,7 +194,7 @@ public sealed class Plugin : IDalamudPlugin
                     _wndReplay.StopRecording();
                     break;
                 default:
-                    Service.ChatGui.Print($"[BMR] Unknown replay command: {messageData[1]}");
+                    Service.ChatGui.Print(Loc.F("[BMR] Unknown replay command: {0}", messageData[1]));
                     break;
             }
         }
@@ -397,7 +399,7 @@ public sealed class Plugin : IDalamudPlugin
         }
         else
         {
-            Service.ChatGui.PrintError($"Failed to find preset '{presetName}'");
+            Service.ChatGui.PrintError(Loc.F("Failed to find preset '{0}'", presetName));
         }
     }
 

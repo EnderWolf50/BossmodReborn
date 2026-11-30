@@ -27,7 +27,7 @@ public sealed class UITabs
         for (var i = 0; i < count; ++i)
         {
             var t = _tabs[i];
-            using var tab = ImRaii.TabItem(t.Name, t.Name == _forceSelect ? ImGuiTabItemFlags.SetSelected : ImGuiTabItemFlags.None);
+            using var tab = ImRaii.TabItem(Loc.T(t.Name), t.Name == _forceSelect ? ImGuiTabItemFlags.SetSelected : ImGuiTabItemFlags.None);
             if (tab)
                 t.Tab();
         }

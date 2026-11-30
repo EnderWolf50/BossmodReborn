@@ -25,7 +25,7 @@ internal sealed class DTRProvider : IDisposable
         _ai = ai;
 
         _autorotationEntry.OnClick = _ => _wantOpenPopup = true;
-        _aiEntry.Tooltip = "Left Click => Toggle Enabled";
+        _aiEntry.Tooltip = Loc.T("Left Click => Toggle Enabled");
 
         _aiEntry.OnClick = _ =>
         {
@@ -45,12 +45,12 @@ internal sealed class DTRProvider : IDisposable
     public void Update()
     {
         _autorotationEntry.Shown = RotationModuleManager.Config.ShowDTR != AutorotationConfig.DtrStatus.None;
-        var (icon, name) = _mgr.Preset == null ? (BitmapFontIcon.SwordSheathed, "Idle") : _mgr.Preset == RotationModuleManager.ForceDisable ? (BitmapFontIcon.SwordSheathed, "Disabled") : (BitmapFontIcon.SwordUnsheathed, _mgr.Preset.Name);
+        var (icon, name) = _mgr.Preset == null ? (BitmapFontIcon.SwordSheathed, Loc.T("Idle")) : _mgr.Preset == RotationModuleManager.ForceDisable ? (BitmapFontIcon.SwordSheathed, Loc.T("Disabled")) : (BitmapFontIcon.SwordUnsheathed, _mgr.Preset.Name);
         Payload prefix = RotationModuleManager.Config.ShowDTR == AutorotationConfig.DtrStatus.TextOnly ? new TextPayload("bmr: ") : new IconPayload(icon);
         _autorotationEntry.Text = new SeString(prefix, new TextPayload(name));
 
         _aiEntry.Shown = _aiConfig.ShowDTR;
-        _aiEntry.Text = "AI: " + (_ai.Beh == null ? "Off" : "On");
+        _aiEntry.Text = Loc.T("AI: ") + (_ai.Beh == null ? Loc.T("Off") : Loc.T("On"));
 
         if (_wantOpenPopup && _mgr.Player != null)
         {

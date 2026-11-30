@@ -75,7 +75,7 @@ public sealed class UIPresetEditor
     {
         using (ImRaii.Disabled(_sourcePresetDefault))
         {
-            if (ImGui.InputText("Name", ref Preset.Name, 256))
+            if (ImGui.InputText(Loc.T("Name"), ref Preset.Name, 256))
             {
                 Modified = true;
                 NameConflict = CheckNameConflict();
@@ -85,9 +85,9 @@ public sealed class UIPresetEditor
         using var table = ImRaii.Table("preset_details", 3);
         if (!table)
             return;
-        ImGui.TableSetupColumn("Modules");
-        ImGui.TableSetupColumn("Strategies");
-        ImGui.TableSetupColumn("Details");
+        ImGui.TableSetupColumn(Loc.T("Modules"));
+        ImGui.TableSetupColumn(Loc.T("Strategies"));
+        ImGui.TableSetupColumn(Loc.T("Details"));
         ImGui.TableHeadersRow();
         ImGui.TableNextColumn();
         DrawModulesList();
@@ -160,10 +160,10 @@ public sealed class UIPresetEditor
 
         using var d = ImRaii.Disabled(_sourcePresetDefault);
 
-        if (ImGui.Button("Add##module", width))
+        if (ImGui.Button(Loc.T("Add##module"), width))
             ImGui.OpenPopup("add_module");
 
-        if (UIMisc.Button("Remove##module", width.X, (_selectedModuleIndex < 0, "Select any module to remove"), (!ImGui.GetIO().KeyShift, "Hold shift")))
+        if (UIMisc.Button(Loc.T("Remove##module"), width.X, (_selectedModuleIndex < 0, "Select any module to remove"), (!ImGui.GetIO().KeyShift, "Hold shift")))
         {
             var m = Preset.Modules[_selectedModuleIndex];
             AddAvailableModule(m.Type, m.Definition, m.Builder, _availableModules);
@@ -214,7 +214,7 @@ public sealed class UIPresetEditor
     {
         if (_selectedModuleIndex < 0)
         {
-            ImGui.TextUnformatted("Add or select rotation module to configure its strategies");
+            ImGui.TextUnformatted(Loc.T("Add or select rotation module to configure its strategies"));
             return;
         }
 
@@ -255,10 +255,10 @@ public sealed class UIPresetEditor
                 }
             }
         }
-        if (UIMisc.Button("Add##setting", ms.Definition.Configs.Count == 0, "Module does not support configuration", width.X))
+        if (UIMisc.Button(Loc.T("Add##setting"), ms.Definition.Configs.Count == 0, "Module does not support configuration", width.X))
             ImGui.OpenPopup("add_setting");
 
-        if (UIMisc.Button("Remove##setting", width.X, (_selectedSettingIndex < 0, "Select any strategy to remove"), (!ImGui.GetIO().KeyShift, "Hold shift")))
+        if (UIMisc.Button(Loc.T("Remove##setting"), width.X, (_selectedSettingIndex < 0, "Select any strategy to remove"), (!ImGui.GetIO().KeyShift, "Hold shift")))
         {
             ms.SerializedSettings.RemoveAt(_selectedSettingIndex);
             Modified = true;
@@ -290,8 +290,8 @@ public sealed class UIPresetEditor
     {
         if (_selectedModuleIndex < 0)
         {
-            ImGui.TextUnformatted("Select module to preview resulting strategies with different modifiers");
-            ImGui.TextUnformatted("Select strategy to edit its preferences");
+            ImGui.TextUnformatted(Loc.T("Select module to preview resulting strategies with different modifiers"));
+            ImGui.TextUnformatted(Loc.T("Select strategy to edit its preferences"));
         }
         else if (_selectedSettingIndex < 0)
         {
@@ -305,7 +305,7 @@ public sealed class UIPresetEditor
 
     private void DrawModulePreview()
     {
-        ImGui.TextUnformatted($"Current modifiers: {Preset.CurrentModifiers()}");
+        ImGui.TextUnformatted(Loc.F("Current modifiers: {0}", Preset.CurrentModifiers()));
         var ms = Preset.Modules[_selectedModuleIndex];
         var values = Preset.ActiveStrategyOverrides(_selectedModuleIndex);
         foreach (var i in _orderedTrackList)
@@ -321,7 +321,7 @@ public sealed class UIPresetEditor
         var ms = Preset.Modules[_selectedModuleIndex];
         ref var s = ref ms.SerializedSettings.Ref(_selectedSettingIndex);
         var cfg = ms.Definition.Configs[s.Track];
-        ImGui.TextUnformatted($"Setting: {cfg.UIName}");
+        ImGui.TextUnformatted(Loc.F("Setting: {0}", cfg.UIName));
         Modified |= DrawModifier(ref s.Mod, Preset.Modifier.Shift, "Shift");
         Modified |= DrawModifier(ref s.Mod, Preset.Modifier.Ctrl, "Ctrl");
         Modified |= DrawModifier(ref s.Mod, Preset.Modifier.Alt, "Alt");
@@ -331,7 +331,7 @@ public sealed class UIPresetEditor
     private bool DrawModifier(ref Preset.Modifier mod, Preset.Modifier flag, string label)
     {
         var value = mod.HasFlag(flag);
-        if (ImGui.Checkbox(label, ref value))
+        if (ImGui.Checkbox(Loc.T(label), ref value))
         {
             if (value)
                 mod |= flag;

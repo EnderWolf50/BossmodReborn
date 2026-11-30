@@ -91,6 +91,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Pathfinding\ObstacleMaps\*" />
+    <EmbeddedResource Include="Localization\zh-TW.json" />
   </ItemGroup>
 
   <Target Name="CopyOnlyPInvoke" AfterTargets="Build" Condition=" '$(CopyLocalLockFileAssemblies)' != 'true' ">
