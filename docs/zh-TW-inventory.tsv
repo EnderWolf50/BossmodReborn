@@ -1,11 +1,11 @@
 id	file	line	state	priority	en	terms	zh	note
-466abb0455	BossMod/AI/AIConfig.cs	3	translate	P1	AI configuration (AI is very experimental, use at your own risk!)		AI 設定（AI 非常實驗性，使用風險自負！）	wrapped at use: ConfigUI.DrawNodes tree node
+466abb0455	BossMod/AI/AIConfig.cs	3	translate	P1	AI configuration (AI is very experimental, use at your own risk!)		AI 設定（AI 仍處於高度實驗階段，使用風險自負！）	wrapped at use: ConfigUI.DrawNodes tree node
 d9fcf0d64f	BossMod/AI/AIConfig.cs	6	translate	P1	Show status in DTR bar	DTR bar=基本情報列#glossary	在基本情報列顯示狀態	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 7824fc6643	BossMod/AI/AIConfig.cs	9	translate	P1	Show AI interface		顯示 AI 介面	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 ec1dfa3988	BossMod/AI/AIConfig.cs	12	translate	P1	Focus target master	Focus Target=焦點目標#Addon:633:0	將跟隨對象設為焦點目標	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 2f2bfa5ef8	BossMod/AI/AIConfig.cs	15	translate	P1	Broadcast keypresses to other windows		將按鍵廣播到其他視窗	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 545de7835e	BossMod/AI/AIConfig.cs	15	translate	P1	Can cause hitching on some computers. Only enable it if it is actually needed! It is only useful for multiboxers.		在某些電腦上可能造成卡頓。只在真的需要時才啟用！只對多開玩家有用。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-b9105b18c8	BossMod/AI/AIConfig.cs	18	translate	P1	Follow party slot	!Follow=自動跟隨#Addon:70:0	跟隨小隊位置	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+b9105b18c8	BossMod/AI/AIConfig.cs	18	translate	P1	Follow party slot	!Follow=自動跟隨#Addon:70:0	依小隊欄位跟隨	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 a965d661b5	BossMod/AI/AIConfig.cs	21	translate	P1	Forbid actions		禁止使用技能	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 2a3da468bd	BossMod/AI/AIConfig.cs	24	translate	P1	Manual targeting		手動選擇目標	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 ba2907bc02	BossMod/AI/AIConfig.cs	27	translate	P1	Forbid movement		禁止移動	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -18,7 +18,7 @@ f10750f138	BossMod/AI/AIConfig.cs	43	translate	P1	Any		任意	wrapped at use: UI
 42c6098d1c	BossMod/AI/AIConfig.cs	43	translate	P1	Flank		側面	wrapped at use: UICombo.Int display
 0a5c8e4962	BossMod/AI/AIConfig.cs	43	translate	P1	Rear		背面	wrapped at use: UICombo.Int display
 dfa8e16c3b	BossMod/AI/AIConfig.cs	43	translate	P1	Front		正面	wrapped at use: UICombo.Int display
-4ce1cfe459	BossMod/AI/AIConfig.cs	46	translate	P1	Max distance to slot		與小隊位置的最大距離	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+4ce1cfe459	BossMod/AI/AIConfig.cs	46	translate	P1	Max distance to slot		與指定小隊欄位隊員的最大距離	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 6a373de92b	BossMod/AI/AIConfig.cs	49	translate	P1	Max distance to target		與目標的最大距離	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 0ed4ae3dcc	BossMod/AI/AIConfig.cs	52	translate	P1	Minimum distance to hitbox		與判定範圍的最小距離	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 c8fd485dab	BossMod/AI/AIConfig.cs	55	translate	P1	Preferred distance to forbidden zones		與禁止區域的偏好距離	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -29,7 +29,7 @@ b0a122bf85	BossMod/AI/AIConfig.cs	61	translate	P1	Time in seconds out of combat 
 a45e9bc76c	BossMod/AI/AIConfig.cs	64	translate	P1	Disable loading obstacle maps		停用載入障礙物地圖	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 d6ce740636	BossMod/AI/AIConfig.cs	64	translate	P1	Might be required to be enabled for some some content such as deep dungeons.	Deep Dungeons=深層迷宮#ContentType:21:0	某些內容可能需要啟用此項，例如深層迷宮。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 c69f01c398	BossMod/AI/AIConfig.cs	67	translate	P1	Movement decision delay	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0	移動決策延遲	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-36e03bb0f1	BossMod/AI/AIConfig.cs	67	translate	P1	Only change this at your own risk and keep this value low! Too high and it won't move in time for some mechanics. Make sure to readjust the value for different content.		修改此值風險自負，並請保持較低數值！數值太高會導致某些機制來不及移動。不同內容請重新調整此值。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+36e03bb0f1	BossMod/AI/AIConfig.cs	67	translate	P1	Only change this at your own risk and keep this value low! Too high and it won't move in time for some mechanics. Make sure to readjust the value for different content.		修改此值風險自負，請維持較低的數值！設得太高會讓角色來不及移動以應對某些機制。請務必依不同內容重新調整此值。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 ce83824494	BossMod/AI/AIConfig.cs	70	translate	P1	Idle while mounted		乘坐坐騎時待命	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 9082559586	BossMod/AI/AIConfig.cs	73	translate	P1	Echo slash commands to chat	!Echo=默語#Addon:1912:0	將指令回顯到訊息視窗	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 b402e693ba	BossMod/AI/AIManagementWindow.cs	12	translate	P2	AI: off{0}			const initial title, replaced by UpdateTitle; later round
@@ -48,7 +48,7 @@ c57b52c922	BossMod/AI/AIManagementWindow.cs	76	translate	P1	Follow the target wi
 393f0b8e60	BossMod/AI/AIManagementWindow.cs	80	translate	P1	Manual targeting		手動選擇目標	
 965d0dc9cd	BossMod/AI/AIManagementWindow.cs	84	translate	P1	Allows manual targeting with an active AI autorotation.		AI 的 Autorotation 運作時允許手動選擇目標。	
 5e8b159b59	BossMod/AI/AIManagementWindow.cs	88	translate	P1	Disable loading obstacle maps		停用載入障礙物地圖	
-bdd8ed77d5	BossMod/AI/AIManagementWindow.cs	90	translate	P1	Follow party slot	!Follow=自動跟隨#Addon:70:0	跟隨小隊位置	
+bdd8ed77d5	BossMod/AI/AIManagementWindow.cs	90	translate	P1	Follow party slot	!Follow=自動跟隨#Addon:70:0	依小隊欄位跟隨	
 38010cb17a	BossMod/AI/AIManagementWindow.cs	94	internal-id	-				
 f20ab6a87f	BossMod/AI/AIManagementWindow.cs	94	translate	P1	<idle>		<待命>	
 174b8e93f8	BossMod/AI/AIManagementWindow.cs	94	translate	P1	<unknown>		<未知>	
@@ -59,7 +59,7 @@ d673f1f805	BossMod/AI/AIManagementWindow.cs	126	internal-id	-
 974707e6de	BossMod/AI/AIManagementWindow.cs	132	translate	P1	Max distance - to targets		最大距離 - 與目標	
 9c6077ba64	BossMod/AI/AIManagementWindow.cs	136	internal-id	-				
 2eba35d91f	BossMod/AI/AIManagementWindow.cs	148	translate	P1	Maximum distance in yalms to keep away from targets.		與目標保持的最大距離，單位為星碼。	
-647c05aa91	BossMod/AI/AIManagementWindow.cs	152	translate	P1	- to slots		- 與小隊位置	
+647c05aa91	BossMod/AI/AIManagementWindow.cs	152	translate	P1	- to slots		- 與指定小隊欄位的隊員	
 810dd68b4c	BossMod/AI/AIManagementWindow.cs	156	internal-id	-				
 e44a3bca9d	BossMod/AI/AIManagementWindow.cs	168	translate	P1	Maximum distance in yalms to keep away from followed allies.		與跟隨的隊友保持的最大距離，單位為星碼。	
 120c07cd9c	BossMod/AI/AIManagementWindow.cs	171	translate	P1	Minimum distance		最小距離	
@@ -70,7 +70,7 @@ a989869bbc	BossMod/AI/AIManagementWindow.cs	187	translate	P1	Distance in yalms t
 6f805f73fb	BossMod/AI/AIManagementWindow.cs	207	translate	P1	Distance in yalms to keep away from forbidden zones.	Distance=距離#Addon:6691:0	與禁止區域保持的距離，單位為星碼。	
 12a044882b	BossMod/AI/AIManagementWindow.cs	210	translate	P1	Movement decision delay	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0	移動決策延遲	
 0e030cf79e	BossMod/AI/AIManagementWindow.cs	214	internal-id	-				
-eb32783b35	BossMod/AI/AIManagementWindow.cs	226	translate	P1	Minimum time to start moving after movement decision has been made.\nAvoid setting this too high depending on the content.		做出移動決策後開始移動的最短時間。\n請依內容避免設得太高。	
+eb32783b35	BossMod/AI/AIManagementWindow.cs	226	translate	P1	Minimum time to start moving after movement decision has been made.\nAvoid setting this too high depending on the content.		做出移動決策後，到開始移動為止的最短等待時間。\n請視遊玩內容調整，避免設得太高。	
 4ab75b13da	BossMod/AI/AIManagementWindow.cs	230	translate	P1	Autorotation AI preset		AI 的 Autorotation 預設集	
 853f760f62	BossMod/AI/AIManagementWindow.cs	245	translate	P1	Deactivate		停用	
 efa34dc43b	BossMod/AI/AIManagementWindow.cs	247	parser	-				
@@ -180,7 +180,7 @@ cfbcc4000a	BossMod/AI/AIManager.cs	579	translate	P0	[BMRAI] Invalid distance val
 3e009beb7e	BossMod/AI/AIManager.cs	586	translate	P0	[BMRAI] Max distance to target set to {0}y		[BMRAI] 與目標的最大距離設為 {0} 星碼	
 de8b328a40	BossMod/AI/AIManager.cs	594	translate	P0	[BMRAI] Missing distance value.		[BMRAI] 缺少距離數值。	
 63fb8e32de	BossMod/AI/AIManager.cs	600	translate	P0	[BMRAI] Invalid distance value.		[BMRAI] 無效的距離數值。	
-62294d5e8f	BossMod/AI/AIManager.cs	607	translate	P0	[BMRAI] Max distance to slot set to {0}y		[BMRAI] 與小隊位置的最大距離設為 {0} 星碼	
+62294d5e8f	BossMod/AI/AIManager.cs	607	translate	P0	[BMRAI] Max distance to slot set to {0}y		[BMRAI] 與指定小隊欄位隊員的最大距離設為 {0} 星碼	
 007860fdc2	BossMod/AI/AIManager.cs	615	translate	P0	[BMRAI] Missing distance value.		[BMRAI] 缺少距離數值。	
 a1f7ac3e8b	BossMod/AI/AIManager.cs	621	translate	P0	[BMRAI] Invalid distance value.		[BMRAI] 無效的距離數值。	
 ff5e7e041e	BossMod/AI/AIManager.cs	628	translate	P0	[BMRAI] Min distance to slot set to {0}y		[BMRAI] 與小隊位置的最小距離設為 {0} 星碼	
@@ -212,10 +212,10 @@ af06fee32f	BossMod/AI/Broadcast.cs	102	preserve	-	user32.dll
 9d78aed591	BossMod/ActionQueue/ClassShared.cs	5	translate	P1	Cross-class actions	!Cross=十字快速鍵#Addon:7742:0	跨職業技能	wrapped at use: ConfigUI.DrawNodes tree node
 5818b51e9d	BossMod/ActionQueue/ClassShared.cs	8	translate	P1	Align dash actions with camera direction (Lost Swift, Occult Featherfoot, etc)	Lost Swift=失傳敏捷#Item:30907:0;Occult Featherfoot=魔獵步#Action:41600:0	依鏡頭方向施放突進技能（失傳敏捷、魔獵步等）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 969acee1ee	BossMod/ActionTweaks/ActionTweaksConfig.cs	3	translate	P1	Action tweaks		技能調整	wrapped at use: ConfigUI.DrawNodes tree node
-1ed1927c18	BossMod/ActionTweaks/ActionTweaksConfig.cs	7	translate	P1	Remove extra lag-induced animation lock delay from instant casts (read tooltip!)	animation lock=動作僵直#glossary	移除瞬發技能因延遲產生的額外動作僵直（請閱讀說明！）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+1ed1927c18	BossMod/ActionTweaks/ActionTweaksConfig.cs	7	translate	P1	Remove extra lag-induced animation lock delay from instant casts (read tooltip!)	animation lock=動作僵直#glossary	移除瞬發技能因網路延遲而增加的動作僵直時間（請查看滑鼠提示！）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 eed6cc3722	BossMod/ActionTweaks/ActionTweaksConfig.cs	7	translate	P1	Do NOT use with XivAlexander or NoClippy - this should automatically disable itself if they are detected, but double check first!	!Double Check=雙將#Action:36979:0	請勿與 XivAlexander 或 NoClippy 同時使用——偵測到它們時應會自動停用，但請先再次確認！	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-08a1c6afa2	BossMod/ActionTweaks/ActionTweaksConfig.cs	10	translate	P1	Animation lock max. simulated delay (read tooltip!)	animation lock=動作僵直#glossary	動作僵直最大模擬延遲（請閱讀說明！）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-04297193a9	BossMod/ActionTweaks/ActionTweaksConfig.cs	10	translate	P1	Configures the maximum simulated delay in milliseconds when using animation lock removal - this is required and cannot be reduced to zero. Setting this to 20ms will enable triple-weaving when using autorotation. The minimum setting to remove triple-weaving is 26ms. The minimum of 20ms has been accepted by FFLogs and should not cause issues with your logs.	animation lock=動作僵直#glossary;weaving=穿插能力技#glossary	以毫秒設定移除動作僵直時的最大模擬延遲——此值為必要，無法降為零。設為 20ms 時，使用 Autorotation 會三重穿插能力技。避免三重穿插能力技的最低設定為 26ms。最低值 20ms 已被 FFLogs 接受，不應對你的 log 造成問題。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+08a1c6afa2	BossMod/ActionTweaks/ActionTweaksConfig.cs	10	translate	P1	Animation lock max. simulated delay (read tooltip!)	animation lock=動作僵直#glossary	動作僵直的最大模擬延遲（請查看滑鼠提示！）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+04297193a9	BossMod/ActionTweaks/ActionTweaksConfig.cs	10	translate	P1	Configures the maximum simulated delay in milliseconds when using animation lock removal - this is required and cannot be reduced to zero. Setting this to 20ms will enable triple-weaving when using autorotation. The minimum setting to remove triple-weaving is 26ms. The minimum of 20ms has been accepted by FFLogs and should not cause issues with your logs.	animation lock=動作僵直#glossary;!weaving=穿插能力技#glossary	設定移除動作僵直時的最大模擬延遲，單位為毫秒。此值必須設定，且無法降為零。設為 20ms 時，Autorotation 可在一個 GCD 內穿插 3 個能力技。要避免這種情況，至少須設為 26ms。FFLogs 已接受 20ms 作為最低值，應不會影響你的戰鬥記錄。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 e37c973269	BossMod/ActionTweaks/ActionTweaksConfig.cs	14	translate	P1	Remove extra framerate-induced cooldown delay		移除因幀率產生的額外冷卻延遲	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 85e84fb56b	BossMod/ActionTweaks/ActionTweaksConfig.cs	14	translate	P1	Dynamically adjusts cooldown and animation locks to ensure queued actions resolve immediately regardless of framerate limitations		動態調整冷卻與動作僵直，確保排入佇列的技能不受幀率限制立即執行	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 09a8621cad	BossMod/ActionTweaks/ActionTweaksConfig.cs	17	translate	P1	Prevent movement while casting		詠唱時防止移動	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -230,17 +230,17 @@ c44d69fc29	BossMod/ActionTweaks/ActionTweaksConfig.cs	30	translate	P1	LMB + RMB	
 8d10189b49	BossMod/ActionTweaks/ActionTweaksConfig.cs	34	internal-id	-	slidecast			search tag
 4bc2394d33	BossMod/ActionTweaks/ActionTweaksConfig.cs	37	translate	P1	Automatically cancel a cast when target is dead		目標死亡時自動取消詠唱	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 e3b2a20d6c	BossMod/ActionTweaks/ActionTweaksConfig.cs	40	translate	P1	Prevent movement and action execution when pyretic-like mechanics are imminent (set to 0 to disable, otherwise increase threshold depending on your ping).	ping=Ping#glossary	熱病類機制即將生效時防止移動與執行技能（設為 0 停用，否則依你的 Ping 提高門檻）。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-58b5ec95c3	BossMod/ActionTweaks/ActionTweaksConfig.cs	44	translate	P1	Auto misdirection: prevent movement under misdirection if angle between normal movement and misdirected is greater than this threshold (set to 180 to disable).		自動處理方向錯亂：方向錯亂時，若正常移動與錯亂後方向的夾角大於此門檻則防止移動（設為 180 停用）。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+58b5ec95c3	BossMod/ActionTweaks/ActionTweaksConfig.cs	44	translate	P1	Auto misdirection: prevent movement under misdirection if angle between normal movement and misdirected is greater than this threshold (set to 180 to disable).		自動處理精神失常：受到精神失常影響時，若原本的移動方向與受到影響後的方向夾角超過此門檻，就阻止移動（設為 180 可停用）。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 84779e21bb	BossMod/ActionTweaks/ActionTweaksConfig.cs	48	translate	P1	Restore character orientation after action use	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	使用技能後恢復角色朝向	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 4037ab515a	BossMod/ActionTweaks/ActionTweaksConfig.cs	51	translate	P1	Use actions on mouseover target		對滑鼠指向的目標使用技能	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 a5c615ee08	BossMod/ActionTweaks/ActionTweaksConfig.cs	54	translate	P1	Smart ability targeting		智慧能力技目標選擇	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 1c7264e619	BossMod/ActionTweaks/ActionTweaksConfig.cs	54	translate	P1	If the usual (mouseover/primary) target is not valid for an action, select the next best target automatically (e.g. co-tank for Shirk)		若一般（滑鼠指向／主要）目標對技能無效，自動選擇次佳目標（例如退避選擇另一名坦克）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 bc7f1b48ad	BossMod/ActionTweaks/ActionTweaksConfig.cs	57	translate	P1	Use custom queueing for manually pressed actions		手動按下的技能使用自訂佇列	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-a521f1cf60	BossMod/ActionTweaks/ActionTweaksConfig.cs	57	translate	P1	This setting allows better integration with autorotations and will prevent you from triple-weaving or drifting GCDs if you press a healing ability while autorotation is going on	weaving=穿插能力技#glossary	此設定能與 Autorotation 更好地配合，在 Autorotation 運作中按下治療技能時，可避免三重穿插能力技或使 GCD 延後	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+a521f1cf60	BossMod/ActionTweaks/ActionTweaksConfig.cs	57	translate	P1	This setting allows better integration with autorotations and will prevent you from triple-weaving or drifting GCDs if you press a healing ability while autorotation is going on	!weaving=穿插能力技#glossary	此設定讓手動技能更能與 Autorotation 配合。在 Autorotation 運作時按下治療能力技，這項設定可避免在一個 GCD 內穿插 3 個能力技或使 GCD 延後。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 0f5e59f82b	BossMod/ActionTweaks/ActionTweaksConfig.cs	60	translate	P1	Try to prevent dashing into AOEs		盡量避免突進到 AOE 中	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 9bd3e441b5	BossMod/ActionTweaks/ActionTweaksConfig.cs	60	translate	P1	"Prevent automatic use of targeted dashes (like WAR Onslaught) if they would move you into a dangerous area. May not work as expected in instances that do not have modules.\n\nThis option will also apply to manually pressed dashes if you have ""Use custom queueing for manually pressed actions"" enabled."		若指定目標的突進技能（如戰士的猛攻）會讓你移入危險區域，則防止自動使用。在沒有模組的副本中可能無法如預期運作。\n\n若啟用「手動按下的技能使用自訂佇列」，此選項也會套用到手動按下的突進技能。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 c34fee18ab	BossMod/ActionTweaks/ActionTweaksConfig.cs	63	translate	P1	Apply the previous option to all dashes, not just gap closers		將上一個選項套用到所有突進技能，而不只是接近目標的技能	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-6c67599930	BossMod/ActionTweaks/ActionTweaksConfig.cs	63	translate	P1	Includes backdashes (e.g. SAM Yaten), teleports (e.g. NIN Shukuchi), and fixed-length dashes (e.g. DRG Elusive Jump)	Elusive Jump=迴避跳躍#Action:94:0	包含後跳（例如武士的夜天）、瞬移（例如忍者的縮地）及固定距離的突進（例如龍騎士的迴避跳躍）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+6c67599930	BossMod/ActionTweaks/ActionTweaksConfig.cs	63	translate	P1	Includes backdashes (e.g. SAM Yaten), teleports (e.g. NIN Shukuchi), and fixed-length dashes (e.g. DRG Elusive Jump)	Elusive Jump=迴避跳躍#Action:94:0	包含後跳（例如武士的必殺劍・夜天）、瞬移（例如忍者的縮地）及固定距離的突進（例如龍騎士的迴避跳躍）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 9331747c22	BossMod/ActionTweaks/ActionTweaksConfig.cs	66	translate	P1	Automatically manage auto attacks		自動管理自動攻擊	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 962acfc9fc	BossMod/ActionTweaks/ActionTweaksConfig.cs	66	translate	P1	This setting prevents starting autos early during countdown, starts them automatically at pull, when switching targets and when using any actions that don't explicitly cancel autos.	pull=開怪#glossary	此設定可防止戰鬥開始倒數期間提早開始自動攻擊，並在開怪、切換目標及使用任何不會明確取消自動攻擊的技能時自動開始自動攻擊。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 0e332df1d3	BossMod/ActionTweaks/ActionTweaksConfig.cs	69	translate	P1	Automatically dismount to execute actions		自動跳下坐騎以執行技能	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -261,7 +261,7 @@ e34ea66f85	BossMod/ActionTweaks/ClassActions/DRGConfig.cs	15	translate	P1	Camera
 09a107635a	BossMod/ActionTweaks/ClassActions/DRGConfig.cs	18	translate	P1	Camera-relative, forwards	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	以鏡頭為準，向前	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 4ba9111768	BossMod/ActionTweaks/ClassActions/DRGConfig.cs	22	translate	P1	Elusive Jump direction	Elusive Jump=迴避跳躍#Action:94:0	迴避跳躍方向	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 a352706a97	BossMod/ActionTweaks/ClassActions/GNBConfig.cs	6	translate	P1	Prevent use of 'Lightning Shot' too early when in pre-pull	Lightning Shot=雷電彈#Action:16143:0;pull=開怪#glossary	開怪前防止過早使用「雷電彈」	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-7678047180	BossMod/ActionTweaks/ClassActions/MCHConfig.cs	6	translate	P1	Pause autorotation while channeling Flamethrower		引導火焰噴射器時暫停 Autorotation	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+7678047180	BossMod/ActionTweaks/ClassActions/MCHConfig.cs	6	translate	P1	Pause autorotation while channeling Flamethrower		持續施放火焰噴射器時暫停 Autorotation	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 3787f72b6d	BossMod/ActionTweaks/ClassActions/PCTConfig.cs	6	translate	P1	Align Smudge with camera direction		依鏡頭方向施放速塗	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 032c09883b	BossMod/ActionTweaks/ClassActions/PLDConfig.cs	6	translate	P1	Prevent use of 'Holy Spirit' too early when in pre-pull	Holy Spirit=聖靈#Action:7384:0;pull=開怪#glossary	開怪前防止過早使用「聖靈」	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 7c7041ca59	BossMod/ActionTweaks/ClassActions/PLDConfig.cs	9	translate	P1	Prevent use of 'Shield Lob' too early when in pre-pull (if Holy Spirit is not unlocked)	Shield Lob=投盾#Action:24:0;pull=開怪#glossary;Holy Spirit=聖靈#Action:7384:0	開怪前防止過早使用「投盾」（若尚未解鎖聖靈）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -288,7 +288,7 @@ b543e6db31	BossMod/ActionTweaks/OutOfCombatActionsTweak.cs	3	internal-id	-	pelot
 f3de398f0d	BossMod/ActionTweaks/OutOfCombatActionsTweak.cs	9	translate	P1	Auto use Peloton when moving out of combat		非戰鬥移動時自動使用速行	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 927e084e9c	BossMod/ActionTweaks/SmartRotationTweak.cs	3	translate	P1	Smart character orientation		智慧角色朝向	wrapped at use: ConfigUI.DrawNodes tree node
 dc40d463f2	BossMod/ActionTweaks/SmartRotationTweak.cs	6	translate	P1	Enable the feature		啟用此功能	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-fa971dde44	BossMod/ActionTweaks/SmartRotationTweak.cs	6	translate	P1	Replace in-game 'auto face target' option with a smarter alternative.\nWhen using an action, changes direction only if target is not in frontal cone.\nDuring cast, keep character facing the target.	Face Target=面向目標#Addon:4891:0	以更聰明的方式取代遊戲內「自動面向目標」選項。\n使用技能時，只在目標不在正面扇形範圍內時才改變方向。\n詠唱期間，讓角色保持面向目標。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+fa971dde44	BossMod/ActionTweaks/SmartRotationTweak.cs	6	translate	P1	Replace in-game 'auto face target' option with a smarter alternative.\nWhen using an action, changes direction only if target is not in frontal cone.\nDuring cast, keep character facing the target.	Face Target=面向目標#Addon:4891:0	以更聰明的方式取代遊戲內「發動技能時轉身面向目標」選項。\n使用技能時，只在目標不在正面扇形範圍內時才改變方向。\n詠唱期間，讓角色保持面向目標。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 60db6bf2dc	BossMod/ActionTweaks/SmartRotationTweak.cs	9	translate	P1	Automatically avoid gazes		自動避開凝視	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 e95fd0985f	BossMod/ActionTweaks/SmartRotationTweak.cs	12	translate	P1	Time before gaze activation to start avoiding		凝視生效前多久開始避開	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 928b088966	BossMod/Autorotation/AutorotationConfig.cs	3	translate	P1	Autorotation		Autorotation	wrapped at use: ConfigUI.DrawNodes tree node
@@ -502,8 +502,8 @@ f9c86ea26f	BossMod/Autorotation/RotationDatabase.cs	14	preserve	-	/presets
 20dffbbd24	BossMod/Autorotation/RotationDatabase.cs	15	preserve	-	/plans			
 a6d736549e	BossMod/Autorotation/RotationModule.cs	5	translate	P1	Work-in-progress - expect it to break a lot (or just be straight broken)		開發中——預期經常出錯（或根本無法運作）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 5b5021c5cb	BossMod/Autorotation/RotationModule.cs	8	translate	P1	Basic - expect the standard rotation to work, but not much more - suitable for leveling or casual content, expect green/blue logs		基本——標準技能循環可運作，但僅止於此——適合練等或休閒內容，預期綠／藍 log	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-cf758ce8f4	BossMod/Autorotation/RotationModule.cs	11	translate	P1	OK - expect to execute reasonable actions in most circumstances, recover from deaths, have basic planning support - suitable for savages, expect blue/purple logs		尚可——多數情況下會執行合理的技能，能從死亡中恢復，具基本規劃支援——適合零式，預期藍／紫 log	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-3126e57b8f	BossMod/Autorotation/RotationModule.cs	14	translate	P1	Good - expect to execute optimal actions in most cases, and planner should cover the remaining situations - suitable for all content, expect purple/orange logs	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	良好——多數情況下會執行最佳技能，其餘情況由規劃器處理——適合所有內容，預期紫／橙 log	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+cf758ce8f4	BossMod/Autorotation/RotationModule.cs	11	translate	P1	OK - expect to execute reasonable actions in most circumstances, recover from deaths, have basic planning support - suitable for savages, expect blue/purple logs		尚可：多數情況下會使用合適的技能，並能在角色死亡後恢復運作。具備基本規劃支援，適合零式，預期可取得藍／紫 log。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+3126e57b8f	BossMod/Autorotation/RotationModule.cs	14	translate	P1	Good - expect to execute optimal actions in most cases, and planner should cover the remaining situations - suitable for all content, expect purple/orange logs	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	良好：多數情況下會執行最佳技能，其餘情況應可由規劃器處理。適合所有內容，預期可取得紫／橙 log。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 a7e9ff73f7	BossMod/Autorotation/RotationModule.cs	17	translate	P1	Excellent - expect to be able to get orange/pink logs consistently if you utilize planner correctly	!Excellent=最高品質#Addon:228:0	優秀——若正確使用規劃器，預期能穩定取得橙／粉 log	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 4305f57089	BossMod/Autorotation/RotationModule.cs	25	translate	P1	[1] High-level strategy module. Responsible for targeting and enemy prioritization.		[1] 高階策略模組。負責選擇目標與敵人優先順序。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 49b9ad369f	BossMod/Autorotation/RotationModule.cs	28	translate	P1	[2] Standard rotation/utility module. Responsible for deciding which actions to use and setting up goal zones.		[2] 標準技能循環／輔助模組。負責決定使用哪些技能並設定目標區域。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -2729,7 +2729,7 @@ c3d7faef0d	BossMod/Autorotation/UIPresetDatabaseEditor.cs	61	translate	P1	Save a
 f6dd64c544	BossMod/Autorotation/UIPresetDatabaseEditor.cs	61	translate	P1	Can't save new preset as copy		無法將新預設集另存複本	wrapped at use: UIMisc.Button
 1779f93322	BossMod/Autorotation/UIPresetDatabaseEditor.cs	67	translate	P1	Discard		捨棄	
 b676ff3e80	BossMod/Autorotation/UIPresetDatabaseEditor.cs	72	translate	P1	Cancel		取消	
-fc6dd3dca8	BossMod/Autorotation/UIPresetDatabaseEditor.cs	82	translate	P1	To start using autorotation, create a *preset*.\nPreset configures rotation *modules* and their *strategies*.\nModule is a piece of code that evaluates game state and fills prioritized list of candidate actions.\nThe autorotation framework selects the highest priority action from the list to execute on next opportunity.\nEach module can be further configured by a set of *strategies*, which customize different aspects of its behaviour.\nFor example, you might want to create a 'single target' and 'aoe' presets, which would use the same modules, but would configure their strategies differently.\nYou could optionally assign keyboard modifiers to each strategy value; such value would only be applied if modifier is held.\nThis allows you, for example, to set up preset so that it delays 2-minute burst if shift is held.	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	要開始使用 Autorotation，請建立 *預設集*。\n預設集用來設定技能循環 *模組* 及其 *策略*。\n模組是一段程式碼，會評估遊戲狀態並填入依優先度排序的候選技能清單。\nAutorotation 框架會從清單中選出優先度最高的技能，在下一個時機執行。\n每個模組都能再透過一組 *策略* 設定，自訂其行為的各個面向。\n例如，你可以建立「單體」與「AOE」兩個預設集，使用相同模組，但設定不同的策略。\n也可以為每個策略值指定鍵盤修飾鍵，該值只在按住修飾鍵時套用。\n例如，可設定預設集在按住 Shift 時延後 2 分鐘爆發。	wrapped at use: UIMisc.HelpMarker
+fc6dd3dca8	BossMod/Autorotation/UIPresetDatabaseEditor.cs	82	translate	P1	To start using autorotation, create a *preset*.\nPreset configures rotation *modules* and their *strategies*.\nModule is a piece of code that evaluates game state and fills prioritized list of candidate actions.\nThe autorotation framework selects the highest priority action from the list to execute on next opportunity.\nEach module can be further configured by a set of *strategies*, which customize different aspects of its behaviour.\nFor example, you might want to create a 'single target' and 'aoe' presets, which would use the same modules, but would configure their strategies differently.\nYou could optionally assign keyboard modifiers to each strategy value; such value would only be applied if modifier is held.\nThis allows you, for example, to set up preset so that it delays 2-minute burst if shift is held.	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	要開始使用 Autorotation，請建立 *預設集*。\n預設集用來設定技能循環 *模組* 及其 *策略*。\n模組是一段程式碼，會評估遊戲狀態並填入依優先度排序的候選技能清單。\nAutorotation 框架會從清單中選出優先度最高的技能，在下一個時機執行。\n每個模組都能再透過一組 *策略* 設定，自訂其行為的各個面向。\n例如，你可以建立「單體」與「AOE」兩個預設集，使用相同模組，但設定不同的策略。\n也可以為每個策略值指定鍵盤修飾鍵，該值只在按住修飾鍵時套用。\n例如，可設定預設集在按住 Shift 時，將每兩分鐘一次的爆發往後延。	wrapped at use: UIMisc.HelpMarker
 9aca5146d0	BossMod/Autorotation/UIPresetDatabaseEditor.cs	95	translate	P1	Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0	預設集	
 7702151c22	BossMod/Autorotation/UIPresetDatabaseEditor.cs	95	preserve	-				
 a42ed9d5ef	BossMod/Autorotation/UIPresetDatabaseEditor.cs	95	translate	P1	<new>		<新增>	
@@ -3658,7 +3658,7 @@ f579ae2f36	BossMod/Autorotation/Utility/RoleTankUtility.cs	35	review	-	None			au
 788fd7f78a	BossMod/Autorotation/Utility/RoleTankUtility.cs	36	review	-	Use stance if not already active			autorotation strategy table, later round
 6987472472	BossMod/Autorotation/Utility/RoleTankUtility.cs	37	review	-	Remove			autorotation strategy table, later round
 054dd4f825	BossMod/Autorotation/Utility/RoleTankUtility.cs	37	review	-	Remove stance if active			autorotation strategy table, later round
-5ca1b5ac68	BossMod/BossModReborn.json	5	hardcoded	P0	Don't fail at raid mechanics anymore		不再在團隊機制中失誤	
+5ca1b5ac68	BossMod/BossModReborn.json	5	hardcoded	P0	Don't fail at raid mechanics anymore		別再解錯大型任務的機制	
 b7eae22908	BossMod/BossModReborn.json	6	hardcoded	P0	A bunch of utilities to simplify bosses.		一系列簡化頭目戰的工具。	
 456d48c3f6	BossMod/BossModule/AIHintsBuilder.cs	263	log	-	[AutoHints] Unknown cast type {0} for {1}			
 233dbc5aff	BossMod/BossModule/AIHintsBuilder.cs	306	log	-	[AutoHints] No omen data for {0} '{1}'...			
@@ -3735,7 +3735,7 @@ cc4eb0a23c	BossMod/BossModule/BossModuleConfig.cs	26	translate	P1	Add opaque bac
 4b44c0ccc7	BossMod/BossModule/BossModuleConfig.cs	36	translate	P1	Radar element thickness scale factor		雷達元素粗細縮放比例	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 9e2330de4a	BossMod/BossModule/BossModuleConfig.cs	36	translate	P1	Globally scales the outline thickness of radar elements		整體縮放雷達元素的外框粗細	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 8a582a8e77	BossMod/BossModule/BossModuleConfig.cs	40	translate	P1	Rotate radar to match camera orientation	Rotate=旋轉#Addon:6217:0	旋轉雷達以符合鏡頭方向	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-2917d15791	BossMod/BossModule/BossModuleConfig.cs	43	translate	P1	Rotate map by 180° if rotating map is off	Rotate=旋轉#Addon:6217:0	未旋轉地圖時將地圖旋轉 180°	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+2917d15791	BossMod/BossModule/BossModuleConfig.cs	43	translate	P1	Rotate map by 180° if rotating map is off	Rotate=旋轉#Addon:6217:0	關閉地圖旋轉設定時，將地圖旋轉 180°	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 11864e08b1	BossMod/BossModule/BossModuleConfig.cs	46	translate	P1	Give radar extra space for rotations		為雷達旋轉保留額外空間	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 01ddc8d5e3	BossMod/BossModule/BossModuleConfig.cs	46	translate	P1	If you are using the above setting, you can give the radar extra space on the sides before the edges are clipped in order to account for rotating your camera during an encounter or to give the cardinal directions space.	encounter=戰鬥#glossary	若使用上方設定，可在邊緣被裁切前為雷達兩側保留額外空間，以因應戰鬥中轉動鏡頭，或為方位文字留出空間。	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 0371a04aa1	BossMod/BossModule/BossModuleConfig.cs	50	translate	P1	Show arena border in radar		在雷達中顯示場地邊界	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -3912,7 +3912,7 @@ f44999c2f5	BossMod/BossModule/StateMachineWindow.cs	20	translate	P2	Draw unnamed
 6e30dd4c4e	BossMod/BossModule/StateMachineWindow.cs	21	translate	P2	Draw tankbuster nodes only			framework detail, later round
 4875f8f9e4	BossMod/BossModule/StateMachineWindow.cs	22	translate	P2	Draw raidwide nodes only			framework detail, later round
 3c82d9bcc8	BossMod/BossModule/ZoneModule.cs	27	preserve	-				
-60af382e42	BossMod/BossModule/ZoneModuleConfig.cs	3	translate	P1	Full duty automation	automation=自動化#glossary	完整任務自動化	wrapped at use: ConfigUI.DrawNodes tree node
+60af382e42	BossMod/BossModule/ZoneModuleConfig.cs	3	translate	P1	Full duty automation	!automation=自動化#glossary	全程自動執行任務	wrapped at use: ConfigUI.DrawNodes tree node
 98d52149c9	BossMod/BossModule/ZoneModuleConfig.cs	6	translate	P1	Required maturity for zone modules to be loaded	zone=區域#glossary	載入區域模組所需的成熟度	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 3fc1652fd6	BossMod/BossModule/ZoneModuleConfig.cs	9	translate	P1	Enable automatic execution of quest battles / solo duties	Quest Battles=任務戰鬥#Addon:2274:0	啟用自動執行任務戰鬥／單人任務	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 41b6d57b3f	BossMod/BossModule/ZoneModuleConfig.cs	12	translate	P1	Draw waypoints in game world	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	在遊戲世界中繪製路徑點	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -4083,8 +4083,8 @@ ca5d0638d1	BossMod/Config/ColorConfig.cs	22	translate	P1	Arena: typical safe for
 22c34248ad	BossMod/Config/ColorConfig.cs	28	translate	P1	Arena: non-enemy important object (untargetable origin of a tether, interactible object, etc)		場地：非敵人的重要物件（無法選取的連線來源、可互動物件等）	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 6220bd716f	BossMod/Config/ColorConfig.cs	31	translate	P1	Arena: player character		場地：玩家角色	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 ee86ef48c4	BossMod/Config/ColorConfig.cs	34	translate	P1	Arena: trap		場地：陷阱	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-008a593a47	BossMod/Config/ColorConfig.cs	37	translate	P1	Arena: vulnerable, needs special attention		場地：易傷，需特別注意	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-2994ee040a	BossMod/Config/ColorConfig.cs	40	translate	P1	Arena: future vulnerable		場地：即將易傷	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+008a593a47	BossMod/Config/ColorConfig.cs	37	translate	P1	Arena: vulnerable, needs special attention		場地：容易受傷，需特別注意	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+2994ee040a	BossMod/Config/ColorConfig.cs	40	translate	P1	Arena: future vulnerable		場地：即將變得容易受傷	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 a1a1675a49	BossMod/Config/ColorConfig.cs	43	translate	P1	Arena: melee range indicator		場地：近戰距離指示	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 954f7d3f78	BossMod/Config/ColorConfig.cs	46	translate	P1	Arena: other		場地：其他	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 cade153f85	BossMod/Config/ColorConfig.cs	49	translate	P1	Arena: interesting player, important for a mechanic		場地：需注意的玩家，對機制很重要	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -4111,7 +4111,7 @@ a7009000b8	BossMod/Config/ColorConfig.cs	109	translate	P1	Cardinal: South	South=
 07cefd24d1	BossMod/Config/ColorConfig.cs	112	translate	P1	Cardinal: West	West=西#Addon:12296:0	方位：西	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 bc237df4a9	BossMod/Config/ColorConfig.cs	115	translate	P1	Positional colors	positional=身位#glossary	身位顏色	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 2dbbd61861	BossMod/Config/ColorConfig.cs	118	translate	P1	Planner: background		規劃器：背景	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-5c22ee11f1	BossMod/Config/ColorConfig.cs	121	translate	P1	Planner: background highlight		規劃器：背景標示	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+5c22ee11f1	BossMod/Config/ColorConfig.cs	121	translate	P1	Planner: background highlight	highlight=標示#glossary	規劃器：背景標示	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 42a77cbe35	BossMod/Config/ColorConfig.cs	124	translate	P1	Planner: cooldown		規劃器：冷卻	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 5f1e7a06d5	BossMod/Config/ColorConfig.cs	127	translate	P1	Planner: fallback color for options		規劃器：選項的備用顏色	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 1b361dc50c	BossMod/Config/ColorConfig.cs	130	translate	P1	Planner: effect		規劃器：效果	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
@@ -4273,9 +4273,9 @@ d6450c0089	BossMod/Config/ConfigUI.cs	115	translate	P0	Disables the AI.		停用 
 69c9c693e6	BossMod/Config/ConfigUI.cs	116	preserve	-	toggle			command token
 34ce15a4e0	BossMod/Config/ConfigUI.cs	116	translate	P0	Toggles the AI on/off.		開啟／關閉 AI。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 5ac3a151e4	BossMod/Config/ConfigUI.cs	117	preserve	-	targetmaster			command token
-4b6e483887	BossMod/Config/ConfigUI.cs	117	translate	P0	Toggles the focus on target leader.		切換將焦點目標設為跟隨對象。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
+4b6e483887	BossMod/Config/ConfigUI.cs	117	translate	P0	Toggles the focus on target leader.		切換是否將跟隨對象設為焦點目標。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 4bffe40fdd	BossMod/Config/ConfigUI.cs	118	preserve	-	follow slotX			command token
-12becf4614	BossMod/Config/ConfigUI.cs	118	translate	P0	Follows the specified slot, eg. Slot1.		跟隨指定的位置，例如 Slot1。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
+12becf4614	BossMod/Config/ConfigUI.cs	118	translate	P0	Follows the specified slot, eg. Slot1.		跟隨指定小隊欄位的隊員，例如 Slot1。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 275857d453	BossMod/Config/ConfigUI.cs	119	preserve	-	follow name			command token
 e71f4c5695	BossMod/Config/ConfigUI.cs	119	translate	P0	Follows the specified party member by name.	Party Member=小隊#Addon:1228:0;Party Member=小隊隊員#OnlineStatus:37:6;!By Name=按名字排列#Addon:1173:0	依名稱跟隨指定的小隊隊員。	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 b3971405e6	BossMod/Config/ConfigUI.cs	120	preserve	-	ui			command token
@@ -4313,7 +4313,7 @@ a8f9534b72	BossMod/Config/ConfigUI.cs	135	translate	P0	Switch to positional when
 a94fdfad73	BossMod/Config/ConfigUI.cs	136	preserve	-	maxdistancetarget X			command token
 86822fedaf	BossMod/Config/ConfigUI.cs	136	translate	P0	Sets max distance to target. (default = 2.6)		設定與目標的最大距離。（預設 = 2.6）	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 de1e2828fb	BossMod/Config/ConfigUI.cs	137	preserve	-	maxdistanceslot X			command token
-171d5b3c35	BossMod/Config/ConfigUI.cs	137	translate	P0	Sets max distance to slot. (default = 1)		設定與小隊位置的最大距離。（預設 = 1）	command help, wrapped at use: ConfigUI.DrawAvailableCommands
+171d5b3c35	BossMod/Config/ConfigUI.cs	137	translate	P0	Sets max distance to slot. (default = 1)		設定與指定小隊欄位隊員的最大距離。（預設 = 1）	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 c73d177167	BossMod/Config/ConfigUI.cs	138	preserve	-	mindistance X			command token
 3264968a73	BossMod/Config/ConfigUI.cs	138	translate	P0	Sets min distance to hitbox. (default = 0)		設定與判定範圍的最小距離。（預設 = 0）	command help, wrapped at use: ConfigUI.DrawAvailableCommands
 0417a43a35	BossMod/Config/ConfigUI.cs	139	preserve	-	prefdistance X			command token
@@ -4382,7 +4382,7 @@ b9a6d11ea9	BossMod/Config/ModuleViewer.cs	170	translate	P1	Search:		搜尋：
 af7625b474	BossMod/Config/ModuleViewer.cs	177	translate	P1	Expansion		資料片	
 d0664c8b8c	BossMod/Config/ModuleViewer.cs	185	translate	P1	Content		內容	
 ec0802e217	BossMod/Config/ModuleViewer.cs	193	internal-id	-				
-1a52049458	BossMod/Config/ModuleViewer.cs	193	translate	P1	"e.g. ""Ultimate"""		例如「絕境戰」	
+1a52049458	BossMod/Config/ModuleViewer.cs	193	translate	P1	"e.g. ""Ultimate"""		例如「絕」	
 e37da09049	BossMod/Config/ModuleViewer.cs	198	translate	P1	Type here to search for any specific instance by its respective title.	!instance=分線#glossary	在此輸入副本名稱以搜尋特定副本。	
 4b2cc1f071	BossMod/Config/ModuleViewer.cs	241	internal-id	-	ModulesTable			
 4a553a7cd6	BossMod/Config/ModuleViewer.cs	266	preserve	-	{0}###{1}/{2}/{3}			
@@ -4740,14 +4740,14 @@ a8f5c88527	BossMod/Debug/DebugCollision.cs	135	translate	P2	Show objects with ze
 b4700772e5	BossMod/Debug/DebugCollision.cs	138	translate	P2	None			framework detail, later round
 1b8b71c104	BossMod/Debug/DebugCollision.cs	138	preserve	-	, 			
 d8cbcbec11	BossMod/Debug/DebugCollision.cs	144	translate	P2	Layer {0}			framework detail, later round
-a031123268	BossMod/Debug/DebugCollision.cs	152	translate	P2	Material mask	material=材質#glossary		framework detail, later round
+a031123268	BossMod/Debug/DebugCollision.cs	152	translate	P2	Material mask	Material=必要素材#Addon:10372:0		framework detail, later round
 9ac55c83f8	BossMod/Debug/DebugCollision.cs	152	translate	P2	None			framework detail, later round
 017a073140	BossMod/Debug/DebugCollision.cs	152	preserve	-	X			
-d3a3801cbd	BossMod/Debug/DebugCollision.cs	158	translate	P2	Material {0:X16}	material=材質#glossary		framework detail, later round
-c25fbab155	BossMod/Debug/DebugCollision.cs	166	translate	P2	Material id	material=材質#glossary		framework detail, later round
+d3a3801cbd	BossMod/Debug/DebugCollision.cs	158	translate	P2	Material {0:X16}	Material=必要素材#Addon:10372:0		framework detail, later round
+c25fbab155	BossMod/Debug/DebugCollision.cs	166	translate	P2	Material id	Material=必要素材#Addon:10372:0		framework detail, later round
 dba262ead5	BossMod/Debug/DebugCollision.cs	166	translate	P2	None			framework detail, later round
 c5e76db942	BossMod/Debug/DebugCollision.cs	166	preserve	-	X			
-6b1e1ec66e	BossMod/Debug/DebugCollision.cs	172	translate	P2	Material {0:X16}	material=材質#glossary		framework detail, later round
+6b1e1ec66e	BossMod/Debug/DebugCollision.cs	172	translate	P2	Material {0:X16}	Material=必要素材#Addon:10372:0		framework detail, later round
 4b58f5b6c0	BossMod/Debug/DebugCollision.cs	179	translate	P2	Flag filter	flag=旗標#glossary		framework detail, later round
 0064d4560f	BossMod/Debug/DebugCollision.cs	179	translate	P2	Only when both flags are set			framework detail, later round
 9d925f359b	BossMod/Debug/DebugCollision.cs	179	translate	P2	Only if raycast flag is set	flag=旗標#glossary		framework detail, later round
@@ -4765,7 +4765,7 @@ a7f254c030	BossMod/Debug/DebugCollision.cs	250	review	-	raycast, global visit			
 8b315913e8	BossMod/Debug/DebugCollision.cs	250	review	-	raycast			framework detail, later round
 03ad063c02	BossMod/Debug/DebugCollision.cs	250	review	-	global visit			framework detail, later round
 fc438f945c	BossMod/Debug/DebugCollision.cs	250	review	-	none			framework detail, later round
-8b208165c6	BossMod/Debug/DebugCollision.cs	262	review	-	{0} {1:X}, layers={2:X8}, layout-id={3:X16}, refs={4}, material={5:X}/{6:X}, flags={7}###{8:X}	material=材質#glossary		framework detail, later round
+8b208165c6	BossMod/Debug/DebugCollision.cs	262	review	-	{0} {1:X}, layers={2:X8}, layout-id={3:X16}, refs={4}, material={5:X}/{6:X}, flags={7}###{8:X}			framework detail, later round
 5367c11e08	BossMod/Debug/DebugCollision.cs	263	internal-id	-				
 28c80501df	BossMod/Debug/DebugCollision.cs	273	review	-	Raw flags: {0:X}			framework detail, later round
 5d2a994651	BossMod/Debug/DebugCollision.cs	281	review	-	Path: {0}/{1}			framework detail, later round
@@ -4820,7 +4820,7 @@ ddc4e14fe3	BossMod/Debug/DebugCollision.cs	390	review	-	AABB: {0}			framework de
 5891ced777	BossMod/Debug/DebugCollision.cs	433	internal-id	-				
 0dacdb0af0	BossMod/Debug/DebugCollision.cs	435	translate	P2	Copy to Clipboard			framework detail, later round
 080f3ff1f9	BossMod/Debug/DebugCollision.cs	444	review	-	Primitives: {0}			framework detail, later round
-041cf96f61	BossMod/Debug/DebugCollision.cs	449	review	-	[{0}]: {1}x{2}x{3}, material={4:X8}	material=材質#glossary		framework detail, later round
+041cf96f61	BossMod/Debug/DebugCollision.cs	449	review	-	[{0}]: {1}x{2}x{3}, material={4:X8}			framework detail, later round
 2dd6794f45	BossMod/Debug/DebugCollision.cs	453	review	-	Child 1 (+{0})			framework detail, later round
 e9ba5516d4	BossMod/Debug/DebugCollision.cs	454	review	-	Child 2 (+{0})			framework detail, later round
 241e77cc98	BossMod/Debug/DebugCollision.cs	461	review	-	Resource: {0:X} '{1}'			framework detail, later round
@@ -5239,7 +5239,7 @@ cc30198556	BossMod/Framework/ActionManagerEx.cs	654	log	-	[AMEx] UAL #{0} {1} @ 
 ca5a93a4aa	BossMod/Framework/Camera.cs	58	preserve	-	world_overlay			
 1dcb85054f	BossMod/Framework/DTRProvider.cs	17	internal-id	-	bmr-autorotation			DTR entry id
 45d793237e	BossMod/Framework/DTRProvider.cs	18	internal-id	-	bmr-ai			DTR entry id
-7b8b8853ac	BossMod/Framework/DTRProvider.cs	28	translate	P1	Left Click => Toggle Enabled		左鍵點擊 => 切換啟用	
+7b8b8853ac	BossMod/Framework/DTRProvider.cs	28	translate	P1	Left Click => Toggle Enabled		按滑鼠左鍵以開啟或關閉 AI	
 f2c8db2248	BossMod/Framework/DTRProvider.cs	48	translate	P1	Idle		待命	
 edcbb4b4e5	BossMod/Framework/DTRProvider.cs	48	translate	P1	Disabled		停用	
 676c267bc2	BossMod/Framework/DTRProvider.cs	49	preserve	-	bmr: 			plugin abbreviation
@@ -6078,7 +6078,7 @@ cf7a371e0a	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	309	re
 609d063d7d	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	320	review	-	Donut AOE {0}			encounter module, later round
 f761dc5d74	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	331	review	-	AOE resolves			encounter module, later round
 c88acf6c0c	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	333	review	-	Stacks resolve			encounter module, later round
-96acb63660	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	339	review	-	Towers spawn	spawn=生成#glossary		encounter module, later round
+96acb63660	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	339	review	-	Towers spawn			encounter module, later round
 55b071125f	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	341	review	-	Line AOE			encounter module, later round
 9f29509a44	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	346	review	-	Arena split			encounter module, later round
 cb83d2c827	BossMod/Modules/Dawntrail/Extreme/Ex5Necron/Ex5NecronStates.cs	347	review	-	Tank swap	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0		encounter module, later round
@@ -6739,7 +6739,7 @@ ca3591438f	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenSta
 89e932f347	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	96	review	-	Checkerboard 10			encounter module, later round
 e31eae5dcd	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	98	review	-	Half room cleave 2			encounter module, later round
 57f533f288	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	100	review	-	Stack resolves	Stack=數量#Addon:4613:0		encounter module, later round
-0a2cae9211	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	106	review	-	Spawn dancers	spawn=生成#glossary		encounter module, later round
+0a2cae9211	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	106	review	-	Spawn dancers			encounter module, later round
 0c2b95fb44	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	107	review	-	Circle AOE			encounter module, later round
 0d42d66c2e	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	117	review	-	donut			encounter module, later round
 f44fa20aa6	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	117	review	-	circle			encounter module, later round
@@ -6776,7 +6776,7 @@ f3e0ebb4da	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenSta
 0f61149c78	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	204	review	-	Half room cleave 1			encounter module, later round
 7d58ddd893	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	205	review	-	Half room cleave 2			encounter module, later round
 22cacc0cf6	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	206	review	-	Stored stack resolves			encounter module, later round
-1c9c872928	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	213	review	-	Spawn dancers	spawn=生成#glossary		encounter module, later round
+1c9c872928	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	213	review	-	Spawn dancers			encounter module, later round
 cb5f1b5ab0	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	214	review	-	Circle AOE			encounter module, later round
 68463dc69c	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	224	review	-	donut			encounter module, later round
 6532e03137	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/M05SDancingGreenStates.cs	224	review	-	circle			encounter module, later round
@@ -6889,10 +6889,10 @@ de37ce08c1	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs
 69a55d47cf	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	121	review	-	Add Phase	Phase=工程#Addon:6638:0		encounter module, later round
 329356328f	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	123	review	-	2x Mu + 1x Yan targetable			encounter module, later round
 0ddb68e29d	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	124	review	-	GimmeCat targetable			encounter module, later round
-69eb582f7f	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	127	review	-	2x Mu + 2x Featheray spawn	spawn=生成#glossary		encounter module, later round
-b7684f95dc	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	130	review	-	Yan, GimmeCat, Jabberwock spawn	spawn=生成#glossary		encounter module, later round
+69eb582f7f	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	127	review	-	2x Mu + 2x Featheray spawn			encounter module, later round
+b7684f95dc	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	130	review	-	Yan, GimmeCat, Jabberwock spawn			encounter module, later round
 6483623b4e	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	132	review	-	Raidwide			encounter module, later round
-f08a6dce00	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	134	review	-	Yan, GimmeCat, Jabberwock, 2x Mu, 2x FeatherRay spawn	spawn=生成#glossary		encounter module, later round
+f08a6dce00	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	134	review	-	Yan, GimmeCat, Jabberwock, 2x Mu, 2x FeatherRay spawn			encounter module, later round
 bf57c9a837	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	135	review	-	Raidwide			encounter module, later round
 1c27042aad	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	138	review	-	Single Style resolves	Single Style=單手塗鴉#Action:39485:0		encounter module, later round
 e140562ec1	BossMod/Modules/Dawntrail/Savage/M06SSugarRiot/M06SSugarRiotStates.cs	150	review	-	River painting			encounter module, later round
@@ -7090,7 +7090,7 @@ effd5a6f52	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeSta
 74adf4405a	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	150	review	-	Knockback 2			encounter module, later round
 e875c525e9	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	152	review	-	Towers resolve			encounter module, later round
 4a69540c4c	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	154	review	-	Baits resolve			encounter module, later round
-3fe6b541db	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	161	review	-	Circle AOEs + pillars spawn	spawn=生成#glossary		encounter module, later round
+3fe6b541db	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	161	review	-	Circle AOEs + pillars spawn			encounter module, later round
 723b9c2005	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	166	review	-	Raidwide			encounter module, later round
 5524f1a9d8	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	171	review	-	Line AOEs + pillars disappear			encounter module, later round
 04570e4965	BossMod/Modules/Dawntrail/Savage/M08SHowlingBlade/M08SHowlingBladeStates.cs	174	review	-	Cross AOEs	Cross=十字快速鍵#Addon:7742:0		encounter module, later round
@@ -8903,7 +8903,7 @@ bfcc159f1f	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	94	r
 f743dc3e9f	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	132	review	-	Stack/spread	Stack=數量#Addon:4613:0		encounter module, later round
 44ba00dc7a	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	141	review	-	Lines			encounter module, later round
 01e84b03a3	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	145	review	-	Crosses			encounter module, later round
-d96209cf34	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	151	review	-	Bubbles spawn	spawn=生成#glossary		encounter module, later round
+d96209cf34	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	151	review	-	Bubbles spawn			encounter module, later round
 19908455fd	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	160	review	-	Chains appear			encounter module, later round
 0ff0b9eb16	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	164	review	-	Stay still			encounter module, later round
 f3ce46a87c	BossMod/Modules/Endwalker/Extreme/Ex7Zeromus/Ex7ZeromusStates.cs	167	review	-	Lines			encounter module, later round
@@ -10207,7 +10207,7 @@ dc6ff95d80	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	455	review	-	Ri
 f65978f7ac	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	468	review	-	Knockback			encounter module, later round
 6c4f1d3181	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	469	review	-	Gaze			encounter module, later round
 03a4f89350	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	471	review	-	Playstation resolve			encounter module, later round
-627b5a1433	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	475	review	-	Meteors spawn	spawn=生成#glossary		encounter module, later round
+627b5a1433	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	475	review	-	Meteors spawn			encounter module, later round
 ca82503bef	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	478	review	-	Meteors enrage			encounter module, later round
 7a0e8c44bb	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	486	review	-	Boss disappears	boss=頭目#glossary		encounter module, later round
 af5317e042	BossMod/Modules/Endwalker/Ultimate/DSW2/DSW2States.cs	487	review	-	Dragons appear			encounter module, later round
@@ -10546,7 +10546,7 @@ d9a1d171dc	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	336	review	-	Tank
 8482ad65e1	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	339	review	-	Tankbuster 2			encounter module, later round
 4f03372c62	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	346	review	-	Trio 1 raidwide			encounter module, later round
 6f38683d6c	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	348	review	-	Boss disappears	boss=頭目#glossary		encounter module, later round
-7fbd9a9185	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	353	review	-	Fists spawn	spawn=生成#glossary		encounter module, later round
+7fbd9a9185	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	353	review	-	Fists spawn			encounter module, later round
 411619dfd0	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	355	review	-	Tethers active			encounter module, later round
 1c93550b24	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	360	review	-	Puddles bait	bait=釣餌#glossary		encounter module, later round
 f2b2f87410	BossMod/Modules/Endwalker/Ultimate/TOP/TOPStates.cs	369	review	-	Bait rotates & jump	bait=釣餌#glossary		encounter module, later round
@@ -10901,7 +10901,7 @@ b2208e2250	BossMod/Modules/Global/MaskedCarnivale/Stage03WaitingForGolem/Stage03
 86bbee4974	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act1.cs	21	review	-	Trivial act. Enemies here are weak to lightning and fire.\nIn Act 2 the Ram's Voice and Ultravibration combo can be useful.\nFlying Sardine for interrupts can be beneficial.	Enemies=敵人#Addon:2943:0;Enemies=討伐敵人#Addon:8334:0;the Ram's Voice=冰凍咆哮#Action:1104:0;Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
 dd545093a6	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act1.cs	29	review	-	Bats are weak to lightning.\nThe wolf is weak to fire.			encounter module, later round
 30bcb7b250	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act1.cs	44	review	-	Malediktus			encounter module, later round
-21af70f25c	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act2.cs	28	review	-	{0} is weak to lightning spells.\nDuring the fight he will spawn 6 beetles.\nIf available use the Ram's Voice + Ultravibration combo for the instant kill.	spawn=生成#glossary;the Ram's Voice=冰凍咆哮#Action:1104:0		encounter module, later round
+21af70f25c	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act2.cs	28	review	-	{0} is weak to lightning spells.\nDuring the fight he will spawn 6 beetles.\nIf available use the Ram's Voice + Ultravibration combo for the instant kill.	the Ram's Voice=冰凍咆哮#Action:1104:0		encounter module, later round
 c19d574e83	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act2.cs	36	review	-	{0} is weak against lightning spells and can be frozen.			encounter module, later round
 df8411f46c	BossMod/Modules/Global/MaskedCarnivale/Stage04GentlemanPreferSwords/Stage04Act2.cs	53	review	-	Malediktus			encounter module, later round
 4bc673c64b	BossMod/Modules/Global/MaskedCarnivale/Stage05TheThreepennyTurtles/Stage05.cs	12	review	-	These turtles have very high defenses.\nBring 1000 Needles or Doom to defeat them.\nAlternatively you can remove their buff with Eerie Soundwave.	Very High=人氣火爆#Addon:15177:0;1000 Needles=千根針#Action:503:0;Eerie Soundwave=怪音波#Action:1902:0		encounter module, later round
@@ -10961,7 +10961,7 @@ b621a6dc9a	BossMod/Modules/Global/MaskedCarnivale/Stage14BlobsInTheWoods/Stage14
 993f62a828	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act1.cs	17	review	-	The cyclops are very slow, but will instantly kill you, if they catch you.\nKite them or kill them with the self-destruct combo. (Toad Oil->Bristle->\nMoonflute->Swiftcast->Self-destruct) If you don't use the self-destruct\ncombo in act 1, you can bring the Final Sting combo for act 2.\n(Off-guard->Bristle->Moonflute->Final Sting)\nDiamondback is highly recommended in act 2.	Self-destruct=自爆#Action:337:0;Toad Oil=油性分泌物#Action:348:0;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0		encounter module, later round
 09269b881b	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act1.cs	31	review	-	Malediktus			encounter module, later round
 78251d704b	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act2.cs	26	review	-	Use Diamondback!			encounter module, later round
-0a01973a7b	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act2.cs	68	review	-	{0} will spawn a cyclops a few seconds into the fight. Make sure\nto kill it before it reaches you. After that you can just slowly take down the\nboss. Use Diamondback to survive the 1111 Tonze Swing. Alternatively\nyou can try the Final Sting combo when he drops to about 75% health.\n(Off-guard->Bristle->Moonflute->Final Sting)	spawn=生成#glossary;boss=頭目#glossary;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0		encounter module, later round
+0a01973a7b	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act2.cs	68	review	-	{0} will spawn a cyclops a few seconds into the fight. Make sure\nto kill it before it reaches you. After that you can just slowly take down the\nboss. Use Diamondback to survive the 1111 Tonze Swing. Alternatively\nyou can try the Final Sting combo when he drops to about 75% health.\n(Off-guard->Bristle->Moonflute->Final Sting)	boss=頭目#glossary;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0		encounter module, later round
 cedd641284	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16Act2.cs	88	review	-	Malediktus			encounter module, later round
 6744b2c6e8	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act1.cs	24	review	-	{0} counters magical damage!			encounter module, later round
 8ca91f7b24	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act1.cs	31	review	-	{0} counters physical damage!	Physical Damage=物理基本性能#Addon:285:0		encounter module, later round
@@ -10969,7 +10969,7 @@ cedd641284	BossMod/Modules/Global/MaskedCarnivale/Stage16SunsetBullevard/Stage16
 40334549e9	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act1.cs	56	review	-	Malediktus			encounter module, later round
 80745da30d	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act2.cs	63	review	-	{0} counters magical damage!			encounter module, later round
 7280fc6630	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act2.cs	77	review	-	{0} counters physical damage!	Physical Damage=物理基本性能#Addon:285:0		encounter module, later round
-9ee57b26ae	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act2.cs	89	review	-	{0} is weak to lightning spells.\nDuring the fight he will spawn one of each claws as known from act 1.\nIf available use the Ram's Voice + Ultravibration combo for instant kill.	spawn=生成#glossary;the Ram's Voice=冰凍咆哮#Action:1104:0		encounter module, later round
+9ee57b26ae	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act2.cs	89	review	-	{0} is weak to lightning spells.\nDuring the fight he will spawn one of each claws as known from act 1.\nIf available use the Ram's Voice + Ultravibration combo for instant kill.	the Ram's Voice=冰凍咆哮#Action:1104:0		encounter module, later round
 7e1829a9e4	BossMod/Modules/Global/MaskedCarnivale/Stage17TheSwordOfMusic/Stage17Act2.cs	108	review	-	Malediktus			encounter module, later round
 e30405f9d4	BossMod/Modules/Global/MaskedCarnivale/Stage18MidsummerNightsExplosion/Stage18Act1.cs	48	review	-	Aim charge at a keg!			encounter module, later round
 4b1ea8e0ef	BossMod/Modules/Global/MaskedCarnivale/Stage18MidsummerNightsExplosion/Stage18Act1.cs	89	review	-	In keg explosion radius!			encounter module, later round
@@ -11001,7 +11001,7 @@ ca12b835e7	BossMod/Modules/Global/MaskedCarnivale/Stage20MissTyphon/Stage20Act3.
 6e16a2d28f	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act1.cs	22	review	-	The first act is fairly easy. Interrupt the Void Blizzards with Flying\nSardine and most of the danger is gone. The Imps are weak against fire spells.\nIn the 2nd act you can start the Final Sting combination at about 50%\nhealth left. (Off-guard->Bristle->Moonflute->Final Sting)	Flying Sardine=投擲沙丁魚#Action:573:0;2nd=第2名#Addon:4583:0;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0		encounter module, later round
 afb0b586ca	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act1.cs	30	review	-	The imps are weak to fire spells and strong against ice.\nInterrupt Void Blizzard with Flying Sardine.	Void Blizzard=虛空暴雪#Action:1697:0;Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
 04ec3d913e	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act1.cs	47	review	-	Malediktus			encounter module, later round
-fea1d536f1	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act2.cs	54	review	-	Interrupt The Rams Keeper with Flying Sardine. You can start the\nFinal Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting).\nThe boss will sometimes spawn an Arena Imp during the fight.	Flying Sardine=投擲沙丁魚#Action:573:0;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0;boss=頭目#glossary;spawn=生成#glossary;arena imp=鬥場小頑童#BNpcName:8120:0		encounter module, later round
+fea1d536f1	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act2.cs	54	review	-	Interrupt The Rams Keeper with Flying Sardine. You can start the\nFinal Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting).\nThe boss will sometimes spawn an Arena Imp during the fight.	Flying Sardine=投擲沙丁魚#Action:573:0;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0;boss=頭目#glossary;arena imp=鬥場小頑童#BNpcName:8120:0		encounter module, later round
 6774093374	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act2.cs	70	review	-	The imps are weak to fire spells and strong against ice.\nInterrupt Void Blizzard with Flying Sardine.	Void Blizzard=虛空暴雪#Action:1697:0;Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
 333c4f8d5c	BossMod/Modules/Global/MaskedCarnivale/Stage21ChimeraOnAHotTinRoof/Stage21Act2.cs	94	review	-	Malediktus			encounter module, later round
 e4106e690d	BossMod/Modules/Global/MaskedCarnivale/Stage22HereComesTheBoom/Stage22Act1.cs	18	review	-	The first act is easy. Kill the grenades in one hit each or they will wipe you.\nIf you gear is bad consider using 1000 Needles.\nFor the 2nd act you should bring Sticky Tongue. In the 2nd act you can start\nthe Final Sting combination at about 50%\nhealth left. (Off-guard->Bristle->Moonflute->Final Sting)	1000 Needles=千根針#Action:503:0;2nd=第2名#Addon:4583:0;Sticky Tongue=滑舌#Action:347:0;Final Sting=最終刺針#Action:919:0;Off-guard=破防#Action:11411:0		encounter module, later round
@@ -11033,7 +11033,7 @@ fa1a5efe6e	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/St
 87ee9dc666	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act1.cs	54	review	-	{0} will reflect all physical damage!	Physical Damage=物理基本性能#Addon:285:0		encounter module, later round
 8e43e1bb08	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act1.cs	62	review	-	You were doomed! Cleanse it with Exuviation or finish the act fast.			encounter module, later round
 861fa8127a	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act1.cs	84	review	-	Malediktus			encounter module, later round
-ad1cccf048	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act2.cs	36	review	-	In this act {0} will reflect all magic attacks.\nHe will also spawn adds that need to be dealed with swiftly\nsince they will spam raidwides. The adds are immune against magic\nand fire attacks.	spawn=生成#glossary		encounter module, later round
+ad1cccf048	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act2.cs	36	review	-	In this act {0} will reflect all magic attacks.\nHe will also spawn adds that need to be dealed with swiftly\nsince they will spam raidwides. The adds are immune against magic\nand fire attacks.			encounter module, later round
 1cec34a8b3	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act2.cs	53	review	-	Kill {0}! Use physical attacks except fire aspected.			encounter module, later round
 8c9119f32f	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act2.cs	60	review	-	{0} will reflect all magic damage!	Magic Damage=魔法基本性能#Addon:288:0		encounter module, later round
 0804b735f5	BossMod/Modules/Global/MaskedCarnivale/Stage25DirtyRottenAzulmagia/Stage25Act2.cs	68	review	-	You were doomed! Cleanse it with Exuviation or finish the act fast.			encounter module, later round
@@ -11056,26 +11056,26 @@ f53d983390	BossMod/Modules/Global/MaskedCarnivale/Stage26PapaMia/Stage26Act2.cs	
 642d613d46	BossMod/Modules/Global/MaskedCarnivale/Stage26PapaMia/Stage26Act2.cs	118	review	-	Dispel {0} with Eerie Soundwave!	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0;Eerie Soundwave=怪音波#Action:1902:0		encounter module, later round
 cba65d4054	BossMod/Modules/Global/MaskedCarnivale/Stage26PapaMia/Stage26Act2.cs	126	review	-	Electrocution on you! Cleanse it with Exuviation.			encounter module, later round
 3149eed529	BossMod/Modules/Global/MaskedCarnivale/Stage26PapaMia/Stage26Act2.cs	147	review	-	Malediktus			encounter module, later round
-1206ac0508	BossMod/Modules/Global/MaskedCarnivale/Stage27LockUpYourSnorters/Stage27.cs	154	review	-	{0} will spawn Bombs and Magitek Explosives throughout the fight.\nUse Snort to push away Bombs from Magitek Explosives and bait Fireballs\naway from the MEs. Meanwhile destroy the MEs asap because they will blow\nup on their own after about 35s. If any ME detonates you will be wiped.\nThe MEs are weak against water abilities and strong against fire attacks.	spawn=生成#glossary;bait=釣餌#glossary		encounter module, later round
+1206ac0508	BossMod/Modules/Global/MaskedCarnivale/Stage27LockUpYourSnorters/Stage27.cs	154	review	-	{0} will spawn Bombs and Magitek Explosives throughout the fight.\nUse Snort to push away Bombs from Magitek Explosives and bait Fireballs\naway from the MEs. Meanwhile destroy the MEs asap because they will blow\nup on their own after about 35s. If any ME detonates you will be wiped.\nThe MEs are weak against water abilities and strong against fire attacks.	bait=釣餌#glossary		encounter module, later round
 3be58cbb9a	BossMod/Modules/Global/MaskedCarnivale/Stage27LockUpYourSnorters/Stage27.cs	171	review	-	A {0} spawned, destroy it asap.			encounter module, later round
 347cfdd58d	BossMod/Modules/Global/MaskedCarnivale/Stage27LockUpYourSnorters/Stage27.cs	184	review	-	Explosion in ca.: {0:f1}s			encounter module, later round
 d25334bad5	BossMod/Modules/Global/MaskedCarnivale/Stage27LockUpYourSnorters/Stage27.cs	211	review	-	Malediktus			encounter module, later round
 183d71f224	BossMod/Modules/Global/MaskedCarnivale/Stage28DangerousWhenDead/Stage28.cs	50	review	-	Heal to full before cast ends!			encounter module, later round
 4ec57bfd6a	BossMod/Modules/Global/MaskedCarnivale/Stage28DangerousWhenDead/Stage28.cs	51	review	-	Summons adds! (Kill with fire!)			encounter module, later round
-b0bc6937e9	BossMod/Modules/Global/MaskedCarnivale/Stage28DangerousWhenDead/Stage28.cs	103	review	-	{0} will spawn upto 4 waves of adds which are weak to fire.\nA way to quickly heal yourself to full is mandatory and a ranged fire\nability such as Mustard Bomb and Flying Sardine for interrupts\nare highly recommended.	spawn=生成#glossary;Mustard Bomb=芥末炸彈#Action:12909:0;Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
+b0bc6937e9	BossMod/Modules/Global/MaskedCarnivale/Stage28DangerousWhenDead/Stage28.cs	103	review	-	{0} will spawn upto 4 waves of adds which are weak to fire.\nA way to quickly heal yourself to full is mandatory and a ranged fire\nability such as Mustard Bomb and Flying Sardine for interrupts\nare highly recommended.	Mustard Bomb=芥末炸彈#Action:12909:0;Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
 2422817b38	BossMod/Modules/Global/MaskedCarnivale/Stage28DangerousWhenDead/Stage28.cs	124	review	-	Malediktus			encounter module, later round
 f2d518dd65	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act1.cs	40	review	-	GTFO from boss! (Distance based charge)	boss=頭目#glossary;Distance=距離#Addon:6691:0		encounter module, later round
 b7c34a0a67	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act1.cs	43	review	-	Pyretic, stop everything! Dodge the AOE after it runs out.	Dodge=迴避#Addon:726:0		encounter module, later round
 5d3db681c5	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act1.cs	68	review	-	For this act Exuviation and Diamondback are mandatory.\nBringing Flying Sardine, lightning and wind spells is higly recommended.	Flying Sardine=投擲沙丁魚#Action:573:0		encounter module, later round
 1c65a31182	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act1.cs	91	review	-	Malediktus			encounter module, later round
 43f67c4909	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	48	review	-	Diamondback! (Multiple raidwides + knockbacks)			encounter module, later round
-2e94d2b776	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	50	review	-	Raidwide + Tornados spawn	spawn=生成#glossary		encounter module, later round
+2e94d2b776	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	50	review	-	Raidwide + Tornados spawn			encounter module, later round
 aaec7153d6	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	51	review	-	Spawns hands. Focus left hand first.	Focus=主要活動#Addon:102637:0		encounter module, later round
 8b3d3eaccc	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	52	review	-	Prepare to use Excuviation to remove debuff			encounter module, later round
 25f662d57c	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	146	review	-	{0} will drain all your MP, kill it fast!			encounter module, later round
 8782832521	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	156	review	-	{0} will do multiple raidwides, kill it fast!			encounter module, later round
 0b330fd1d4	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	163	review	-	You were doomed! Cleanse it with Exuviation.			encounter module, later round
-1785d05f7d	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	171	review	-	{0} will cast Throttle on you which needs to be\ncleansed with Excuviation. It will also spawn two hands which need to be\nkilled asap. Focus the left hand first because it will drain all your MP.	spawn=生成#glossary;Focus=主要活動#Addon:102637:0		encounter module, later round
+1785d05f7d	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	171	review	-	{0} will cast Throttle on you which needs to be\ncleansed with Excuviation. It will also spawn two hands which need to be\nkilled asap. Focus the left hand first because it will drain all your MP.	Focus=主要活動#Addon:102637:0		encounter module, later round
 35d270951c	BossMod/Modules/Global/MaskedCarnivale/Stage29RedFraughtAndBlue/Stage29Act2.cs	197	review	-	Malediktus			encounter module, later round
 dc2e202952	BossMod/Modules/Global/MaskedCarnivale/Stage30TheCatchOfTheSiegfried/Stage30Act1.cs	30	review	-	Reflect magic damage for 30s	Reflect=反射#Addon:848:0;Reflect=記入投影範本#Addon:11959:0;Magic Damage=魔法基本性能#Addon:288:0		encounter module, later round
 7205f40a03	BossMod/Modules/Global/MaskedCarnivale/Stage30TheCatchOfTheSiegfried/Stage30Act1.cs	32	review	-	Applies bind, prepare to use Excuviation!			encounter module, later round
@@ -11154,7 +11154,7 @@ b6efa8bd73	BossMod/Modules/Heavensward/Alliance/A34Scathach/A34Scathach.cs	27	re
 08b03823d7	BossMod/Modules/Heavensward/Alliance/A35Diabolos/A35Diabolos.cs	9	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
 db69d19909	BossMod/Modules/Heavensward/Alliance/A36DiabolosHollow/A36DiabolosHollow.cs	19	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
 c8644cb9ee	BossMod/Modules/Heavensward/DeepDungeon/DD100NybethObdilord.cs	30	review	-	Summoning the corse, incoming Adds! \nRemember to use a resolution to make them permanently disappear			encounter module, later round
-5738aa43dd	BossMod/Modules/Heavensward/DeepDungeon/DD100NybethObdilord.cs	36	review	-	There is 3 sets of adds that spawn at HP %'s -> (90%, 65%, 40%) \nA resolution can make the adds permanently disappear once they are at 0% HP/the corpse are just laying on the floor.\nResolution is also does high damage to the adds + 0.3% to the Boss\nSolo tip: Either pop a resolution on all add packs, or pop lust -> resolution on 2nd ad pack. Make sure to keep regen up!	spawn=生成#glossary;Resolution=解析度#Addon:4027:0;Resolution=解析度設定#Addon:4163:0;boss=頭目#glossary;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0;2nd=第2名#Addon:4583:0		encounter module, later round
+5738aa43dd	BossMod/Modules/Heavensward/DeepDungeon/DD100NybethObdilord.cs	36	review	-	There is 3 sets of adds that spawn at HP %'s -> (90%, 65%, 40%) \nA resolution can make the adds permanently disappear once they are at 0% HP/the corpse are just laying on the floor.\nResolution is also does high damage to the adds + 0.3% to the Boss\nSolo tip: Either pop a resolution on all add packs, or pop lust -> resolution on 2nd ad pack. Make sure to keep regen up!	Resolution=解析度#Addon:4027:0;Resolution=解析度設定#Addon:4163:0;boss=頭目#glossary;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0;2nd=第2名#Addon:4583:0		encounter module, later round
 2768a87a9e	BossMod/Modules/Heavensward/DeepDungeon/DD100NybethObdilord.cs	55	preserve	-	LegendofIceman			
 8c32dff97d	BossMod/Modules/Heavensward/DeepDungeon/DD10PalaceDeathgaze.cs	36	preserve	-	LegendofIceman			
 c653c8bc34	BossMod/Modules/Heavensward/DeepDungeon/DD110Alicanto.cs	36	preserve	-	LegendofIceman			
@@ -11167,7 +11167,7 @@ a251a0c8f5	BossMod/Modules/Heavensward/DeepDungeon/DD140AhPuch.cs	46	review	-	Ra
 0b08a29728	BossMod/Modules/Heavensward/DeepDungeon/DD140AhPuch.cs	64	preserve	-	LegendofIceman			
 53b59a6639	BossMod/Modules/Heavensward/DeepDungeon/DD150Tisiphone.cs	29	review	-	Heavy Raidwide damage! Also killing any add that is currently up	Heavy=加重#Addon:12480:0		encounter module, later round
 5d53ebad74	BossMod/Modules/Heavensward/DeepDungeon/DD150Tisiphone.cs	58	review	-	Boss is life stealing from the succubus	boss=頭目#glossary		encounter module, later round
-c164063b07	BossMod/Modules/Heavensward/DeepDungeon/DD150Tisiphone.cs	69	review	-	{0} will spawn 4 zombies, you can either kite them or kill them. The BloodRain raidwide will also kill them if they're still alive. \nThe boss will also life-steal however much HP is left of the Succubus, you're choice if you want to kill it or not.	spawn=生成#glossary;boss=頭目#glossary		encounter module, later round
+c164063b07	BossMod/Modules/Heavensward/DeepDungeon/DD150Tisiphone.cs	69	review	-	{0} will spawn 4 zombies, you can either kite them or kill them. The BloodRain raidwide will also kill them if they're still alive. \nThe boss will also life-steal however much HP is left of the Succubus, you're choice if you want to kill it or not.	boss=頭目#glossary		encounter module, later round
 2aa4db6881	BossMod/Modules/Heavensward/DeepDungeon/DD150Tisiphone.cs	92	preserve	-	LegendofIceman			
 9e47e29135	BossMod/Modules/Heavensward/DeepDungeon/DD160Todesritter.cs	145	preserve	-	LegendofIceman			
 e32d2f88d0	BossMod/Modules/Heavensward/DeepDungeon/DD170Yulunggu.cs	67	review	-	Pull boss out of puddle!	pull=開怪#glossary;boss=頭目#glossary		encounter module, later round
@@ -11909,7 +11909,7 @@ c2948e7776	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4Queens
 f88ef72e43	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	215	review	-	Flames	Flames=不滅隊#Addon:15469:0		encounter module, later round
 c7394ae373	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	218	review	-	Face gunner			encounter module, later round
 fd9d1bfc12	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	222	review	-	Face turret			encounter module, later round
-2365e637c9	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	231	review	-	Spawn turrets	spawn=生成#glossary		encounter module, later round
+2365e637c9	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	231	review	-	Spawn turrets			encounter module, later round
 4b15fcdc26	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	235	review	-	Turret tankbusters			encounter module, later round
 11af25f2f2	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	238	review	-	Move/stay			encounter module, later round
 7604fce630	BossMod/Modules/Shadowbringers/Foray/DelubrumReginaeSavage/DRS4QueensGuard/DRS4States.cs	257	review	-	Face gunner			encounter module, later round
@@ -12501,7 +12501,7 @@ c3165f7560	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	27	re
 d620591f67	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	34	review	-	Spreads resolve			encounter module, later round
 a962117101	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	37	review	-	Cone AOE			encounter module, later round
 9ee1c2d3d0	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	39	review	-	Tankbuster			encounter module, later round
-7433dd616e	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	45	review	-	Feathers spawn	spawn=生成#glossary		encounter module, later round
+7433dd616e	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	45	review	-	Feathers spawn			encounter module, later round
 6b461e457e	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	56	review	-	Feathers targetable			encounter module, later round
 f9bfb8c686	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	59	review	-	Spreadmarkers appear			encounter module, later round
 06657c1695	BossMod/Modules/Stormblood/Extreme/Ex7Suzaku/Ex7SuzakuStates.cs	60	review	-	Spreads resolve			encounter module, later round
@@ -12639,10 +12639,10 @@ fd478a5a84	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates
 f08b0e745b	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	54	review	-	In/Out AOE			encounter module, later round
 1f8c0ec646	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	55	review	-	Inverse of previous AOE			encounter module, later round
 7c7eea2b6f	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	60	review	-	Raidwide			encounter module, later round
-021a3e82c2	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	66	review	-	Spawn spears	spawn=生成#glossary		encounter module, later round
+021a3e82c2	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	66	review	-	Spawn spears			encounter module, later round
 b90713e723	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	67	review	-	In/Out AOE			encounter module, later round
 2134325766	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	68	review	-	Spears repeat AOE			encounter module, later round
-fc1aeaac39	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	73	review	-	Spawn spears	spawn=生成#glossary		encounter module, later round
+fc1aeaac39	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	73	review	-	Spawn spears			encounter module, later round
 d9b898927e	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	74	review	-	Spreads			encounter module, later round
 9549217555	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	75	review	-	In/Out AOE			encounter module, later round
 b7754cf1ba	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Art/BA1ArtStates.cs	76	review	-	Spreads resolve			encounter module, later round
@@ -12658,7 +12658,7 @@ fdb2cf8e13	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1Owain.c
 09ffdded72	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	45	preserve	-	???			
 5b85d6cc0c	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	50	review	-	Tankbuster			encounter module, later round
 665d3f1566	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	56	review	-	Raidwide			encounter module, later round
-87506088f9	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	62	review	-	Spawn spears	spawn=生成#glossary		encounter module, later round
+87506088f9	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	62	review	-	Spawn spears			encounter module, later round
 12aadfb7c2	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	63	review	-	Switch elements			encounter module, later round
 eae25cf501	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	64	review	-	Circle AOEs			encounter module, later round
 dd5af660bb	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	69	review	-	Switch elements			encounter module, later round
@@ -12676,7 +12676,7 @@ eb56a6e017	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainSt
 603b907c7b	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	99	review	-	Circle AOEs start			encounter module, later round
 c3222805db	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	100	review	-	Spreads resolve			encounter module, later round
 81220f2ca4	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	101	review	-	Circles resolve			encounter module, later round
-702417e748	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	106	review	-	Hands spawn	Hands=手臂#Addon:742:0;Hands=・手臂#Addon:11985:0;spawn=生成#glossary		encounter module, later round
+702417e748	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	106	review	-	Hands spawn	Hands=手臂#Addon:742:0;Hands=・手臂#Addon:11985:0		encounter module, later round
 fe64022c1e	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	107	review	-	Switch elements			encounter module, later round
 5670507dc6	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	108	review	-	Circle AOEs			encounter module, later round
 2c04f76416	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA1Owain/BA1OwainStates.cs	109	review	-	Tankbuster			encounter module, later round
@@ -12700,7 +12700,7 @@ f20dc3824b	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2Raiden
 15d20ee768	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	117	review	-	Spread markers appear			encounter module, later round
 60e67c5b80	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	118	review	-	Baited circles			encounter module, later round
 cf97832bbf	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	119	review	-	Circles resolve			encounter module, later round
-2394ee6c2b	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	120	review	-	Adds spawn	spawn=生成#glossary		encounter module, later round
+2394ee6c2b	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	120	review	-	Adds spawn			encounter module, later round
 6fea324f96	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	121	review	-	Half room cleave starts			encounter module, later round
 78be8294ec	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	122	review	-	AOEs around adds			encounter module, later round
 9368196880	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	123	review	-	Baited circles 1			encounter module, later round
@@ -12710,7 +12710,7 @@ ed79291c1a	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2Raiden
 dd892effb1	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	128	review	-	Enrage start			encounter module, later round
 91032240aa	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	129	review	-	Enrage			encounter module, later round
 dd86fb7953	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	136	review	-	Spread markers appear			encounter module, later round
-9d77c07d28	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	137	review	-	Adds spawn	spawn=生成#glossary		encounter module, later round
+9d77c07d28	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	137	review	-	Adds spawn			encounter module, later round
 20ebb5771f	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	138	review	-	AOEs around adds			encounter module, later round
 2e2df26295	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	141	review	-	Enrage start			encounter module, later round
 f35dd72c92	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA2Raiden/BA2RaidenStates.cs	142	review	-	Enrage			encounter module, later round
@@ -12767,7 +12767,7 @@ a00338c1f4	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/B
 3b2bbba9f7	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/BA3AbsoluteVirtueStates.cs	127	review	-	Half room cleaves 3			encounter module, later round
 7f6c86fcd1	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/BA3AbsoluteVirtueStates.cs	129	review	-	Proximity AOE appears			encounter module, later round
 ae02f3cb4c	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/BA3AbsoluteVirtueStates.cs	130	review	-	Proximity AOE resolves			encounter module, later round
-342ea4b18a	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/BA3AbsoluteVirtueStates.cs	135	review	-	Adds spawn	spawn=生成#glossary		encounter module, later round
+342ea4b18a	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/BA3AbsoluteVirtueStates.cs	135	review	-	Adds spawn			encounter module, later round
 f2750f9d20	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA3AbsoluteVirtue/DarkBrightAuroraTowers.cs	51	review	-	Stand in a tower of opposite tether element!			encounter module, later round
 003ab3cf54	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA4ProtoOzma/BA4ProtoOzma.cs	38	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
 a43d74ea94	BossMod/Modules/Stormblood/Foray/BaldesionArsenal/BA4ProtoOzma/BA4ProtoOzmaStates.cs	25	preserve	-	???			
@@ -13073,7 +13073,7 @@ ccc4b7b8d1	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	190	review	-	Kno
 cb6958cb25	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	197	review	-	Incinerate 1			encounter module, later round
 4f56310332	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	199	review	-	Incinerate 2			encounter module, later round
 9b01dee74a	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	200	review	-	Incinerate 3			encounter module, later round
-013a953754	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	206	review	-	Nails spawn	spawn=生成#glossary		encounter module, later round
+013a953754	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	206	review	-	Nails spawn			encounter module, later round
 7b71b65abf	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	208	review	-	Searing wind start	Searing Wind=熱風#Action:1530:0;Searing Wind=灼熱#Status:376:0		encounter module, later round
 8f7554adcc	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	209	review	-	Eruption baits			encounter module, later round
 8eccc9d4fb	BossMod/Modules/Stormblood/Ultimate/UWU/UWUStates.cs	214	review	-	Searing wind end	Searing Wind=熱風#Action:1530:0;Searing Wind=灼熱#Status:376:0		encounter module, later round
@@ -13196,7 +13196,7 @@ a0ae675168	BossMod/Network/PacketDecoder.cs	60	review	-	 fail-in-combat			framew
 59a7dd2b85	BossMod/Network/PacketDecoder.cs	61	review	-	from {0} '{1}' u={2:X4} {3:X4}			framework detail, later round
 5fc901b4ad	BossMod/Network/PacketDecoder.cs	62	review	-	{0} items, {1:X} error			framework detail, later round
 26660a6817	BossMod/Network/PacketDecoder.cs	64	review	-	{0}x {1} (stackable={2}), error={3}			framework detail, later round
-d37810846e	BossMod/Network/PacketDecoder.cs	65	review	-	{0}x {1} at {2} minus {3} tax in {4} town; type={5}	tax=稅金#glossary		framework detail, later round
+d37810846e	BossMod/Network/PacketDecoder.cs	65	review	-	{0}x {1} at {2} minus {3} tax in {4} town; type={5}			framework detail, later round
 b78c6fea95	BossMod/Network/PacketDecoder.cs	67	review	-	{0:X} '{1}', change={2}, flags={3:X16} (town={4}, selling={5}), custom message={6}			framework detail, later round
 67b00374d5	BossMod/Network/PacketDecoder.cs	69	review	-	, rank={0}/{1}/{2}, pad={3:X2}			framework detail, later round
 af09ea06c8	BossMod/Network/PacketDecoder.cs	70	review	-	, rank={0}, pad={1:X2}{2:X4}			framework detail, later round
@@ -13852,7 +13852,7 @@ bd1f332133	BossMod/Replay/Analysis/ParticipantInfo.cs	159	review	-	Actor{0:X}			
 f507d85f97	BossMod/Replay/Analysis/ParticipantInfo.cs	163	preserve	-	_Gen_			
 f5b2601706	BossMod/Replay/Analysis/ParticipantInfo.cs	166	preserve	-	?			
 29a560e52c	BossMod/Replay/Analysis/ParticipantInfo.cs	168	preserve	-	{0}-{1}			
-6c75665a61	BossMod/Replay/Analysis/ParticipantInfo.cs	171	review	-	 (spawn during fight)	spawn=生成#glossary		framework detail, later round
+6c75665a61	BossMod/Replay/Analysis/ParticipantInfo.cs	171	review	-	 (spawn during fight)			framework detail, later round
 179a358c14	BossMod/Replay/Analysis/ParticipantInfo.cs	174	review	-	, ??? type			framework detail, later round
 618c666a25	BossMod/Replay/Analysis/ParticipantInfo.cs	175	preserve	-				
 309e63b767	BossMod/Replay/Analysis/ParticipantInfo.cs	175	review	-	, {0} type			framework detail, later round
@@ -13976,14 +13976,14 @@ eff1b9b5fb	BossMod/Replay/ReplayManagementConfig.cs	5	translate	P1	Replays		回�
 a624e28dff	BossMod/Replay/ReplayManagementConfig.cs	8	translate	P1	Show replay management UI	replay=回顧記錄#glossary	顯示回顧記錄管理介面	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 e5297b5a54	BossMod/Replay/ReplayManagementConfig.cs	11	translate	P1	Show chat alert when a duty with no module is entered or recorded		進入或錄製沒有模組的任務時，在訊息視窗顯示提醒	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 3f811e02da	BossMod/Replay/ReplayManagementConfig.cs	14	translate	P1	Auto record replays on duty start/end or outdoor module start/end		任務開始／結束或野外模組開始／結束時自動錄製回顧記錄	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
-84f2dde14d	BossMod/Replay/ReplayManagementConfig.cs	17	translate	P1	Auto record in Duty Recorder replays	Duty Recorder=任務回顧#Addon:3050:0	在任務回顧中自動錄製	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+84f2dde14d	BossMod/Replay/ReplayManagementConfig.cs	17	translate	P1	Auto record in Duty Recorder replays	Duty Recorder=任務回顧#Addon:3050:0	播放「任務回顧」中的回顧記錄時自動錄製	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 cd76bff43d	BossMod/Replay/ReplayManagementConfig.cs	17	translate	P1	Requires auto-record to be turned on		需要開啟自動錄製	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 648f4656c4	BossMod/Replay/ReplayManagementConfig.cs	20	translate	P1	Max replays to keep before removal		刪除前保留的回顧記錄上限	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 7ea8fc0091	BossMod/Replay/ReplayManagementConfig.cs	24	translate	P1	Record and store server packets in the replay	replay=回顧記錄#glossary	在回顧記錄中錄製並儲存伺服器封包	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 fe403124fb	BossMod/Replay/ReplayManagementConfig.cs	27	translate	P1	Dump server packets into dalamud.log	!Dalamud=Dalamud#glossary	將伺服器封包傾印到 dalamud.log	wrapped at use: ConfigUI.DrawNode
 85095d01d5	BossMod/Replay/ReplayManagementConfig.cs	30	translate	P1	Ignore packets for other players when dumping to dalamud.log	Other Players=其他玩家#Addon:7979:0;!Dalamud=Dalamud#glossary	傾印到 dalamud.log 時忽略其他玩家的封包	wrapped at use: ConfigUI.DrawNode
 279de44dff	BossMod/Replay/ReplayManagementConfig.cs	33	translate	P1	Dump client packets into dalamud.log	!Dalamud=Dalamud#glossary	將用戶端封包傾印到 dalamud.log	wrapped at use: ConfigUI.DrawNode
-0c720d2972	BossMod/Replay/ReplayManagementConfig.cs	36	translate	P1	Format for recorded logs		錄製記錄的格式	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
+0c720d2972	BossMod/Replay/ReplayManagementConfig.cs	36	translate	P1	Format for recorded logs		錄製用的記錄檔格式	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 32e13d4e4f	BossMod/Replay/ReplayManagementConfig.cs	39	translate	P1	Open previously open replays on plugin reload	plugin=插件#glossary	重新載入插件時開啟先前開啟的回顧記錄	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 7fdb427a53	BossMod/Replay/ReplayManagementConfig.cs	42	translate	P1	Remember playback position for previously opened replays		記住先前開啟之回顧記錄的播放位置	wrapped at use: ConfigUI.DrawNode / UICombo.EnumString
 b098fe4fb4	BossMod/Replay/ReplayManagementConfig.cs	48	preserve	-				
@@ -14049,14 +14049,14 @@ b42a12960a	BossMod/Replay/ReplayManager.cs	175	internal-id	-	ctx
 a6d1ad18aa	BossMod/Replay/ReplayManager.cs	186	translate	P1	Convert to short text	Convert=轉換#Addon:8647:0;Convert=確定#Addon:13730:0;Convert=變為界內#Addon:13735:0	轉換為簡短文字	
 5e3b4cd1e9	BossMod/Replay/ReplayManager.cs	188	translate	P1	Convert to uncompressed binary	Convert=轉換#Addon:8647:0;Convert=確定#Addon:13730:0;Convert=變為界內#Addon:13735:0	轉換為未壓縮二進位	
 86fd5a902a	BossMod/Replay/ReplayManager.cs	190	translate	P1	Convert to compressed binary	Convert=轉換#Addon:8647:0;Convert=確定#Addon:13730:0;Convert=變為界內#Addon:13735:0	轉換為壓縮二進位	
-cdbbdf0b58	BossMod/Replay/ReplayManager.cs	196	translate	P1	Unload		卸載	
+cdbbdf0b58	BossMod/Replay/ReplayManager.cs	196	translate	P1	Unload		解除載入	
 a1541ab139	BossMod/Replay/ReplayManager.cs	196	translate	P1	Cancel		取消	
 4bf813e91a	BossMod/Replay/ReplayManager.cs	206	preserve	-	{0}			
 d0d3ca7a7d	BossMod/Replay/ReplayManager.cs	219	translate	P1	Select all	Select All=全選#Addon:14923:0	全選	
 7fabb5c487	BossMod/Replay/ReplayManager.cs	219	translate	P1	Unselect all	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	全部解除選擇	
 cca290fc68	BossMod/Replay/ReplayManager.cs	227	translate	P1	Analyze selected		分析所選	
-cb885d7660	BossMod/Replay/ReplayManager.cs	232	translate	P1	Unload selected		卸載所選	
-22ce080d79	BossMod/Replay/ReplayManager.cs	242	translate	P1	Unload all		全部卸載	
+cb885d7660	BossMod/Replay/ReplayManager.cs	232	translate	P1	Unload selected		解除載入所選項目	
+22ce080d79	BossMod/Replay/ReplayManager.cs	242	translate	P1	Unload all		解除載入全部項目	
 5d36c883d5	BossMod/Replay/ReplayManager.cs	257	internal-id	-				
 39809b7b4d	BossMod/Replay/ReplayManager.cs	259	preserve	-	...			
 f71d836665	BossMod/Replay/ReplayManager.cs	261	preserve	-	select_log			
