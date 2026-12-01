@@ -40,13 +40,21 @@ public sealed class ModuleViewer : IDisposable
         var expansionNames = Enum.GetNames<BossModuleInfo.Expansion>();
         for (var i = 0; i < (int)BossModuleInfo.Expansion.Count; ++i)
         {
-            _expansions[i] = (expansionNames[i], defaultIcon);
+            _expansions[i] = ((BossModuleInfo.Expansion)i == BossModuleInfo.Expansion.Global ? Loc.T("Global") : expansionNames[i], defaultIcon);
         }
 
         var categoryNames = Enum.GetNames<BossModuleInfo.Category>();
         for (var i = 0; i < (int)BossModuleInfo.Category.Count; ++i)
         {
-            _categories[i] = (categoryNames[i], defaultIcon);
+            _categories[i] = ((BossModuleInfo.Category)i switch
+            {
+                BossModuleInfo.Category.Uncategorized => Loc.T("Uncategorized"),
+                BossModuleInfo.Category.Extreme => Loc.T("Extreme"),
+                BossModuleInfo.Category.Savage => Loc.T("Savage"),
+                BossModuleInfo.Category.Unreal => Loc.T("Unreal"),
+                BossModuleInfo.Category.Alliance => Loc.T("Alliance"),
+                _ => categoryNames[i]
+            }, defaultIcon);
         }
 
         var exVersion = Service.LuminaSheet<ExVersion>()!;

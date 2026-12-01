@@ -5,7 +5,7 @@ using Dalamud.Bindings.ImGui;
 namespace BossMod;
 
 public sealed class ColumnPlannerTrackStrategy(Timeline timeline, StateMachineTree tree, List<int> phaseBranches, StrategyConfig config, int level, BossModuleRegistry.Info? moduleInfo, StrategyValue defaultOverride)
-    : ColumnPlannerTrack(timeline, tree, phaseBranches, config.UIName)
+    : ColumnPlannerTrack(timeline, tree, phaseBranches, Loc.T(config.UIName))
 {
     public StrategyValue DefaultOverride = defaultOverride;
 
@@ -36,7 +36,7 @@ public sealed class ColumnPlannerTrackStrategy(Timeline timeline, StateMachineTr
 
         if (DefaultOverride != default)
         {
-            Timeline.AddTooltip([config.Options[DefaultOverride.Option].DisplayName]);
+            Timeline.AddTooltip([Loc.T(config.Options[DefaultOverride.Option].DisplayName)]);
             Timeline.AddTooltip([
                 "This value applies to the whole encounter, but will be overridden by entries.",
                 $"It can be changed by selecting \"{Name}\" at the top of the timeline."
