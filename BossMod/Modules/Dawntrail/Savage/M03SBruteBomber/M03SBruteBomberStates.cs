@@ -69,7 +69,7 @@ sealed class M03SBruteBomberStates : StateMachineBuilder
             .ActivateOnEnter<QuadrupleLariatOut>(activateComponents && allowOut)
             .ActivateOnEnter<QuadrupleLariatIn>(activateComponents && allowIn)
             .ActivateOnEnter<BlazingLariat>(activateComponents);
-        ComponentCondition<BlazingLariat>(id + 1, 0.8f, comp => comp.NumCasts > 0, Loc.FDeferred("{0} + Spread/Pairs", (!allowIn ? Loc.T("Out") : !allowOut ? Loc.T("In") : Loc.T("In/Out"))))
+        ComponentCondition<BlazingLariat>(id + 1, 0.8f, comp => comp.NumCasts > 0, Loc.FDeferred("{0} + Spread/Pairs", (!allowIn ? "Out" : !allowOut ? "In" : "In/Out")))
             .DeactivateOnExit<OctupleLariatOut>(allowOut)
             .DeactivateOnExit<OctupleLariatIn>(allowIn)
             .DeactivateOnExit<QuadrupleLariatOut>(allowOut)

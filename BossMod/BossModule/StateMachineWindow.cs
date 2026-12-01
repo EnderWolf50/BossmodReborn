@@ -17,9 +17,9 @@ public sealed class StateMachineWindow : UIWindow
     {
         if (ImGui.CollapsingHeader(Loc.Label("Settings")))
         {
-            ImGui.Checkbox(Loc.T("Draw unnamed nodes"), ref _col.DrawUnnamedNodes);
-            ImGui.Checkbox(Loc.T("Draw tankbuster nodes only"), ref _col.DrawTankbusterNodesOnly);
-            ImGui.Checkbox(Loc.T("Draw raidwide nodes only"), ref _col.DrawRaidwideNodesOnly);
+            ImGui.Checkbox(Loc.Label("Draw unnamed nodes"), ref _col.DrawUnnamedNodes);
+            ImGui.Checkbox(Loc.Label("Draw tankbuster nodes only"), ref _col.DrawTankbusterNodesOnly);
+            ImGui.Checkbox(Loc.Label("Draw raidwide nodes only"), ref _col.DrawRaidwideNodesOnly);
         }
 
         _timeline.CurrentTime = null;

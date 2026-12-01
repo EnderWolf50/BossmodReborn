@@ -202,7 +202,7 @@ sealed class P3ApocalypseDarkWater(BossModule module) : Components.UniformStackS
             _swaps += $"{(_swaps.Length > 0 ? ", " : "")}{Raid[slot]?.Name} <-> {Raid[partnerSlot]?.Name}";
         }
         //ReportError($"FOO: {debugSwap:X2} == {_swaps}");
-        _swaps = Loc.FDeferred("Swaps: {0}", (_swaps.Length > 0 ? _swaps : Loc.T("none")));
+        _swaps = Loc.FDeferred("Swaps: {0}", (_swaps.Length > 0 ? _swaps : "none"));
     }
 
     private bool IsSwapValid(BitMask assignmentSwaps, ReadOnlySpan<int> slotPerAssignment)

@@ -114,7 +114,7 @@ sealed class M05SDancingGreenStates : StateMachineBuilder
         {
             var offset = id + (uint)(0x10u * (i + 1));
             var time = i == 1 ? 0.3f : 2.4f;
-            var pattern = (i & 1) == 0 ? Loc.T("donut") : Loc.T("circle");
+            var pattern = (i & 1) == 0 ? "donut" : "circle";
             var desc = i == 1 ? "Bait 1" : Loc.FDeferred("Bait {0} + {1} + cone repeat", i, pattern);
             var casts = i;
 
@@ -221,7 +221,7 @@ sealed class M05SDancingGreenStates : StateMachineBuilder
         {
             var offset = id + (uint)(0x20u * (i + 1));
             var time = i == 1 ? 0.3f : 2.4f;
-            var pattern = (i & 1) == 0 ? Loc.T("donut") : Loc.T("circle");
+            var pattern = (i & 1) == 0 ? "donut" : "circle";
             var desc = i == 1 ? "Bait 1" : Loc.FDeferred("Bait {0} + {1} + cone repeat", i, pattern);
             var casts = i;
 

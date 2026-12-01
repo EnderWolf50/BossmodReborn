@@ -8,7 +8,7 @@ sealed class ColorClash(BossModule module) : Components.GenericStackSpread(modul
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (partnerStack is bool stack)
-            hints.Add(Loc.F("Stored: {0} stack", (stack ? Loc.T("Partner") : Loc.T("Light party"))));
+            hints.Add(stack ? Loc.T("Stored: Partner stack") : Loc.T("Stored: Light party stack"));
     }
 
     public override void OnCastStarted(Actor caster, ActorCastInfo spell)
