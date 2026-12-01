@@ -2871,16 +2871,16 @@ c04b9d3cf9	BossMod/Autorotation/UIStrategyValue.cs	198	translate	P1	Criterion		�
 be81a5d13d	BossMod/Autorotation/UIStrategyValue.cs	230	translate	P1	Offset		偏移	
 427efb1d82	BossMod/Autorotation/UIStrategyValue.cs	231	translate	P1	Direction		方向	
 85a09f948a	BossMod/Autorotation/UIStrategyValue.cs	233	translate	P1	In degrees; 0 is south, increases CCW (so 90 is E, 180 is N, -90 is W)	South=南#Addon:12295:0	單位為度；0 為南，逆時針遞增（90 為東，180 為北，-90 為西）	
-e6da414603	BossMod/Autorotation/UIStrategyValue.cs	253	translate	P2	, exclude {0}			plan editor preview fragment, later round
+e6da414603	BossMod/Autorotation/UIStrategyValue.cs	253	translate	P1	, exclude {0}		，排除{0}	plan editor preview fragment, later round
 3eeb10b348	BossMod/Autorotation/UIStrategyValue.cs	253	preserve	-				
-7e7ce48662	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P2	{0} self			plan editor preview fragment, later round
-bb399c0d1f	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P2	include			plan editor preview fragment, later round
-60a0228775	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P2	exclude			plan editor preview fragment, later round
-41d2b0444b	BossMod/Autorotation/UIStrategyValue.cs	255	translate	P2	tanks			plan editor preview fragment, later round
-1d7529438c	BossMod/Autorotation/UIStrategyValue.cs	256	translate	P2	healers			plan editor preview fragment, later round
-733263cb55	BossMod/Autorotation/UIStrategyValue.cs	257	translate	P2	melee			plan editor preview fragment, later round
-28165555cd	BossMod/Autorotation/UIStrategyValue.cs	258	translate	P2	ranged			plan editor preview fragment, later round
-a71061ab71	BossMod/Autorotation/UIStrategyValue.cs	259	translate	P2	players not expecting damage			plan editor preview fragment, later round
+7e7ce48662	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P1	{0} self		{0}自己	plan editor preview fragment, later round
+bb399c0d1f	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P1	include		包含	plan editor preview fragment, later round
+60a0228775	BossMod/Autorotation/UIStrategyValue.cs	254	translate	P1	exclude		排除	plan editor preview fragment, later round
+41d2b0444b	BossMod/Autorotation/UIStrategyValue.cs	255	translate	P1	tanks		防護職業	plan editor preview fragment, later round
+1d7529438c	BossMod/Autorotation/UIStrategyValue.cs	256	translate	P1	healers		治療職業	plan editor preview fragment, later round
+733263cb55	BossMod/Autorotation/UIStrategyValue.cs	257	translate	P1	melee		近戰職業	plan editor preview fragment, later round
+28165555cd	BossMod/Autorotation/UIStrategyValue.cs	258	translate	P1	ranged		遠程職業	plan editor preview fragment, later round
+a71061ab71	BossMod/Autorotation/UIStrategyValue.cs	259	translate	P1	players not expecting damage		預計不會受到傷害的玩家	plan editor preview fragment, later round
 61335dbb4d	BossMod/Autorotation/Utility/ClassASTUtility.cs	15	translate	P1	Utility: AST		Utility：AST	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
 972a4101dc	BossMod/Autorotation/Utility/ClassASTUtility.cs	15	translate	P1	Cooldown Planner support for Utility Actions.\nNOTE: This is NOT a rotation preset! All Utility modules are STRICTLY for cooldown-planning usage.	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0	冷卻規劃器的輔助技能支援。\n注意：這不是循環預設集！所有 Utility 模組都只用於冷卻規劃。	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
 211dffa4b4	BossMod/Autorotation/Utility/ClassASTUtility.cs	15	translate	P1	Utility for planner		規劃器輔助	module category; wrapped at use: BossMod/Autorotation/UIPresetEditor.cs AddAvailableModule
