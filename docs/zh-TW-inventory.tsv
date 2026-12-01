@@ -4414,10 +4414,10 @@ e37da09049	BossMod/Config/ModuleViewer.cs	206	translate	P1	Type here to search f
 3d5b204df0	BossMod/Config/ModuleViewer.cs	298	internal-id	-	{0}_popup			ImGui popup id
 143717ed64	BossMod/Config/ModuleViewer.cs	333	translate	P1	Stage {0}: {1}	Stage=階段#Addon:6647:0;Stage=關卡#Addon:12492:0	關卡 {0}：{1}	
 32a1fa2b93	BossMod/Config/ModuleViewer.cs	336	translate	P1	Removed Content		已移除的內容	
-7b05b42704	BossMod/Config/ModuleViewer.cs	338	preserve	-	Baldesion Arsenal			duty name; the Taiwan 7.31 data has no row for it
+7b05b42704	BossMod/Config/ModuleViewer.cs	338	translate	P1	Baldesion Arsenal	Baldesion Arsenal=兵武塔#PublicContentTextData:2132:0	兵武塔	module viewer group name
 2f15774d8c	BossMod/Config/ModuleViewer.cs	340	translate	P1	Castrum Lacus Litore	Castrum Lacus Litore=帝國湖岸堡#PlaceName:3535:0	帝國湖岸堡	
 7bdb57ea97	BossMod/Config/ModuleViewer.cs	342	translate	P1	The Dalriada	The Dalriada=旗艦達爾里阿達號#PlaceName:3682:0	旗艦達爾里阿達號	
-01105ac986	BossMod/Config/ModuleViewer.cs	344	preserve	-	The Forked Tower: Blood			duty name; the Taiwan 7.31 data has no row for it
+01105ac986	BossMod/Config/ModuleViewer.cs	344	translate	P1	The Forked Tower: Blood	Forked Tower: Blood=兩歧塔 力之塔#DynamicEvent:48:11	兩歧塔 力之塔	module viewer group name
 f579cc974b	BossMod/Config/ModuleViewer.cs	347	translate	P1	{0} FATE	FATE=F.A.T.E.#Addon:5768:0	{0} F.A.T.E.	
 b0d7011578	BossMod/Config/ModuleViewer.cs	348	preserve	-	{0}			
 b08764875f	BossMod/Config/ModuleViewer.cs	352	preserve	-				

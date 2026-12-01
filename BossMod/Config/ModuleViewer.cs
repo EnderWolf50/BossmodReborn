@@ -335,13 +335,13 @@ public sealed class ModuleViewer : IDisposable
             case BossModuleInfo.GroupType.RemovedUnreal:
                 return (new(Loc.T("Removed Content"), groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
             case BossModuleInfo.GroupType.BaldesionArsenal:
-                return (new("Baldesion Arsenal", groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
+                return (new(Loc.T("Baldesion Arsenal"), groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
             case BossModuleInfo.GroupType.CastrumLacusLitore:
                 return (new(Loc.T("Castrum Lacus Litore"), groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
             case BossModuleInfo.GroupType.TheDalriada:
                 return (new(Loc.T("The Dalriada"), groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
             case BossModuleInfo.GroupType.TheForkedTowerBlood:
-                return (new("The Forked Tower: Blood", groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
+                return (new(Loc.T("The Forked Tower: Blood"), groupId, groupId), new(module, BNpcName(module.NameID), module.SortOrder));
             case BossModuleInfo.GroupType.ForayFATE:
                 var fateRowBozjaSkirmish = Service.LuminaRow<Fate>(module.NameID)!.Value;
                 var skirmishName = Loc.F("{0} FATE", FixCase(Service.LuminaRow<ContentFinderCondition>(module.GroupID)!.Value.Name));
