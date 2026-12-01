@@ -17,7 +17,7 @@ sealed class P4Hatebound(BossModule module) : BossComponent(module)
     {
         if (_playerColors[slot] != Color.None)
         {
-            hints.Add(Loc.F("Color: {0}", _playerColors[slot]), false);
+            hints.Add(Loc.F("Color: {0}", _playerColors[slot] switch { Color.Red => Loc.T("Red"), Color.Blue => Loc.T("Blue"), var c => c.ToString() }), false);
         }
     }
 

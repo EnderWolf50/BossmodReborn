@@ -60,7 +60,7 @@ sealed class ThirdArtOfDarknessCleave(BossModule module) : Components.GenericAOE
                     ref var m = ref mechs[i];
                     if (i > 0)
                         order += " > ";
-                    order += m.mechanic.ToString();
+                    order += m.mechanic switch { Mechanic.Left => Loc.T("Left"), Mechanic.Right => Loc.T("Right"), Mechanic.Stack => Loc.T("Stack"), Mechanic.Spread => Loc.T("Spread"), var mech => mech.ToString() };
                 }
                 hints.Add(Loc.F("Order: {0}", order), false);
             }

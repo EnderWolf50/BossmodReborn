@@ -5673,6 +5673,10 @@ d5ac5e132f	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/GrimEmbrace.cs	
 ca9fa87d69	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/GrimEmbrace.cs	32	translate	P1	forward		前方	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 4d3be4b2f6	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	55	preserve	-				
 1f89d2a685	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	62	preserve	-	 > 			
+015d402588	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	63	translate	P1	Left		左	
+87926e74ed	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	63	translate	P1	Right		右	
+ba60253980	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	63	translate	P1	Stack	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤	
+ab15c6532c	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	63	translate	P1	Spread	spread=分散#bossmod-jargon	分散	
 175ead94fb	BossMod/Modules/Dawntrail/Chaotic/Ch01CloudOfDarkness/ThirdArtOfDarkness.cs	65	translate	P1	Order: {0}		順序：{0}	hint; Loc.F in module
 12b82d4c37	BossMod/Modules/Dawntrail/Dungeon/D01Ihuykatumu/D011PrimePunutiy.cs	231	preserve	-	The Combat Reborn Team (Malediktus, LTS)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
 f895648dcd	BossMod/Modules/Dawntrail/Dungeon/D01Ihuykatumu/D012Drowsie.cs	73	preserve	-	The Combat Reborn Team (Malediktus, LTS)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
@@ -6628,6 +6632,8 @@ d7063c0bad	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AI/AIExperiment.cs
 da3984c4f2	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AI/AIExperiment.cs	26	preserve	-	MaxUptime			
 901fe52d3d	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AI/AIExperiment.cs	26	translate	P1	Max uptime		最大化輸出時間	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
 c7812d3105	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AetherialConversion.cs	13	preserve	-	{0} {1}			
+34d0d6a93f	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AetherialConversion.cs	13	translate	P1	AOE		AOE	
+35d8126557	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AetherialConversion.cs	13	translate	P1	Knockback	knockback=擊退#bossmod-jargon	擊退	
 a0c839e317	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AetherialConversion.cs	13	translate	P1	L->R		左->右	hint; Loc.T in module (AetherialConversion.cs:13)
 02a9d449e5	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/AetherialConversion.cs	13	translate	P1	R->L		右->左	hint; Loc.T in module (AetherialConversion.cs:13)
 cf3a0e67cf	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/ElectrifyingWitchHunt.cs	56	translate	P1	Go near!		靠近！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -6709,6 +6715,8 @@ bb4b032672	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/Sabertail.cs	35	lo
 667ccfcfc2	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/SunriseSabbath.cs	11	translate	P1	Bait order: {0}	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	誘導順序：{0}	hint; Loc.F in module
 6415bbd012	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/SwordQuiver.cs	50	translate	P1	Spread by roles!	spread=分散#bossmod-jargon;Role=職能#Addon:2206:0	依職能分散！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 4cd2aa219a	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/WideningNarrowingWitchHunt.cs	97	translate	P1	Next bait: {0}	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	下一次誘導：{0}	hint; Loc.F in module
+246f291d02	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/WideningNarrowingWitchHunt.cs	97	translate	P1	Near		近	
+0043778695	BossMod/Modules/Dawntrail/Savage/M04SWickedThunder/WideningNarrowingWitchHunt.cs	97	translate	P1	Far		遠	
 a890962823	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/InsideOutOutsideIn.cs	22	translate	P1	Out		外側	hint item; wrapped at use: InsideOutOutsideIn.cs AddGlobalHints sb.Append(Loc.T(shapeHint))
 ca2a64b5de	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/InsideOutOutsideIn.cs	23	translate	P1	In		內側	hint item; wrapped at use: InsideOutOutsideIn.cs AddGlobalHints sb.Append(Loc.T(shapeHint))
 487d211380	BossMod/Modules/Dawntrail/Savage/M05SDancingGreen/InsideOutOutsideIn.cs	24	preserve	-				
@@ -7619,6 +7627,8 @@ b46376d04e	BossMod/Modules/Dawntrail/Ultimate/FRU/P1FallOfFaith.cs	44	preserve	-
 24f13d2318	BossMod/Modules/Dawntrail/Ultimate/FRU/P1PowderMarkTrail.cs	33	translate	P1	Bait away from raid!	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	遠離團隊誘導！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 d3d597fec3	BossMod/Modules/Dawntrail/Ultimate/FRU/P1PowderMarkTrail.cs	37	translate	P1	GTFO from tanks!	GTFO=快離開#bossmod-jargon	快離開坦克！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 d21e862ee9	BossMod/Modules/Dawntrail/Ultimate/FRU/P1UtopianSky.cs	66	translate	P1	Next: {0}		下一個：{0}	hint; Loc.F in module
+5f3a63d733	BossMod/Modules/Dawntrail/Ultimate/FRU/P1UtopianSky.cs	66	translate	P1	Spread	spread=分散#bossmod-jargon	分散	
+ea57c22881	BossMod/Modules/Dawntrail/Ultimate/FRU/P1UtopianSky.cs	66	translate	P1	Stack	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤	
 15790dfa1d	BossMod/Modules/Dawntrail/Ultimate/FRU/P2DiamondDust.cs	118	translate	P1	Stay farther away!		待遠一點！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 69dde862e0	BossMod/Modules/Dawntrail/Ultimate/FRU/P2DiamondDust.cs	123	translate	P1	Stay closer to bait!	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	靠近誘導位置！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 1779e86ce0	BossMod/Modules/Dawntrail/Ultimate/FRU/P2DiamondDust.cs	125	translate	P1	Bait cone away from raid!	!bait=釣餌#glossary;bait=誘導#bossmod-jargon;cone=扇形#bossmod-jargon	把扇形誘導到遠離隊伍的地方！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -8390,6 +8400,8 @@ c9b848f32b	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ScarletAuspice.cs
 7009b02fd2	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ScarletAuspice.cs	27	translate	P1	Spread -> Stack	!Stack=數量#Addon:4613:0;spread=分散#bossmod-jargon;stack=分攤#bossmod-jargon	分散 -> 分攤	hint item, hole of an interpolated hint; Loc.T in module
 04eb289e5a	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ScarletAuspice.cs	28	translate	P1	Debuff order: {0}	debuff=減益#bossmod-jargon	減益順序：{0}	hint; Loc.F in module
 64ca1fa48d	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ShadowTwin.cs	54	translate	P1	Untethered bait: {0}	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	無連線誘導：{0}	hint; Loc.F in module; hole: enum Mechanic (Near/Far) stays English
+6d586f9585	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ShadowTwin.cs	54	translate	P1	Far		遠	
+9d41111bd7	BossMod/Modules/Endwalker/Criterion/C02AMR/C023Moko/ShadowTwin.cs	54	translate	P1	Near		近	
 17df8ce59e	BossMod/Modules/Endwalker/Criterion/C03AAI/C030Trash/C030Islekeeper.cs	27	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders; zh from inventory
 43b0767c11	BossMod/Modules/Endwalker/Criterion/C03AAI/C030Trash/C030Islekeeper.cs	32	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders; zh from inventory
 e62dced0eb	BossMod/Modules/Endwalker/Criterion/C03AAI/C030Trash/C030Islekeeper.cs	38	translate	P1	Stack	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
@@ -8856,6 +8868,8 @@ bcfd50c661	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/AzdajasShadow.cs	49	trans
 989f5050cf	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/AzdajasShadow.cs	56	translate	P1	Taunt!	Provoke=挑釁#Action:7533:0	挑釁！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; glossary proposal: taunt=挑釁 (from Provoke Action:7533; Taunt lookup is only Emote 無畏)
 8bd76bb257	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/DoubleMeteor.cs	51	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 44258949fa	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/EventideFallTriad.cs	13	translate	P1	Stack by: {0}	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤方式：{0}	hint; Loc.F in module
+4a5aec1397	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/EventideFallTriad.cs	13	translate	P1	Parties		四人小隊	
+1a3a2fe634	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/EventideFallTriad.cs	13	translate	P1	Roles	!Roles=招募職能#Addon:2228:0;!Roles=指定職能#Addon:2244:0	職能	
 d0c0675180	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/Ex6GolbezStates.cs	54	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders; zh from inventory
 992fd0a31c	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/Ex6GolbezStates.cs	66	translate	P1	Puddles bait	!bait=釣餌#glossary;puddle=圈#bossmod-jargon;bait=誘導#bossmod-jargon	誘導圈	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
 60ac8af644	BossMod/Modules/Endwalker/Extreme/Ex6Golbez/Ex6GolbezStates.cs	68	translate	P1	Puddles resolve	resolve=結算#bossmod-jargon;puddle=圈#bossmod-jargon	圈結算	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
@@ -9066,6 +9080,8 @@ abd1e2b326	BossMod/Modules/Endwalker/Savage/P10SPandaemonium/Turrets.cs	112	log	
 adb8e7b5aa	BossMod/Modules/Endwalker/Savage/P10SPandaemonium/WickedStep.cs	37	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 78b4c0c23b	BossMod/Modules/Endwalker/Savage/P10SPandaemonium/WickedStep.cs	37	translate	P1	GTFO from tower!	tower=塔#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 113db8e569	BossMod/Modules/Endwalker/Savage/P11SThemis/DarkAndLight.cs	24	translate	P1	{0} tether	tether=連線#bossmod-jargon	{0}連線	hint; Loc.F in module
+3c4e941c51	BossMod/Modules/Endwalker/Savage/P11SThemis/DarkAndLight.cs	24	translate	P1	Near		近	
+cf187a841e	BossMod/Modules/Endwalker/Savage/P11SThemis/DarkAndLight.cs	24	translate	P1	Far		遠	
 b2de190edc	BossMod/Modules/Endwalker/Savage/P11SThemis/Dike.cs	10	translate	P1	Taunt!	Provoke=挑釁#Action:7533:0	挑釁！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; glossary proposal: taunt=挑釁 (from Provoke Action:7533; Taunt lookup is only Emote 無畏)
 200eb1548d	BossMod/Modules/Endwalker/Savage/P11SThemis/Dike.cs	10	translate	P1	Pass aggro!	!Pass=放棄#Addon:392:0;aggro=仇恨#glossary	交出仇恨！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 536d3825fd	BossMod/Modules/Endwalker/Savage/P11SThemis/P11SThemisStates.cs	38	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders; zh from inventory
@@ -9268,6 +9284,12 @@ da475ced6d	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Flails.cs	37	log	-	F
 83363625b2	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	72	translate	P1	Go to assigned cell!		到分配的格子！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 d06f2bb424	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	77	translate	P1	Stand in own cell!		站在自己的格子！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 4bb582be2d	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	Order: {0}, pattern: {1}.		順序：{0}，模式：{1}。	hint; Loc.F in module
+5161a16a6b	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	Unknown		未知	
+edd7ef8f54	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	TopToBottom		由上到下	
+ea24405ffa	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	BottomToTop		由下到上	
+515f4bfaad	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	Unknown		未知	
+a70dce9eb3	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	Symmetrical		對稱	
+b86b65fce6	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	91	translate	P1	Asymmetrical		不對稱	
 019074df3a	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Intemperance.cs	138	log	-	Failed to determine player assignments			module developer error report
 32094fc487	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Knockback.cs	21	log	-	Failed to determine knockback target			module developer error report
 4c1ff8e9f4	BossMod/Modules/Endwalker/Savage/P1SErichthonios/Knockback.cs	40	translate	P1	About to be knocked into wall!		即將被擊飛撞上牆壁！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -9435,6 +9457,10 @@ fc096c4dd1	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/DirectorsBelone.cs	85	t
 3c21d89747	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/DirectorsBelone.cs	85	translate	P1	DD	DD=DPS#bossmod-jargon	DPS	hole of an interpolated hint; Loc.T in module
 d741c02369	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	24	translate	P1	GTFO from exploding square	GTFO=快離開#bossmod-jargon	快離開會爆炸的方格	hint; Loc.F in module
 432ea823de	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	30	translate	P1	Safe square: {0}		安全方格：{0}	hint; Loc.F in module
+ffe1fb046a	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	30	translate	P1	Fire	Fire=火#Addon:243:0	火	
+1c6a24e03c	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	30	translate	P1	Lightning	Lightning=雷#Addon:245:0	雷	
+eb924dad9f	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	30	translate	P1	Acid		酸	
+037bba5e12	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/ElementalBelone.cs	30	translate	P1	Water	Water=水#Addon:244:0;!Water=環境#Addon:6798:0	水	
 56713612be	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/InversiveChlamys.cs	56	translate	P1	Tethers: prepare to intercept	tether=連線#bossmod-jargon	連線：準備截取	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 6cbf290361	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/InversiveChlamys.cs	60	translate	P1	Tethers: intercept!	tether=連線#bossmod-jargon	連線：截取！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 8ab04d5022	BossMod/Modules/Endwalker/Savage/P4S1Hesperos/InversiveChlamys.cs	64	translate	P1	Tethers: GTFO from others!	tether=連線#bossmod-jargon;GTFO=快離開#bossmod-jargon	連線：快離開其他人！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -10320,6 +10346,8 @@ bbce233321	BossMod/Modules/Endwalker/Ultimate/DSW2/P3DiveFromGrace.cs	111	transl
 0adc6ae0c1	BossMod/Modules/Endwalker/Ultimate/DSW2/P3DiveFromGrace.cs	126	preserve	-	, 			
 52883ca970	BossMod/Modules/Endwalker/Ultimate/DSW2/P3DiveFromGrace.cs	126	translate	P1	none		無	hole of an interpolated hint; Loc.T in module
 e331b0a330	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Hatebound.cs	20	translate	P1	Color: {0}		顏色：{0}	hint; Loc.F in module; hole: enum Color (Red/Blue) stays English
+edd138f1ca	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Hatebound.cs	20	translate	P1	Red	Red=紅色#Addon:1536:0	紅色	
+2bca938a50	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Hatebound.cs	20	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	
 18e968a781	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Hatebound.cs	86	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 8be7086f2d	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Hatebound.cs	90	translate	P1	GTFO from baiters!	GTFO=快離開#bossmod-jargon	快離開誘導者！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 2e88c8bfa7	BossMod/Modules/Endwalker/Ultimate/DSW2/P4Intermission.cs	42	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
@@ -10359,6 +10387,8 @@ e185313e6f	BossMod/Modules/Endwalker/Ultimate/TOP/P1ProgramLoop.cs	32	translate	
 8cacfe4e75	BossMod/Modules/Endwalker/Ultimate/TOP/P1ProgramLoop.cs	39	translate	P1	GTFO from tether targets!	tether=連線#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開連線目標！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 1fdda6ee26	BossMod/Modules/Endwalker/Ultimate/TOP/P1ProgramLoop.cs	44	translate	P1	Grab the tether!	tether=連線#bossmod-jargon	接連線！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 1e284521d8	BossMod/Modules/Endwalker/Ultimate/TOP/P1ProgramLoop.cs	46	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
+73772057ef	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	20	translate	P1	Glitch: Mid	Mid Glitch=故障：中#Status:3427:0	故障：中	
+5e03fc4516	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	20	translate	P1	Glitch: Remote	Remote Glitch=故障：遠#Status:3428:0	故障：遠	
 c32b6a133a	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	20	translate	P1	Glitch: {0}		故障：{0}	hint; Loc.F in module; hole: enum Glitch (Mid/Remote) stays English; Glitch as in Mid Glitch 故障：中 Status:3427
 b7717413cf	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	31	translate	P1	Move away from partner!	partner=搭檔#bossmod-jargon	遠離搭檔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 9c81d29353	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	33	translate	P1	Move closer to partner!	partner=搭檔#bossmod-jargon	靠近搭檔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -10368,6 +10398,10 @@ d43ee8ca0a	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	259	translat
 0ee58f974b	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	317	preserve	-				
 157c6aad0c	BossMod/Modules/Endwalker/Ultimate/TOP/P2PartySynergy.cs	323	translate	P1	None		無	hint field value, hole of an interpolated hint; Loc.T in module
 d65e3c742b	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	20	translate	P1	Next role: {0}		下一個職責：{0}	hint; Loc.F in module; hole: enum PlayerRole stays English
+28eabb8b56	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	20	translate	P1	Defamation	defamation=大圈#bossmod-jargon	大圈	
+c80522dd41	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	20	translate	P1	RemoteTether	Remote Regression=迴歸方程：遠#Status:3530:0	迴歸方程：遠	
+4aa6a0a489	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	20	translate	P1	Stack	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤	
+ec174ced42	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	20	translate	P1	LocalTether	Local Regression=迴歸方程：近#Status:3529:0	迴歸方程：近	
 f0769f0b3c	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	29	translate	P1	GTFO from others!	GTFO=快離開#bossmod-jargon	快離開其他人！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 3a2e162ddc	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	33	translate	P1	GTFO from defamation!	defamation=大圈#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開大圈！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 ed8c3f7960	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	35	translate	P1	Stay near one stack!	stack=分攤#bossmod-jargon	待在其中一個分攤附近！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
@@ -10378,6 +10412,8 @@ eea8bad329	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	52	translate	P
 776f19164e	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	63	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
 96a688cf10	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	69	translate	P1	GTFO from rots!	GTFO=快離開#bossmod-jargon	快離開病毒！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 72a21977c6	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	79	translate	P1	Defamation color: {0}	defamation=大圈#bossmod-jargon	大圈顏色：{0}	hint; Loc.F in module; hole: enum TowerColor stays English
+7a5fbe0919	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	79	translate	P1	Red	Red=紅色#Addon:1536:0	紅色	
+4ea0561e34	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	79	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	
 20c7ce2f60	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	232	log	-	Failed to find slot for {0:X}			module developer error report
 760da9fcf5	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	243	log	-	Unexpected role reassign: #{0} {1} -> {2}			module developer error report
 6580d42acf	BossMod/Modules/Endwalker/Ultimate/TOP/P3HelloWorld.cs	252	log	-	Failed to find slot for {0:X}			module developer error report
@@ -10401,6 +10437,8 @@ d72eb28188	BossMod/Modules/Endwalker/Ultimate/TOP/P5Delta.cs	495	translate	P1	So
 8d49b862fa	BossMod/Modules/Endwalker/Ultimate/TOP/P5NearDistantWorld.cs	30	translate	P1	Avoid baiting jump!		避免誘導跳躍！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 117b613661	BossMod/Modules/Endwalker/Ultimate/TOP/P5Omega.cs	121	log	-	Unexpected removed count: {0}			module developer error report
 91e4b06328	BossMod/Modules/Endwalker/Ultimate/TOP/P5Sigma.cs	26	translate	P1	Order: {0}		順序：{0}	hint; Loc.F in module
+89667853b1	BossMod/Modules/Endwalker/Ultimate/TOP/P5Sigma.cs	32	translate	P1	Glitch: Mid	Mid Glitch=故障：中#Status:3427:0	故障：中	
+c35f42400e	BossMod/Modules/Endwalker/Ultimate/TOP/P5Sigma.cs	32	translate	P1	Glitch: Remote	Remote Glitch=故障：遠#Status:3428:0	故障：遠	
 ded31ba183	BossMod/Modules/Endwalker/Ultimate/TOP/P5Sigma.cs	32	translate	P1	Glitch: {0}		故障：{0}	hint; Loc.F in module; hole: enum Glitch (Mid/Remote) stays English; Glitch as in Mid Glitch 故障：中 Status:3427
 2cad251d99	BossMod/Modules/Endwalker/Ultimate/TOP/P5SolarRay.cs	12	translate	P1	Taunt!	Provoke=挑釁#Action:7533:0	挑釁！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; glossary proposal: taunt=挑釁 (from Provoke Action:7533; Taunt lookup is only Emote 無畏)
 7703218fea	BossMod/Modules/Endwalker/Ultimate/TOP/P5SolarRay.cs	12	translate	P1	Pass aggro!	!Pass=放棄#Addon:392:0;aggro=仇恨#glossary	交出仇恨！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints; zh from inventory
@@ -11419,6 +11457,10 @@ c0fb9f0028	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D011Chopper.cs	27	pre
 6c77942d7b	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	75	translate	P1	Adds spawning soon!	adds=小怪#bossmod-jargon	小怪即將出現！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 9a08e90038	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	109	preserve	-	Chuggalo			module author names
 a7282ad1a8	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Correct switch: {0}		正確的開關：{0}	global hint; Loc.F in module
+aa49fe7053	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Unknown		未知	
+80aa9e18d1	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	
+75595951dd	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Red	Red=紅色#Addon:1536:0	紅色	
+6f1e32e06a	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Green		綠色	
 97a48c19d5	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D021VoidSoulcounter.cs	28	preserve	-	Chuggalo			module author names
 03ef000e6a	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	33	translate	P1	Kill the imps!	Inconspicuous Imp=主宰者的侍從#BNpcName:456:0	擊殺主宰者的侍從！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 cd3724240f	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	50	preserve	-	Chuggalo			module author names
@@ -12257,6 +12299,8 @@ abbfc5d2fd	BossMod/Modules/Shadowbringers/Ultimate/TEA/P3TemporalStasis.cs	34	tr
 312cd2b0ab	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4FateCalibrationAlpha.cs	12	translate	P1	Stay		靜止	
 e32e5718b6	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4FateCalibrationAlpha.cs	12	preserve	-	???			
 ede7cdcbe2	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4FateCalibrationBeta.cs	174	translate	P1	{0} after jumps		跳躍後{0}	hint; Loc.F in module
+9875623c5e	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4FateCalibrationBeta.cs	174	translate	P1	Stack	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤	
+0e5d1e4a69	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4FateCalibrationBeta.cs	174	translate	P1	Spread	spread=分散#bossmod-jargon	分散	
 873c606025	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4ForcedMarchDebuffs.cs	25	translate	P1	Move away from light beacon!		遠離光之信標！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 b6eb689e63	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4ForcedMarchDebuffs.cs	31	translate	P1	Aim away from wall!		朝背離牆壁的方向瞄準！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 fa5754f797	BossMod/Modules/Shadowbringers/Ultimate/TEA/P4ForcedMarchDebuffs.cs	33	translate	P1	Move closer to dark beacon!		靠近暗之信標！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints

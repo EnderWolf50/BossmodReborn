@@ -27,7 +27,7 @@ class ElementalBelone : BossComponent
 
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add(Loc.F("Safe square: {0}", _safeElement));
+        hints.Add(Loc.F("Safe square: {0}", _safeElement switch { SettingTheScene.Element.Fire => Loc.T("Fire"), SettingTheScene.Element.Lightning => Loc.T("Lightning"), SettingTheScene.Element.Acid => Loc.T("Acid"), SettingTheScene.Element.Water => Loc.T("Water"), var e => e.ToString() }));
     }
 
     public override void DrawArenaBackground(int pcSlot, Actor pc)
