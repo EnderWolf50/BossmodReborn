@@ -40,7 +40,7 @@ public sealed class ModuleViewer : IDisposable
         var expansionNames = Enum.GetNames<BossModuleInfo.Expansion>();
         for (var i = 0; i < (int)BossModuleInfo.Expansion.Count; ++i)
         {
-            _expansions[i] = ((BossModuleInfo.Expansion)i == BossModuleInfo.Expansion.Global ? Loc.T("Global") : expansionNames[i], defaultIcon);
+            _expansions[i] = ((BossModuleInfo.Expansion)i == BossModuleInfo.Expansion.Global ? "Global" : expansionNames[i], defaultIcon);
         }
 
         var categoryNames = Enum.GetNames<BossModuleInfo.Category>();
@@ -48,11 +48,11 @@ public sealed class ModuleViewer : IDisposable
         {
             _categories[i] = ((BossModuleInfo.Category)i switch
             {
-                BossModuleInfo.Category.Uncategorized => Loc.T("Uncategorized"),
-                BossModuleInfo.Category.Extreme => Loc.T("Extreme"),
-                BossModuleInfo.Category.Savage => Loc.T("Savage"),
-                BossModuleInfo.Category.Unreal => Loc.T("Unreal"),
-                BossModuleInfo.Category.Alliance => Loc.T("Alliance"),
+                BossModuleInfo.Category.Uncategorized => "Uncategorized",
+                BossModuleInfo.Category.Extreme => "Extreme",
+                BossModuleInfo.Category.Savage => "Savage",
+                BossModuleInfo.Category.Unreal => "Unreal",
+                BossModuleInfo.Category.Alliance => "Alliance",
                 _ => categoryNames[i]
             }, defaultIcon);
         }
@@ -213,7 +213,7 @@ public sealed class ModuleViewer : IDisposable
         for (var e = BossModuleInfo.Expansion.RealmReborn; e < BossModuleInfo.Expansion.Count; ++e)
         {
             ref var expansion = ref _expansions[(int)e];
-            UIMisc.ImageToggleButton(Service.Texture?.GetFromGameIcon(expansion.icon), _iconSize, !_filterExpansions[(int)e], expansion.name);
+            UIMisc.ImageToggleButton(Service.Texture?.GetFromGameIcon(expansion.icon), _iconSize, !_filterExpansions[(int)e], Loc.T(expansion.name));
             if (ImGui.IsItemClicked())
             {
                 _filterExpansions.Toggle((int)e);
@@ -231,7 +231,7 @@ public sealed class ModuleViewer : IDisposable
         for (var c = BossModuleInfo.Category.Uncategorized; c < BossModuleInfo.Category.Count; ++c)
         {
             ref var category = ref _categories[(int)c];
-            UIMisc.ImageToggleButton(Service.Texture?.GetFromGameIcon(category.icon), _iconSize, !_filterCategories[(int)c], category.name);
+            UIMisc.ImageToggleButton(Service.Texture?.GetFromGameIcon(category.icon), _iconSize, !_filterCategories[(int)c], Loc.T(category.name));
             if (ImGui.IsItemClicked())
             {
                 _filterCategories.Toggle((int)c);

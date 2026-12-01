@@ -124,7 +124,7 @@ public sealed class CooldownPlannerColumns : Timeline.ColumnGroup
                         foreach (var col in _colsStrategy[i])
                         {
                             var visible = col.Width > 0;
-                            if (ImGui.Checkbox(col.Name, ref visible))
+                            if (ImGui.Checkbox(Loc.Label(col.Name), ref visible))
                                 col.Width = visible ? _trackWidth : 0;
                         }
                         ImGui.EndMenu();

@@ -22,7 +22,7 @@ public static class UICombo
         {
             foreach (var opt in System.Enum.GetValues(v.GetType()))
             {
-                if (ImGui.Selectable(print((T)opt), opt.Equals(v)))
+                if (ImGui.Selectable(Loc.WithId(print((T)opt), opt.ToString()!), opt.Equals(v)))
                 {
                     v = (T)opt;
                     res = true;
@@ -41,7 +41,7 @@ public static class UICombo
         {
             for (var i = 0; i < values.Length; ++i)
             {
-                if (ImGui.Selectable(Loc.T(values[i]), v == i))
+                if (ImGui.Selectable(Loc.Label(values[i]), v == i))
                 {
                     v = i;
                     res = true;

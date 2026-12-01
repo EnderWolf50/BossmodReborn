@@ -5,7 +5,7 @@ using Dalamud.Bindings.ImGui;
 namespace BossMod;
 
 public sealed class ColumnPlannerTrackStrategy(Timeline timeline, StateMachineTree tree, List<int> phaseBranches, StrategyConfig config, int level, BossModuleRegistry.Info? moduleInfo, StrategyValue defaultOverride)
-    : ColumnPlannerTrack(timeline, tree, phaseBranches, Loc.T(config.UIName))
+    : ColumnPlannerTrack(timeline, tree, phaseBranches, config.UIName)
 {
     public StrategyValue DefaultOverride = defaultOverride;
 
@@ -51,14 +51,15 @@ public sealed class ColumnPlannerTrackStrategy(Timeline timeline, StateMachineTr
         var cursor = ImGui.GetCursorPos();
         using (ImRaii.PushStyle(ImGuiStyleVar.ItemSpacing, new Vector2(0, paddingY)))
         {
-            var textSize = ImGui.CalcTextSize(Name);
+            var name = Loc.T(Name);
+            var textSize = ImGui.CalcTextSize(name);
             var originAdj = topLeft - ImGui.GetWindowPos();
             using (ImRaii.Group())
             {
                 ImGui.SetCursorPos(originAdj);
                 ImGui.Selectable("", DefaultOverride.Option > 0, ImGuiSelectableFlags.None, textSize with { X = Width });
                 ImGui.SetCursorPos(originAdj + new Vector2((Width - textSize.X) * 0.5f, 0));
-                ImGui.Text(Name);
+                ImGui.Text(name);
             }
         }
 
