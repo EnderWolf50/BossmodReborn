@@ -86,7 +86,7 @@ sealed class Aetherblight(BossModule module) : Components.GenericAOEs(module)
             var ord = CollectionsMarshal.AsSpan(Hints);
             for (var i = 0; i < count; ++i)
             {
-                sb.Append(ord[i]);
+                sb.Append(Loc.T(ord[i]));
 
                 if (i < count - 1)
                     sb.Append(" -> ");

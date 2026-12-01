@@ -92,7 +92,7 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
             tendrils.DeactivateOnExit<TendrilsOfTerrorPrediction>();
         ComponentCondition<SinisterSeedsAOE>(id + 0x70u, 0.4f, comp => comp.NumCasts > 12, $"Circle AOEs 6")
             .DeactivateOnExit<SinisterSeedsAOE>();
-        ComponentCondition<Impact>(id + 0x80u, 2.5f, comp => comp.NumCasts != 0, $"Stacks resolve")
+        ComponentCondition<Impact>(id + 0x80u, 2.5f, comp => comp.NumCasts != 0, Loc.FDeferred("Stacks resolve"))
             .DeactivateOnExit<Impact>();
         ComponentCondition<TendrilsOfTerror>(id + 0x90u, 0.1f, comp => comp.AOEs.Count == 0, $"Tendrils resolve")
             .DeactivateOnExit<TendrilsOfTerror>();
@@ -232,7 +232,7 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
         ComponentCondition<TendrilsOfTerror>(id + 0xE0u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils 4 appear")
             .DeactivateOnExit<StrangeSeeds>();
         ComponentCondition<TendrilsOfTerror>(id + 0xF0u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 4 resolve");
-        var killer = ComponentCondition<KillerSeeds>(id + 0x100u, 5.3f, comp => comp.NumFinishedStacks != 0, $"Stacks resolve")
+        var killer = ComponentCondition<KillerSeeds>(id + 0x100u, 5.3f, comp => comp.NumFinishedStacks != 0, Loc.FDeferred("Stacks resolve"))
             .ActivateOnEnter<KillerSeeds>()
             .DeactivateOnExit<KillerSeeds>();
         if (_config.EnableSeedPrediction)
@@ -296,7 +296,7 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
         if (_config.EnableSeedPrediction)
             pollen.ActivateOnExit<TendrilsOfTerrorPrediction>()
             .ActivateOnEnter<TendrilsOfTerrorBait>();
-        ComponentCondition<KillerSeeds>(id + 0x30u, 3.5f, comp => comp.NumFinishedStacks != 0, $"Stacks resolve")
+        ComponentCondition<KillerSeeds>(id + 0x30u, 3.5f, comp => comp.NumFinishedStacks != 0, Loc.FDeferred("Stacks resolve"))
             .DeactivateOnExit<KillerSeeds>();
         ComponentCondition<TendrilsOfTerror>(id + 0x40u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils 1 appear")
             .ActivateOnEnter<TendrilsOfTerror>();

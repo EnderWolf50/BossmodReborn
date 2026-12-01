@@ -27,7 +27,7 @@ abstract class LimitCut(BossModule module, double alphaDelay) : Components.Gener
     public override void AddHints(int slot, Actor actor, TextHints hints)
     {
         if (PlayerOrder[slot] > 0)
-            hints.Add($"Order: {PlayerOrder[slot]}", false);
+            hints.Add(Loc.F("Order: {0}", PlayerOrder[slot]), false);
         base.AddHints(slot, actor, hints);
     }
 

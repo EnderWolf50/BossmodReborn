@@ -26,7 +26,7 @@ class Quote(BossModule module) : BossComponent(module)
 
                 if (sb.Length > 0)
                     sb.Append(" > ");
-                sb.Append(hint);
+                sb.Append(Loc.T(hint));
             }
             hints.Add(sb.ToString());
         }

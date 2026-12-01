@@ -45,7 +45,7 @@ sealed class P3UltimateRelativity(BossModule module) : Components.CastCounter(mo
             {
                 hintBuilder.Append(" > ");
             }
-            hintBuilder.Append(Hint(States[slot], isSupport, i));
+            hintBuilder.Append(Loc.T(Hint(States[slot], isSupport, i)));
         }
 
         hints.Add(hintBuilder.ToString(), false);

@@ -121,7 +121,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i * 2;
-            var condition = ComponentCondition<DeltaAttack>(offset, i == 1 ? delay : 1.1f, comp => comp.NumCasts == casts, $"Raidwide {i}")
+            var condition = ComponentCondition<DeltaAttack>(offset, i == 1 ? delay : 1.1f, comp => comp.NumCasts == casts, Loc.FDeferred("Raidwide {0}", i))
                 .SetHint(StateMachine.StateHint.Raidwide);
             if (i == 1)
             {
@@ -244,7 +244,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
 
         void ElementalImpact(uint id, int castCount, float delay, int index)
         {
-            var cond = ComponentCondition<ElementalImpact>(id, delay, comp => comp.NumCasts == castCount, $"Towers {index}");
+            var cond = ComponentCondition<ElementalImpact>(id, delay, comp => comp.NumCasts == castCount, Loc.FDeferred("Towers {0}", index));
             if (index == 1)
             {
                 cond

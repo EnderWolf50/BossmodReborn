@@ -256,7 +256,7 @@ class P2PartySynergyEfficientBladework : Components.GenericAOEs
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (_swaps.Length > 0)
-            hints.Add($"Swaps: {_swaps}");
+            hints.Add(Loc.F("Swaps: {0}", _swaps));
     }
 
     public override void DrawArenaForeground(int pcSlot, Actor pc)
@@ -320,7 +320,7 @@ class P2PartySynergyEfficientBladework : Components.GenericAOEs
                 }
                 else
                 {
-                    _swaps = "None";
+                    _swaps = Loc.T("None");
                 }
             }
         }

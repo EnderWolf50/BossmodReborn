@@ -23,7 +23,7 @@ class FortuneFluxOrder(BossModule module) : BossComponent(module)
 
         var order = orderBuilder.ToString();
         if (order.Length != 0)
-            hints.Add($"Order: {order}");
+            hints.Add(Loc.F("Order: {0}", order));
     }
 
     public override void OnTethered(Actor source, ActorTetherInfo tether)

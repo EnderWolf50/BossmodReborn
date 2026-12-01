@@ -109,7 +109,7 @@ sealed class LetsDanceRemix(BossModule module) : Components.GenericAOEs(module)
                     0 => "South",
                     _ => ""
                 };
-                sb.Append(shapeHint);
+                sb.Append(Loc.T(shapeHint));
 
                 if (i < count - 1)
                     sb.Append(" -> ");

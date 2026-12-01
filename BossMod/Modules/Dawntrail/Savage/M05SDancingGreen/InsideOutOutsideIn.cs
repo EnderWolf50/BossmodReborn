@@ -23,7 +23,7 @@ sealed class InsideOutOutsideIn(BossModule module) : Components.GenericAOEs(modu
                     AOEShapeDonut => "In",
                     _ => ""
                 };
-                sb.Append(shapeHint);
+                sb.Append(Loc.T(shapeHint));
 
                 if (i < count - 1)
                     sb.Append(" -> ");

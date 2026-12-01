@@ -12,7 +12,7 @@ sealed class ShieldProtocol(BossModule module) : BossComponent(module)
         {
             if (target != assignedSlot && target.OID is (uint)OID.FlightUnitALpha or (uint)OID.FlightUnitBEta or (uint)OID.FlightUnitCHi)
             {
-                hints.Add($"Target {assignedSlot?.Name}!");
+                hints.Add(Loc.F("Target {0}!", assignedSlot?.Name));
             }
         }
     }

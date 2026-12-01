@@ -11,7 +11,7 @@ sealed class DecisiveBattle(BossModule module) : BossComponent(module)
         {
             if (target != assignedSlot && target.OID is (uint)OID.BossMR or (uint)OID.BossTT or (uint)OID.BossGK)
             {
-                hints.Add($"Target {assignedSlot?.Name}!");
+                hints.Add(Loc.F("Target {0}!", assignedSlot?.Name));
             }
         }
     }

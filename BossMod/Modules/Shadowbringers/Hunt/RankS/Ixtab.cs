@@ -147,7 +147,7 @@ class Doom(BossModule module) : BossComponent(module)
                 var count = _doomed.Count;
                 for (var i = 0; i < count; ++i)
                 {
-                    hints.Add($"Heal to full {_doomed[i].Name}! (Doom)");
+                    hints.Add(Loc.F("Heal to full {0}! (Doom)", _doomed[i].Name));
                 }
             }
     }

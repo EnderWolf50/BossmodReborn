@@ -236,7 +236,7 @@ sealed class FTB3MarbleDragonStates : StateMachineBuilder
             .DeactivateOnExit<DraconiformMotion>();
         ComponentCondition<ImitationBlizzard>(id + (first ? 0x30u : 0x20u), first ? 3.7f : 1.7f, comp => comp.NumCasts == 2, $"Ice puddle AOEs 1")
             .ExecOnExit<ImitationBlizzard>(comp => comp.Show = false);
-        ComponentCondition<ImitationBlizzardTowers>(id + (first ? 0x40u : 0x30u), 4f, comp => comp.NumCasts == 6, $"Towers")
+        ComponentCondition<ImitationBlizzardTowers>(id + (first ? 0x40u : 0x30u), 4f, comp => comp.NumCasts == 6, Loc.FDeferred("Towers"))
             .ExecOnExit<ImitationBlizzard>(comp => comp.Show = true)
             .DeactivateOnExit<ImitationBlizzardTowers>();
         ComponentCondition<ImitationBlizzard>(id + (first ? 0x50u : 0x40u), 6f, comp => comp.NumCasts == 4, $"Ice puddle AOEs 2")

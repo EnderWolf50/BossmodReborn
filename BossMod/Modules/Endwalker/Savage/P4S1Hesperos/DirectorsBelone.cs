@@ -82,7 +82,7 @@ class DirectorsBelone(BossModule module) : BossComponent(module)
         var forbidden = Raid.WithSlot(true, true, true).IncludedInMask(_debuffForbidden).FirstOrDefault().Item2;
         if (forbidden != null)
         {
-            hints.Add($"Stack: {(forbidden.Role is Role.Tank or Role.Healer ? "Tanks/Healers" : "DD")}");
+            hints.Add($"Stack: {(forbidden.Role is Role.Tank or Role.Healer ? Loc.T("Tanks/Healers") : Loc.T("DD"))}");
         }
     }
 

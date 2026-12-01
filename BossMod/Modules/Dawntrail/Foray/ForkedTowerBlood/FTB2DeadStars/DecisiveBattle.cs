@@ -11,7 +11,7 @@ sealed class DecisiveBattleStatus(BossModule module) : BossComponent(module)
         {
             if (target != assignedSlot && target.OID is (uint)OID.Triton or (uint)OID.Phobos or (uint)OID.Nereid)
             {
-                hints.Add($"Target {assignedSlot?.Name}!");
+                hints.Add(Loc.F("Target {0}!", assignedSlot?.Name));
             }
         }
     }

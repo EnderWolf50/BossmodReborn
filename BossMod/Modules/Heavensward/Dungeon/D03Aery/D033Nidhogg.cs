@@ -62,7 +62,7 @@ class Fetters(BossModule module) : BossComponent(module)
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (chaintarget != null && chainsactive)
-            hints.Add($"Destroy fetters on {chaintarget.Name}!");
+            hints.Add(Loc.F("Destroy fetters on {0}!", chaintarget.Name));
     }
 
     public override void AddAIHints(int slot, Actor actor, PartyRolesConfig.Assignment assignment, AIHints hints)

@@ -79,7 +79,7 @@ sealed class DoReMisery(BossModule module) : Components.GenericAOEs(module)
                     AOEShapeCone => "Back",
                     _ => ""
                 };
-                sb.Append(shapeHint);
+                sb.Append(Loc.T(shapeHint));
 
                 if (i < count - 1)
                     sb.Append(" -> ");

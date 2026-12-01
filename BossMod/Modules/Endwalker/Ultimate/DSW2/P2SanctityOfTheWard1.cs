@@ -246,7 +246,7 @@ sealed class P2SanctityOfTheWard1Hints(BossModule module) : BossComponent(module
                 }
 
                 if (_groupSwapHints.Length == 0)
-                    _groupSwapHints = "none";
+                    _groupSwapHints = Loc.T("none");
             }
 
             // second safe spot could be either 3rd or 5th explosion

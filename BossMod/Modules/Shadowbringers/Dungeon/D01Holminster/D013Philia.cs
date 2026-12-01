@@ -98,9 +98,9 @@ sealed class Fetters(BossModule module) : BossComponent(module)
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (chaintarget != null && !chainsactive)
-            hints.Add($"{chaintarget.Name} is about to be fettered!");
+            hints.Add(Loc.F("{0} is about to be fettered!", chaintarget.Name));
         else if (chaintarget != null && chainsactive)
-            hints.Add($"Destroy fetters on {chaintarget.Name}!");
+            hints.Add(Loc.F("Destroy fetters on {0}!", chaintarget.Name));
     }
 
     public override void AddAIHints(int slot, Actor actor, PartyRolesConfig.Assignment assignment, AIHints hints)

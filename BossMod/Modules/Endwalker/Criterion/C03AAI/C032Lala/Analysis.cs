@@ -71,7 +71,7 @@ class TargetedLight(BossModule module) : Components.GenericGaze(module)
     public override void AddHints(int slot, Actor actor, TextHints hints)
     {
         if (_rotation[slot] != default)
-            hints.Add($"Rotation: {(_rotation[slot].Rad < 0 ? "CW" : "CCW")}", false);
+            hints.Add($"Rotation: {(_rotation[slot].Rad < 0 ? Loc.T("CW") : Loc.T("CCW"))}", false);
         base.AddHints(slot, actor, hints);
     }
 

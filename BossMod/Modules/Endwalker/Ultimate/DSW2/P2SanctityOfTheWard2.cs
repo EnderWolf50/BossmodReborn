@@ -120,7 +120,7 @@ sealed class P2SanctityOfTheWard2Towers1(BossModule module) : Components.CastTow
     {
         if (Active)
         {
-            hints.Add($"Prey: {(_preyOnTH ? "T/H" : "DD")}, swap {_preySwap}, prey towers {_preyHint}");
+            hints.Add($"Prey: {(_preyOnTH ? Loc.T("T/H") : Loc.T("DD"))}, swap {_preySwap}, prey towers {_preyHint}");
         }
     }
 
@@ -321,7 +321,7 @@ sealed class P2SanctityOfTheWard2Towers1(BossModule module) : Components.CastTow
         }
         else
         {
-            _preySwap = "none";
+            _preySwap = Loc.T("none");
         }
     }
 
