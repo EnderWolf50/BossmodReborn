@@ -7,7 +7,7 @@ class Hints(BossModule module) : BossComponent(module)
         var converters = Module.Enemies((uint)OID.Converter);
         var converter = converters.Count != 0 ? converters[0] : null;
         if (converter != null && converter.IsTargetable)
-            hints.Add($"Activate the {converter.Name} or wipe!");
+            hints.Add(Loc.F("Activate the {0} or wipe!", converter.Name));
 
         var wavetooth = Module.Enemies((uint)OID.WavetoothSahagin);
         var countW = wavetooth.Count;

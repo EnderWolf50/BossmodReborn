@@ -3858,16 +3858,16 @@ c61959a905	BossMod/BossModule/StateMachine.cs	41	preserve	-
 db39019a1f	BossMod/BossModule/StateMachine.cs	42	preserve	-				
 bca238af1c	BossMod/BossModule/StateMachine.cs	96	log	-	[StateMachine] Phase transition from {0} '{1}', time={2:f2}			
 a62821c291	BossMod/BossModule/StateMachine.cs	105	log	-	[StateMachine] State transition from {0:X} '{1}' to {2:X} '{3}', overdue={4:f2}-{5:f2}={6:f2}			
-eca1cd56bb	BossMod/BossModule/StateMachine.cs	112	review	-	Inactive			framework detail, later round
-5fd4049c26	BossMod/BossModule/StateMachine.cs	113	translate	P2	Cur: {0}			framework detail, later round
+eca1cd56bb	BossMod/BossModule/StateMachine.cs	112	translate	P1	Inactive		未啟動	
+5fd4049c26	BossMod/BossModule/StateMachine.cs	113	translate	P1	Cur: {0}		目前：{0}	
 2af977bd0e	BossMod/BossModule/StateMachine.cs	115	preserve	-	 ---> 			
 a81327d560	BossMod/BossModule/StateMachine.cs	118	preserve	-				
-d768a518d1	BossMod/BossModule/StateMachine.cs	122	translate	P2	Then: {0}			framework detail, later round
-e9c696a863	BossMod/BossModule/StateMachine.cs	165	review	-	 in {0:f1}s			framework detail, later round
+d768a518d1	BossMod/BossModule/StateMachine.cs	122	translate	P1	Then: {0}		接著：{0}	
+e9c696a863	BossMod/BossModule/StateMachine.cs	165	translate	P1	 in {0:f1}s		 {0:f1} 秒後	
 a9d8ed27b6	BossMod/BossModule/StateMachine.cs	176	preserve	-	 + 			
-9722d89879	BossMod/BossModule/StateMachine.cs	181	review	-	 in {0:f1}s			framework detail, later round
+9722d89879	BossMod/BossModule/StateMachine.cs	181	translate	P1	 in {0:f1}s		 {0:f1} 秒後	
 21cd98d84e	BossMod/BossModule/StateMachine.cs	190	preserve	-	???			
-bc54ad90d9	BossMod/BossModule/StateMachine.cs	191	review	-	 in {0:f1}s			framework detail, later round
+bc54ad90d9	BossMod/BossModule/StateMachine.cs	191	translate	P1	 in {0:f1}s		 {0:f1} 秒後	
 e1b309dc2c	BossMod/BossModule/StateMachineBuilder.cs	97	review	-	Component {0} needed for state {1:X} was not found			framework detail, later round
 35503c6443	BossMod/BossModule/StateMachineBuilder.cs	114	log	-	Trying to create phase '{0}' while inside another phase			
 6b3ad402f1	BossMod/BossModule/StateMachineBuilder.cs	117	log	-	Phase '{0}' has no states			
@@ -3936,112 +3936,112 @@ ef75649c6e	BossMod/BossModule/ZoneModuleManager.cs	43	log	-	[ZMM] Loading module
 808e656556	BossMod/BossModule/ZoneModuleRegistry.cs	33	log	-	[ZoneModuleRegistry] Two zone modules have same CFCID: {0} and {1}			
 8895a93f78	BossMod/BossModule/ZoneModuleWindow.cs	10	translate	P0	Zone module	zone=區域#glossary	區域模組	
 621cfb7df4	BossMod/BossModule/ZoneModuleWindow.cs	23	translate	P1	Zone module	zone=區域#glossary	區域模組	
-f6e0144066	BossMod/Components/BaitAway.cs	37	review	-	Bait away from raid!	bait=釣餌#glossary		framework detail, later round
-e466394be3	BossMod/Components/BaitAway.cs	136	review	-	Avoid baiting!			framework detail, later round
-47d63ed916	BossMod/Components/BaitAway.cs	166	review	-	GTFO from baited aoe!			framework detail, later round
-fc173143bd	BossMod/Components/BaitAway.cs	276	review	-	Tankbuster cleave			framework detail, later round
-ef0117572e	BossMod/Components/BaitAway.cs	383	review	-	Unexpected tether pair: {0:X} -> {1:X}			framework detail, later round
-6ca3a20408	BossMod/Components/CastHint.cs	17	review	-	{0} {1:f1}s left			framework detail, later round
+f6e0144066	BossMod/Components/BaitAway.cs	37	translate	P1	Bait away from raid!	!bait=釣餌#glossary;bait=誘導#bossmod-jargon	遠離團隊誘導！	hint const; wrapped at use: BossModule.DrawPlayerHints
+e466394be3	BossMod/Components/BaitAway.cs	136	translate	P1	Avoid baiting!		避免誘導！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+47d63ed916	BossMod/Components/BaitAway.cs	166	translate	P1	GTFO from baited aoe!	GTFO=快離開#bossmod-jargon	快離開被誘導的 AOE！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+fc173143bd	BossMod/Components/BaitAway.cs	276	translate	P1	Tankbuster cleave	tankbuster=死刑#bossmod-jargon;cleave=順劈#bossmod-jargon	死刑順劈	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ef0117572e	BossMod/Components/BaitAway.cs	383	log	-	Unexpected tether pair: {0:X} -> {1:X}			module developer error report
+6ca3a20408	BossMod/Components/CastHint.cs	17	translate	P1	{0} {1:f1}s left		{0} 剩 {1:f1} 秒	hint
 7f42edf1fc	BossMod/Components/CastHint.cs	63	preserve	-				
 ab92e2f98a	BossMod/Components/CastHint.cs	63	preserve	-				
-8dc336a8e5	BossMod/Components/CastHint.cs	105	review	-	Interrupt			framework detail, later round
-ca59ef13f6	BossMod/Components/CastHint.cs	105	review	-	Stun	Stun=眩暈#Addon:12477:0		framework detail, later round
-0e308cdca1	BossMod/Components/CastHint.cs	105	review	-	Interrupt/stun			framework detail, later round
+8dc336a8e5	BossMod/Components/CastHint.cs	105	translate	P1	Interrupt		打斷	wrapped at use: BossMod/Components/CastHint.cs UpdateHint Loc.T(actionStr)
+ca59ef13f6	BossMod/Components/CastHint.cs	105	translate	P1	Stun	Stun=眩暈#Addon:12477:0	眩暈	wrapped at use: BossMod/Components/CastHint.cs UpdateHint Loc.T(actionStr)
+0e308cdca1	BossMod/Components/CastHint.cs	105	translate	P1	Interrupt/stun	Stun=眩暈#Addon:12477:0	打斷/眩暈	wrapped at use: BossMod/Components/CastHint.cs UpdateHint Loc.T(actionStr)
 21642e1253	BossMod/Components/CastHint.cs	106	preserve	-	 			
 c0b8d79eee	BossMod/Components/CastHint.cs	106	preserve	-				
 57747eec37	BossMod/Components/CastHint.cs	107	preserve	-	{0}{1}!			
 c3dd5a9141	BossMod/Components/CastHint.cs	109	preserve	-	 ({0})			
-df93ee9973	BossMod/Components/Chains.cs	15	review	-	Break the chains!			framework detail, later round
-741dfd2be5	BossMod/Components/Chains.cs	15	review	-	Stay with partner!			framework detail, later round
-57905aeb7c	BossMod/Components/ChasingAOEs.cs	6	review	-	GTFO from chasing aoe!			framework detail, later round
-aad483f6ab	BossMod/Components/CleansableDebuff.cs	4	review	-	Doom			framework detail, later round
-00304ae32b	BossMod/Components/CleansableDebuff.cs	4	review	-	doomed			framework detail, later round
-a4bfafd062	BossMod/Components/CleansableDebuff.cs	68	review	-	You were {0}! Get cleansed fast.			framework detail, later round
-4ab7023195	BossMod/Components/CleansableDebuff.cs	72	review	-	Cleanse yourself! ({0}).			framework detail, later round
-ce739f924c	BossMod/Components/CleansableDebuff.cs	79	review	-	Cleanse {0}! ({1})			framework detail, later round
-367ac28f1e	BossMod/Components/Cleave.cs	28	review	-	GTFO from cleave!			framework detail, later round
-f7d6f8f868	BossMod/Components/DirectionalParry.cs	71	review	-	Attack target from unshielded side!	Attack Target=目標・攻擊#GeneralAction:36:0		framework detail, later round
-b4dbd76eee	BossMod/Components/Dispel.cs	4	review	-	Prepare to dispel!			framework detail, later round
-d9e9f24cd9	BossMod/Components/Dispel.cs	23	review	-	Dispel {0}!	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0		framework detail, later round
-e9f76d1195	BossMod/Components/Exaflare.cs	5	review	-	GTFO from exaflare!			framework detail, later round
-efc129de51	BossMod/Components/ForcedMarch.cs	39	review	-	Aim for safe spot!			framework detail, later round
-ac19475e70	BossMod/Components/Gaze.cs	45	review	-	Face the eye!	The Eye=眼目之嶼#PlaceName:1439:0		framework detail, later round
-52ea35b751	BossMod/Components/Gaze.cs	45	review	-	Turn away from gaze!	Turn=回合#Addon:3603:0;Turn=行動次數#Addon:7153:0		framework detail, later round
-c436f54db4	BossMod/Components/Gaze.cs	283	review	-	Face open weakpoint to eye!			framework detail, later round
-9ab71b4930	BossMod/Components/GenericAOEs.cs	5	review	-	GTFO from aoe!			framework detail, later round
-fb3bb38d45	BossMod/Components/Hints.cs	4	review	-	Attacking invincible target!			framework detail, later round
-abb54ef0e6	BossMod/Components/Hints.cs	39	review	-	Attacking invincible target!			framework detail, later round
-f1d3dea537	BossMod/Components/Knockback.cs	98	review	-	About to be knocked into danger!			framework detail, later round
-17e7baa54d	BossMod/Components/LineOfSightAOE.cs	5	review	-	Hide behind obstacle!			framework detail, later round
-bcca61bd0d	BossMod/Components/Protean.cs	15	review	-	GTFO from protean!			framework detail, later round
-89a9b922c4	BossMod/Components/SharedTankbuster.cs	37	review	-	Stack with other tanks or press invuln!	Stack=數量#Addon:4613:0		framework detail, later round
-548267753d	BossMod/Components/SharedTankbuster.cs	41	review	-	Stack with tank!	Stack=數量#Addon:4613:0		framework detail, later round
-13cb97c48c	BossMod/Components/SharedTankbuster.cs	45	review	-	GTFO from tank!			framework detail, later round
-9b2f9c59b3	BossMod/Components/StackSpread.cs	51	review	-	Stack!	Stack=數量#Addon:4613:0		framework detail, later round
-5aa64702ea	BossMod/Components/StackSpread.cs	162	review	-	Spread!			framework detail, later round
-4e2aa4da07	BossMod/Components/StackSpread.cs	258	review	-	GTFO from spreads!			framework detail, later round
-e009f4feae	BossMod/Components/StackSpread.cs	271	review	-	GTFO from forbidden stacks!			framework detail, later round
-2baca13a5e	BossMod/Components/StackSpread.cs	814	review	-	Stack!	Stack=數量#Addon:4613:0		framework detail, later round
-9bfd785266	BossMod/Components/StackSpread.cs	815	review	-	GTFO from other stacks!			framework detail, later round
-83aad50982	BossMod/Components/StackSpread.cs	816	review	-	GTFO from stack!			framework detail, later round
-e82bfddd5c	BossMod/Components/StackTogether.cs	56	review	-	Stack with other targets!	Stack=數量#Addon:4613:0		framework detail, later round
-d3be157f70	BossMod/Components/StayMove.cs	27	review	-	Stop everything!			framework detail, later round
-2d4aa72cc3	BossMod/Components/StayMove.cs	33	review	-	Don't move!			framework detail, later round
-4444cf10d3	BossMod/Components/StayMove.cs	39	review	-	Move!			framework detail, later round
-02ad7c442f	BossMod/Components/TankSwap.cs	43	review	-	Provoke!			framework detail, later round
-868d625284	BossMod/Components/TankSwap.cs	43	review	-	Pass aggro!	Pass=放棄#Addon:392:0;aggro=仇恨#glossary		framework detail, later round
-bc6e18a17f	BossMod/Components/TemporaryMisdirection.cs	5	review	-	Applies temporary misdirection	Temporary Misdirection=精神失常#Status:1422:0		framework detail, later round
-d9afff8d03	BossMod/Components/Tethers.cs	52	review	-	Grab the tether!			framework detail, later round
-78fe883d25	BossMod/Components/Tethers.cs	72	review	-	GTFO from raid!			framework detail, later round
-4aaac644bb	BossMod/Components/Tethers.cs	82	review	-	Hit by tankbuster			framework detail, later round
-7b79bf1faf	BossMod/Components/Tethers.cs	86	review	-	GTFO from tankbuster!			framework detail, later round
-a69ca64e0e	BossMod/Components/Tethers.cs	256	review	-	Grab the tether!			framework detail, later round
-f3e2687fe0	BossMod/Components/Tethers.cs	268	review	-	GTFO from raid!			framework detail, later round
-21370f8434	BossMod/Components/Tethers.cs	275	review	-	Hit by baited AOE			framework detail, later round
-42df570c38	BossMod/Components/Tethers.cs	279	review	-	GTFO from baited AOE!			framework detail, later round
-4ab622379d	BossMod/Components/Tethers.cs	366	review	-	Grab the tether!			framework detail, later round
-e6c145e903	BossMod/Components/Tethers.cs	446	review	-	Tether is stretched!			framework detail, later round
-c9aa13e262	BossMod/Components/Tethers.cs	447	review	-	Stretch tether further!			framework detail, later round
-99db6bdd9e	BossMod/Components/Tethers.cs	448	review	-	Immune against tether mechanic!			framework detail, later round
-ed4e0d331b	BossMod/Components/Tethers.cs	449	review	-	Tether can be ignored with knockback immunity!			framework detail, later round
-d21ed4b19a	BossMod/Components/Tethers.cs	649	review	-	Kite the add!			framework detail, later round
-47f34f2770	BossMod/Components/ThinIce.cs	43	review	-	You are risking to slide into danger!			framework detail, later round
-01a7aedd59	BossMod/Components/Towers.cs	67	review	-	GTFO from tower!			framework detail, later round
-e28827db16	BossMod/Components/Towers.cs	89	review	-	Too few soakers in the tower!			framework detail, later round
-0b0ecc7319	BossMod/Components/Towers.cs	93	review	-	Too many soakers in the tower!			framework detail, later round
-278b8a7abe	BossMod/Components/Towers.cs	97	review	-	Soak the tower!			framework detail, later round
-1eeaaa1ec0	BossMod/Components/Towers.cs	114	review	-	Soak the tower!			framework detail, later round
-bd1e2b9aba	BossMod/Components/Towers.cs	421	review	-	GTFO from tower!			framework detail, later round
-959397ea41	BossMod/Components/Towers.cs	442	review	-	Too few soakers in the tower!			framework detail, later round
-e5bca7e833	BossMod/Components/Towers.cs	446	review	-	Too many soakers in the tower!			framework detail, later round
-7d82ac07a0	BossMod/Components/Towers.cs	450	review	-	Soak the tower!			framework detail, later round
-5bfe6750ee	BossMod/Components/Towers.cs	467	review	-	Soak the tower!			framework detail, later round
-1894af4a46	BossMod/Components/Twister.cs	6	review	-	GTFO from twister!			framework detail, later round
-5e51586506	BossMod/Components/UnavoidableDamage.cs	5	review	-	Raidwide			framework detail, later round
-88b30e171b	BossMod/Components/UnavoidableDamage.cs	15	review	-	Raidwide			framework detail, later round
-8b3d7deeb1	BossMod/Components/UnavoidableDamage.cs	61	review	-	Raidwide			framework detail, later round
-bcce451f08	BossMod/Components/UnavoidableDamage.cs	95	review	-	Raidwide			framework detail, later round
-3dcd722923	BossMod/Components/UnavoidableDamage.cs	109	review	-	Raidwide			framework detail, later round
-087d711b9f	BossMod/Components/UnavoidableDamage.cs	144	review	-	Raidwide			framework detail, later round
-9098f20608	BossMod/Components/UnavoidableDamage.cs	159	review	-	Tankbuster			framework detail, later round
-fba1ad8ce0	BossMod/Components/UnavoidableDamage.cs	177	review	-	Tankbuster			framework detail, later round
-6e6445662a	BossMod/Components/UnavoidableDamage.cs	223	review	-	Tankbuster			framework detail, later round
-18c0355da5	BossMod/Components/UnavoidableDamage.cs	274	review	-	Tankbuster			framework detail, later round
-a1de3a1506	BossMod/Components/UnavoidableDamage.cs	293	review	-	Tankbuster			framework detail, later round
-26d5f5563b	BossMod/Components/UnavoidableDamage.cs	313	review	-	Tankbuster			framework detail, later round
-7b4d34fad2	BossMod/Components/UnavoidableDamage.cs	316	review	-	Tankbuster			framework detail, later round
-00c143819c	BossMod/Components/Voidzone.cs	9	review	-	GTFO from voidzone!			framework detail, later round
-ac24bfa6f0	BossMod/Components/Voidzone.cs	59	review	-	GTFO from voidzone!			framework detail, later round
-402e40a1ac	BossMod/Components/Voidzone.cs	208	review	-	Stay in voidzone			framework detail, later round
-c0fd3db08c	BossMod/Components/Voidzone.cs	208	review	-	Go to voidzone!			framework detail, later round
-1935caacef	BossMod/Components/Voidzone.cs	210	review	-	GTFO from voidzone!			framework detail, later round
-8bd578a5ec	BossMod/Components/WildCharge.cs	35	review	-	GTFO from other charges!			framework detail, later round
-79f944e4e3	BossMod/Components/WildCharge.cs	37	review	-	Hide behind tank!			framework detail, later round
-cf9822a4aa	BossMod/Components/WildCharge.cs	53	review	-	Stay inside charge!			framework detail, later round
-528d77fb16	BossMod/Components/WildCharge.cs	55	review	-	Stay in single charge!	Single Charge=單發填充#Action:6807:0		framework detail, later round
-a181f2d40a	BossMod/Components/WildCharge.cs	57	review	-	Move closer to charge source!			framework detail, later round
-39930c6faa	BossMod/Components/WildCharge.cs	57	review	-	Hide behind tank!			framework detail, later round
-56bac64207	BossMod/Components/WildCharge.cs	61	review	-	GTFO from charge!			framework detail, later round
+df93ee9973	BossMod/Components/Chains.cs	15	translate	P1	Break the chains!		拉斷鎖鏈！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+741dfd2be5	BossMod/Components/Chains.cs	15	translate	P1	Stay with partner!	partner=搭檔#bossmod-jargon	和搭檔待在一起！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+57905aeb7c	BossMod/Components/ChasingAOEs.cs	6	translate	P1	GTFO from chasing aoe!	GTFO=快離開#bossmod-jargon	快離開追蹤 AOE！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+aad483f6ab	BossMod/Components/CleansableDebuff.cs	4	translate	P1	Doom	Doom=死亡宣告#Status:210:0	死亡宣告	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+00304ae32b	BossMod/Components/CleansableDebuff.cs	4	translate	P1	doomed	Doom=死亡宣告#Status:210:0	中了死亡宣告	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+a4bfafd062	BossMod/Components/CleansableDebuff.cs	68	translate	P1	You were {0}! Get cleansed fast.		你{0}了！盡快接受淨化。	hint
+4ab7023195	BossMod/Components/CleansableDebuff.cs	72	translate	P1	Cleanse yourself! ({0}).		淨化自己！（{0}）。	hint
+ce739f924c	BossMod/Components/CleansableDebuff.cs	79	translate	P1	Cleanse {0}! ({1})		淨化{0}！（{1}）	hint
+367ac28f1e	BossMod/Components/Cleave.cs	28	translate	P1	GTFO from cleave!	cleave=順劈#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開順劈！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+f7d6f8f868	BossMod/Components/DirectionalParry.cs	71	translate	P1	Attack target from unshielded side!	!Attack Target=目標・攻擊#GeneralAction:36:0	從沒有盾的一側攻擊目標！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+b4dbd76eee	BossMod/Components/Dispel.cs	4	translate	P1	Prepare to dispel!		準備驅散！	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+d9e9f24cd9	BossMod/Components/Dispel.cs	23	translate	P1	Dispel {0}!	!Dispel=解除#Addon:3725:0;!Dispel=解除投影#Addon:11450:0	驅散{0}！	hint
+e9f76d1195	BossMod/Components/Exaflare.cs	5	translate	P1	GTFO from exaflare!	GTFO=快離開#bossmod-jargon;Exaflare=百京火光#Action:9967:0	快離開百京火光！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+efc129de51	BossMod/Components/ForcedMarch.cs	39	translate	P1	Aim for safe spot!		瞄準安全點！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ac19475e70	BossMod/Components/Gaze.cs	45	translate	P1	Face the eye!	!The Eye=眼目之嶼#PlaceName:1439:0	面向眼睛！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+52ea35b751	BossMod/Components/Gaze.cs	45	translate	P1	Turn away from gaze!	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0;gaze=視線#bossmod-jargon	背對視線！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+c436f54db4	BossMod/Components/Gaze.cs	283	translate	P1	Face open weakpoint to eye!		讓開啟的弱點面向眼睛！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9ab71b4930	BossMod/Components/GenericAOEs.cs	5	translate	P1	GTFO from aoe!	GTFO=快離開#bossmod-jargon	快離開 AOE！	component hint (GenericAOEs default); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints
+fb3bb38d45	BossMod/Components/Hints.cs	4	translate	P1	Attacking invincible target!		正在攻擊無敵的目標！	component hint (GenericInvincible default); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints
+abb54ef0e6	BossMod/Components/Hints.cs	39	translate	P1	Attacking invincible target!		正在攻擊無敵的目標！	component hint (GenericInvincible); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+f1d3dea537	BossMod/Components/Knockback.cs	98	translate	P1	About to be knocked into danger!		即將被擊飛進危險區域！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+17e7baa54d	BossMod/Components/LineOfSightAOE.cs	5	translate	P1	Hide behind obstacle!		躲到障礙物後方！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+bcca61bd0d	BossMod/Components/Protean.cs	15	translate	P1	GTFO from protean!	protean=八方#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開八方！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+89a9b922c4	BossMod/Components/SharedTankbuster.cs	37	translate	P1	Stack with other tanks or press invuln!	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	與其他坦克分攤，或開無敵！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+548267753d	BossMod/Components/SharedTankbuster.cs	41	translate	P1	Stack with tank!	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	與坦克分攤！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+13cb97c48c	BossMod/Components/SharedTankbuster.cs	45	translate	P1	GTFO from tank!	GTFO=快離開#bossmod-jargon	快離開坦克！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9b2f9c59b3	BossMod/Components/StackSpread.cs	51	translate	P1	Stack!	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤！	hint field; wrapped at use: BossModule.DrawPlayerHints
+5aa64702ea	BossMod/Components/StackSpread.cs	162	translate	P1	Spread!	spread=分散#bossmod-jargon	分散！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+4e2aa4da07	BossMod/Components/StackSpread.cs	258	translate	P1	GTFO from spreads!	spread=分散#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開分散！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+e009f4feae	BossMod/Components/StackSpread.cs	271	translate	P1	GTFO from forbidden stacks!	stack=分攤#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開不能參加的分攤！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+2baca13a5e	BossMod/Components/StackSpread.cs	814	translate	P1	Stack!	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	分攤！	hint const; wrapped at use: BossModule.DrawPlayerHints
+9bfd785266	BossMod/Components/StackSpread.cs	815	translate	P1	GTFO from other stacks!	stack=分攤#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開其他分攤！	hint const; wrapped at use: BossModule.DrawPlayerHints
+83aad50982	BossMod/Components/StackSpread.cs	816	translate	P1	GTFO from stack!	stack=分攤#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開分攤！	hint const; wrapped at use: BossModule.DrawPlayerHints
+e82bfddd5c	BossMod/Components/StackTogether.cs	56	translate	P1	Stack with other targets!	!Stack=數量#Addon:4613:0;stack=分攤#bossmod-jargon	與其他目標分攤！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+d3be157f70	BossMod/Components/StayMove.cs	27	translate	P1	Stop everything!		停止一切動作！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+2d4aa72cc3	BossMod/Components/StayMove.cs	33	translate	P1	Don't move!		不要移動！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+4444cf10d3	BossMod/Components/StayMove.cs	39	translate	P1	Move!		移動！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+02ad7c442f	BossMod/Components/TankSwap.cs	43	translate	P1	Provoke!		挑釁！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+868d625284	BossMod/Components/TankSwap.cs	43	translate	P1	Pass aggro!	!Pass=放棄#Addon:392:0;aggro=仇恨#glossary	交出仇恨！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+bc6e18a17f	BossMod/Components/TemporaryMisdirection.cs	5	translate	P1	Applies temporary misdirection	Temporary Misdirection=精神失常#Status:1422:0	附加精神失常	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+d9afff8d03	BossMod/Components/Tethers.cs	52	translate	P1	Grab the tether!	tether=連線#bossmod-jargon	接連線！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+78fe883d25	BossMod/Components/Tethers.cs	72	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+4aaac644bb	BossMod/Components/Tethers.cs	82	translate	P1	Hit by tankbuster	tankbuster=死刑#bossmod-jargon	被死刑擊中	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+7b79bf1faf	BossMod/Components/Tethers.cs	86	translate	P1	GTFO from tankbuster!	tankbuster=死刑#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開死刑！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+a69ca64e0e	BossMod/Components/Tethers.cs	256	translate	P1	Grab the tether!	tether=連線#bossmod-jargon	接連線！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+f3e2687fe0	BossMod/Components/Tethers.cs	268	translate	P1	GTFO from raid!	GTFO=快離開#bossmod-jargon	快離開團隊！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+21370f8434	BossMod/Components/Tethers.cs	275	translate	P1	Hit by baited AOE		被誘導的 AOE 擊中	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+42df570c38	BossMod/Components/Tethers.cs	279	translate	P1	GTFO from baited AOE!	GTFO=快離開#bossmod-jargon	快離開被誘導的 AOE！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+4ab622379d	BossMod/Components/Tethers.cs	366	translate	P1	Grab the tether!	tether=連線#bossmod-jargon	接連線！	hint field; wrapped at use: BossModule.DrawPlayerHints
+e6c145e903	BossMod/Components/Tethers.cs	446	translate	P1	Tether is stretched!	tether=連線#bossmod-jargon	連線已拉長！	hint const; wrapped at use: BossModule.DrawPlayerHints
+c9aa13e262	BossMod/Components/Tethers.cs	447	translate	P1	Stretch tether further!	tether=連線#bossmod-jargon	把連線拉得更長！	hint const; wrapped at use: BossModule.DrawPlayerHints
+99db6bdd9e	BossMod/Components/Tethers.cs	448	translate	P1	Immune against tether mechanic!	tether=連線#bossmod-jargon	免疫連線機制！	hint const; wrapped at use: BossModule.DrawPlayerHints
+ed4e0d331b	BossMod/Components/Tethers.cs	449	translate	P1	Tether can be ignored with knockback immunity!	knockback=擊退#bossmod-jargon;tether=連線#bossmod-jargon	防擊退可以無視連線！	hint const; wrapped at use: BossModule.DrawPlayerHints
+d21ed4b19a	BossMod/Components/Tethers.cs	649	translate	P1	Kite the add!		風箏小怪！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+47f34f2770	BossMod/Components/ThinIce.cs	43	translate	P1	You are risking to slide into danger!		你有滑進危險區域的風險！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+01a7aedd59	BossMod/Components/Towers.cs	67	translate	P1	GTFO from tower!	tower=塔#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+e28827db16	BossMod/Components/Towers.cs	89	translate	P1	Too few soakers in the tower!	tower=塔#bossmod-jargon	塔內踩塔的人太少！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+0b0ecc7319	BossMod/Components/Towers.cs	93	translate	P1	Too many soakers in the tower!	tower=塔#bossmod-jargon	塔內踩塔的人太多！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+278b8a7abe	BossMod/Components/Towers.cs	97	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+1eeaaa1ec0	BossMod/Components/Towers.cs	114	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+bd1e2b9aba	BossMod/Components/Towers.cs	421	translate	P1	GTFO from tower!	tower=塔#bossmod-jargon;GTFO=快離開#bossmod-jargon	快離開塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+959397ea41	BossMod/Components/Towers.cs	442	translate	P1	Too few soakers in the tower!	tower=塔#bossmod-jargon	塔內踩塔的人太少！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+e5bca7e833	BossMod/Components/Towers.cs	446	translate	P1	Too many soakers in the tower!	tower=塔#bossmod-jargon	塔內踩塔的人太多！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+7d82ac07a0	BossMod/Components/Towers.cs	450	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+5bfe6750ee	BossMod/Components/Towers.cs	467	translate	P1	Soak the tower!	tower=塔#bossmod-jargon;soak=踩#bossmod-jargon	踩塔！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+1894af4a46	BossMod/Components/Twister.cs	6	translate	P1	GTFO from twister!	GTFO=快離開#bossmod-jargon;Twister=旋風#Action:1249:0	快離開旋風！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+5e51586506	BossMod/Components/UnavoidableDamage.cs	5	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+88b30e171b	BossMod/Components/UnavoidableDamage.cs	15	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (RaidwideCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+8b3d7deeb1	BossMod/Components/UnavoidableDamage.cs	61	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (RaidwideInstant default); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints
+bcce451f08	BossMod/Components/UnavoidableDamage.cs	95	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (RaidwideInstant); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+3dcd722923	BossMod/Components/UnavoidableDamage.cs	109	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (RaidwideCastDelay); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+087d711b9f	BossMod/Components/UnavoidableDamage.cs	144	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	component hint (RaidwideInstant); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9098f20608	BossMod/Components/UnavoidableDamage.cs	159	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+fba1ad8ce0	BossMod/Components/UnavoidableDamage.cs	177	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+6e6445662a	BossMod/Components/UnavoidableDamage.cs	223	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetInstant default); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints
+18c0355da5	BossMod/Components/UnavoidableDamage.cs	274	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetInstant); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+a1de3a1506	BossMod/Components/UnavoidableDamage.cs	293	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetInstant); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+26d5f5563b	BossMod/Components/UnavoidableDamage.cs	313	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetCastDelay); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+7b4d34fad2	BossMod/Components/UnavoidableDamage.cs	316	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	component hint (SingleTargetCastDelay); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+00c143819c	BossMod/Components/Voidzone.cs	9	translate	P1	GTFO from voidzone!	GTFO=快離開#bossmod-jargon	快離開虛空區域！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ac24bfa6f0	BossMod/Components/Voidzone.cs	59	translate	P1	GTFO from voidzone!	GTFO=快離開#bossmod-jargon	快離開虛空區域！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+402e40a1ac	BossMod/Components/Voidzone.cs	208	translate	P1	Stay in voidzone		待在虛空區域內	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+c0fd3db08c	BossMod/Components/Voidzone.cs	208	translate	P1	Go to voidzone!		到虛空區域！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+1935caacef	BossMod/Components/Voidzone.cs	210	translate	P1	GTFO from voidzone!	GTFO=快離開#bossmod-jargon	快離開虛空區域！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+8bd578a5ec	BossMod/Components/WildCharge.cs	35	translate	P1	GTFO from other charges!	GTFO=快離開#bossmod-jargon	快離開其他衝鋒！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+79f944e4e3	BossMod/Components/WildCharge.cs	37	translate	P1	Hide behind tank!		躲到坦克後方！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+cf9822a4aa	BossMod/Components/WildCharge.cs	53	translate	P1	Stay inside charge!		待在衝鋒內！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+528d77fb16	BossMod/Components/WildCharge.cs	55	translate	P1	Stay in single charge!	!Single Charge=單發填充#Action:6807:0	待在單一衝鋒內！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+a181f2d40a	BossMod/Components/WildCharge.cs	57	translate	P1	Move closer to charge source!		靠近衝鋒的來源！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+39930c6faa	BossMod/Components/WildCharge.cs	57	translate	P1	Hide behind tank!		躲到坦克後方！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+56bac64207	BossMod/Components/WildCharge.cs	61	translate	P1	GTFO from charge!	GTFO=快離開#bossmod-jargon	快離開衝鋒！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 2704da0693	BossMod/Config/AboutTab.cs	15	preserve	-				
 afb49cda2b	BossMod/Config/AboutTab.cs	21	translate	P1	BossModReborn (BMR) provides boss fight radar, auto-rotation, cooldown planning, and AI. All of its modules can be toggled individually. Support for it can be found in the Discord server linked at the bottom of this tab.	boss=頭目#glossary;!Support=服務#Addon:1133:0	BossModReborn (BMR) 提供頭目戰雷達、Autorotation、冷卻規劃與 AI。所有模組都能個別開關。可在本分頁底部連結的 Discord 伺服器取得支援。	
 f6e1b59885	BossMod/Config/AboutTab.cs	22	translate	P1	This is a FORK of the original BossMod (VBM). Only ask for support on the Combat Reborn Discord.		這是原版 BossMod (VBM) 的分支。請只在 Combat Reborn Discord 尋求支援。	
@@ -11404,226 +11404,226 @@ c1551da717	BossMod/Modules/Heavensward/Extreme/Ext3Thordan/Intermission2.cs	41	r
 3fdccb84a8	BossMod/Modules/Heavensward/Quest/MSQ/FlyFreeMyPretty.cs	127	review	-	Malediktus			encounter module, later round
 649257527b	BossMod/Modules/Heavensward/Quest/TheWarringTriad/ABloodyReunion.cs	22	review	-	Kill turret before detonation!			encounter module, later round
 5410601091	BossMod/Modules/ModuleConfig.cs	3	review	-	Encounter-specific settings	encounter=戰鬥#glossary		encounter module, later round
-8782f37ed5	BossMod/Modules/RealmReborn/Alliance/A11BoneDragon/A11BoneDragon.cs	8	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-8b2c11d528	BossMod/Modules/RealmReborn/Alliance/A12Thanatos/A12Thanatos.cs	8	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-0e6e133ef3	BossMod/Modules/RealmReborn/Alliance/A13KingBehemoth/A13KingBehemoth.cs	43	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-d9d1b05a5d	BossMod/Modules/RealmReborn/Alliance/A14Phlegethon/A14Phlegethon.cs	11	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-c171bcc427	BossMod/Modules/RealmReborn/Alliance/A21Scylla/A21Scylla.cs	8	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-b865462bda	BossMod/Modules/RealmReborn/Alliance/A22Glasya/A22Glasya.cs	6	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-422c648f69	BossMod/Modules/RealmReborn/Alliance/A23Amon/A23Amon.cs	28	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-e54cf02ee5	BossMod/Modules/RealmReborn/Alliance/A24Xande/A24Xande.cs	11	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-3a23df1811	BossMod/Modules/RealmReborn/Alliance/A31AngraMainyu/A31AngraMainyu.cs	8	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-196df3008f	BossMod/Modules/RealmReborn/Alliance/A32FiveheadedDragon/A32FiveheadedDragon.cs	12	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-a7a0b778d1	BossMod/Modules/RealmReborn/Alliance/A33Cerberus/A33Cerberus.cs	12	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-ee07493b9d	BossMod/Modules/RealmReborn/Alliance/A34CloudofDarkness/A34CloudofDarkness.cs	10	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-c0fb9f0028	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D011Chopper.cs	27	review	-	Chuggalo			encounter module, later round
-6c77942d7b	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	75	review	-	Adds spawning soon!			encounter module, later round
-9a08e90038	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	109	review	-	Chuggalo			encounter module, later round
-a7282ad1a8	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	review	-	Correct switch: {0}			encounter module, later round
-97a48c19d5	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D021VoidSoulcounter.cs	28	review	-	Chuggalo			encounter module, later round
-03ef000e6a	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	33	review	-	Kill the imps!			encounter module, later round
-cd3724240f	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	50	review	-	Chuggalo			encounter module, later round
-3276c84501	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D031Kottos.cs	23	review	-	Single-target damage	Single-target=單體#Addon:9610:0		encounter module, later round
-9be01929a9	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D031Kottos.cs	37	review	-	Malediktus			encounter module, later round
-83fed3d09b	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D032IchorousIre.cs	34	review	-	Malediktus			encounter module, later round
-2802de1ec7	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D033Gyges.cs	38	review	-	Malediktus			encounter module, later round
-9eac692a40	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D041Firemane.cs	37	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-7834d157c0	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D042ThunderclapGuivre.cs	57	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-1f0ce5d582	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D043Tangata.cs	74	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-8f06d67e9e	BossMod/Modules/RealmReborn/Dungeon/D05Totorak/D053Graffias.cs	24	review	-	Delayed AOE at target			encounter module, later round
-6a2273abfc	BossMod/Modules/RealmReborn/Dungeon/D05Totorak/D053Graffias.cs	26	review	-	Persistent voidzone at target			encounter module, later round
-fee360063e	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D061ManorClaviger.cs	31	review	-	Malediktus			encounter module, later round
-3c9c76cc57	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D062ManorSteward.cs	34	review	-	Chuggalo			encounter module, later round
-c43ecb16bd	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D063LadyAmandine.cs	29	review	-	Forced movement towards boss	boss=頭目#glossary		encounter module, later round
-10c20d6738	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D063LadyAmandine.cs	47	review	-	Malediktus			encounter module, later round
-bb1b0d9f0c	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D071GreatYellowPelican.cs	36	review	-	Chuggalo			encounter module, later round
-5cf7d622cf	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D072InfernoDrake.cs	35	review	-	Chuggalo			encounter module, later round
-b63fc1c823	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D073Hellbender.cs	62	review	-	Kill Queer Bubble to free bound player!	queer bubble=令人不適的水泡#BNpcName:1383:0		encounter module, later round
-08ad49d091	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D073Hellbender.cs	92	review	-	Chuggalo			encounter module, later round
-5a2c4c819b	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D074Aiatar.cs	37	review	-	Malediktus			encounter module, later round
-ac2bed3aaf	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D081Teratotaur.cs	69	review	-	Go to glowing platform!			encounter module, later round
-d1d3db6650	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D081Teratotaur.cs	97	review	-	Malediktus, Chuggalo			encounter module, later round
-e1e8a64160	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D082TempleGuardian.cs	35	review	-	Malediktus, Chuggalo			encounter module, later round
-23565daef9	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	46	review	-	Chuggalo			encounter module, later round
-6bc01fe064	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D091MyrmidonPrincess.cs	39	review	-	The Combat Reborn Team (Malediktus), Chuggalo	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-4b8931ee9d	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	26	review	-	Sludge			encounter module, later round
-2c7187fc79	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	26	review	-	muddied			encounter module, later round
-adffa09d16	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	106	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-e9d2318713	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D093Chimera.cs	98	review	-	Kite the orb!			encounter module, later round
-c39794f373	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D093Chimera.cs	117	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-5c9e5a318d	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D101ChudoYudo.cs	32	review	-	Malediktus			encounter module, later round
-9fc5cfd3e2	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D102Koshchei.cs	52	review	-	Failed to find entry for {0:X} @ {1}			encounter module, later round
-4a4d6fab25	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D102Koshchei.cs	80	review	-	Malediktus			encounter module, later round
-db83f7042f	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D103Isgebind.cs	70	review	-	Malediktus, Chuggalo			encounter module, later round
-455311876e	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	90	review	-	Eat a fruit to cleanse debuff!			encounter module, later round
-b5f71b7f89	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	126	review	-	Malediktus			encounter module, later round
-d8ddb6d4d6	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D122Coincounter.cs	38	review	-	Malediktus			encounter module, later round
-8183f6f67f	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	130	review	-	Eat a fruit to cleanse debuff!			encounter module, later round
-b921485482	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	168	review	-	Malediktus			encounter module, later round
-aee7de0fdc	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	26	review	-	Raidwide x3			encounter module, later round
-9e4d0dc5a2	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	46	review	-	Malediktus			encounter module, later round
-1eff0bfc81	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D132MagitekVanguardF1.cs	45	review	-	Malediktus			encounter module, later round
-9bca35beec	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D133Livia.cs	86	review	-	Malediktus			encounter module, later round
-3af7da9eb6	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D141Colossus.cs	42	review	-	Malediktus			encounter module, later round
-689feff6de	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D142Nero.cs	86	review	-	Malediktus			encounter module, later round
-e473cdeebf	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	74	review	-	Enrage in {0:f1}s			encounter module, later round
+8782f37ed5	BossMod/Modules/RealmReborn/Alliance/A11BoneDragon/A11BoneDragon.cs	8	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+8b2c11d528	BossMod/Modules/RealmReborn/Alliance/A12Thanatos/A12Thanatos.cs	8	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+0e6e133ef3	BossMod/Modules/RealmReborn/Alliance/A13KingBehemoth/A13KingBehemoth.cs	43	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+d9d1b05a5d	BossMod/Modules/RealmReborn/Alliance/A14Phlegethon/A14Phlegethon.cs	11	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+c171bcc427	BossMod/Modules/RealmReborn/Alliance/A21Scylla/A21Scylla.cs	8	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+b865462bda	BossMod/Modules/RealmReborn/Alliance/A22Glasya/A22Glasya.cs	6	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+422c648f69	BossMod/Modules/RealmReborn/Alliance/A23Amon/A23Amon.cs	28	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+e54cf02ee5	BossMod/Modules/RealmReborn/Alliance/A24Xande/A24Xande.cs	11	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+3a23df1811	BossMod/Modules/RealmReborn/Alliance/A31AngraMainyu/A31AngraMainyu.cs	8	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+196df3008f	BossMod/Modules/RealmReborn/Alliance/A32FiveheadedDragon/A32FiveheadedDragon.cs	12	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+a7a0b778d1	BossMod/Modules/RealmReborn/Alliance/A33Cerberus/A33Cerberus.cs	12	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+ee07493b9d	BossMod/Modules/RealmReborn/Alliance/A34CloudofDarkness/A34CloudofDarkness.cs	10	preserve	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+c0fb9f0028	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D011Chopper.cs	27	preserve	-	Chuggalo			module author names
+6c77942d7b	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	75	translate	P1	Adds spawning soon!	adds=小怪#bossmod-jargon	小怪即將出現！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9a08e90038	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D013DennTheOrcatoothed.cs	109	preserve	-	Chuggalo			module author names
+a7282ad1a8	BossMod/Modules/RealmReborn/Dungeon/D01Sastasha/D01Sastasha.cs	40	translate	P1	Correct switch: {0}		正確的開關：{0}	global hint; Loc.F in module
+97a48c19d5	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D021VoidSoulcounter.cs	28	preserve	-	Chuggalo			module author names
+03ef000e6a	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	33	translate	P1	Kill the imps!	Inconspicuous Imp=主宰者的侍從#BNpcName:456:0	擊殺主宰者的侍從！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+cd3724240f	BossMod/Modules/RealmReborn/Dungeon/D02TamTaraDeepcroft/D022GalvanthTheDominator.cs	50	preserve	-	Chuggalo			module author names
+3276c84501	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D031Kottos.cs	23	translate	P1	Single-target damage	Single-target=單體#Addon:9610:0	單體傷害	component hint (SingleTargetCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9be01929a9	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D031Kottos.cs	37	preserve	-	Malediktus			module author names
+83fed3d09b	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D032IchorousIre.cs	34	preserve	-	Malediktus			module author names
+2802de1ec7	BossMod/Modules/RealmReborn/Dungeon/D03Copperbell/D033Gyges.cs	38	preserve	-	Malediktus			module author names
+9eac692a40	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D041Firemane.cs	37	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+7834d157c0	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D042ThunderclapGuivre.cs	57	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+1f0ce5d582	BossMod/Modules/RealmReborn/Dungeon/D04Halatali/D043Tangata.cs	74	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+8f06d67e9e	BossMod/Modules/RealmReborn/Dungeon/D05Totorak/D053Graffias.cs	24	translate	P1	Delayed AOE at target		目標處延遲 AOE	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+6a2273abfc	BossMod/Modules/RealmReborn/Dungeon/D05Totorak/D053Graffias.cs	26	translate	P1	Persistent voidzone at target		目標處的持續虛空區域	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+fee360063e	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D061ManorClaviger.cs	31	preserve	-	Malediktus			module author names
+3c9c76cc57	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D062ManorSteward.cs	34	preserve	-	Chuggalo			module author names
+c43ecb16bd	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D063LadyAmandine.cs	29	translate	P1	Forced movement towards boss	boss=頭目#glossary	強制移向頭目	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+10c20d6738	BossMod/Modules/RealmReborn/Dungeon/D06Haukke/D063LadyAmandine.cs	47	preserve	-	Malediktus			module author names
+bb1b0d9f0c	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D071GreatYellowPelican.cs	36	preserve	-	Chuggalo			module author names
+5cf7d622cf	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D072InfernoDrake.cs	35	preserve	-	Chuggalo			module author names
+b63fc1c823	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D073Hellbender.cs	62	translate	P1	Kill Queer Bubble to free bound player!	queer bubble=令人不適的水泡#BNpcName:1383:0	擊殺令人不適的水泡來救出被困的玩家！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+08ad49d091	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D073Hellbender.cs	92	preserve	-	Chuggalo			module author names
+5a2c4c819b	BossMod/Modules/RealmReborn/Dungeon/D07Brayflox/D074Aiatar.cs	37	preserve	-	Malediktus			module author names
+ac2bed3aaf	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D081Teratotaur.cs	69	translate	P1	Go to glowing platform!		到發光的平台！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+d1d3db6650	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D081Teratotaur.cs	97	preserve	-	Malediktus, Chuggalo			module author names
+e1e8a64160	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D082TempleGuardian.cs	35	preserve	-	Malediktus, Chuggalo			module author names
+23565daef9	BossMod/Modules/RealmReborn/Dungeon/D08Qarn/D083Adjudicator.cs	46	preserve	-	Chuggalo			module author names
+6bc01fe064	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D091MyrmidonPrincess.cs	39	preserve	-	The Combat Reborn Team (Malediktus), Chuggalo	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+4b8931ee9d	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	26	translate	P1	Sludge	Sludge=污泥#Status:270:0	污泥	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+2c7187fc79	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	26	translate	P1	muddied	Sludge=污泥#Status:270:0	沾上污泥	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+adffa09d16	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D092GiantTunnelWorm.cs	106	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+e9d2318713	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D093Chimera.cs	98	translate	P1	Kite the orb!		風箏球！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+c39794f373	BossMod/Modules/RealmReborn/Dungeon/D09CuttersCry/D093Chimera.cs	117	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+5c9e5a318d	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D101ChudoYudo.cs	32	preserve	-	Malediktus			module author names
+9fc5cfd3e2	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D102Koshchei.cs	52	log	-	Failed to find entry for {0:X} @ {1}			module developer error report
+4a4d6fab25	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D102Koshchei.cs	80	preserve	-	Malediktus			module author names
+db83f7042f	BossMod/Modules/RealmReborn/Dungeon/D10StoneVigil/D103Isgebind.cs	70	preserve	-	Malediktus, Chuggalo			module author names
+455311876e	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	90	translate	P1	Eat a fruit to cleanse debuff!	debuff=減益#bossmod-jargon	吃果實來淨化減益！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+b5f71b7f89	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D121Locksmith.cs	126	preserve	-	Malediktus			module author names
+d8ddb6d4d6	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D122Coincounter.cs	38	preserve	-	Malediktus			module author names
+8183f6f67f	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	130	translate	P1	Eat a fruit to cleanse debuff!	debuff=減益#bossmod-jargon	吃果實來淨化減益！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+b921485482	BossMod/Modules/RealmReborn/Dungeon/D12AurumVale/D123MisersMistress.cs	168	preserve	-	Malediktus			module author names
+aee7de0fdc	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	26	translate	P1	Raidwide x3	raidwide=全體攻擊#bossmod-jargon	全體攻擊 x3	component hint (RaidwideCastDelay); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9e4d0dc5a2	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D131BlackEft.cs	46	preserve	-	Malediktus			module author names
+1eff0bfc81	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D132MagitekVanguardF1.cs	45	preserve	-	Malediktus			module author names
+9bca35beec	BossMod/Modules/RealmReborn/Dungeon/D13CastrumMeridianum/D133Livia.cs	86	preserve	-	Malediktus			module author names
+3af7da9eb6	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D141Colossus.cs	42	preserve	-	Malediktus			module author names
+689feff6de	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D142Nero.cs	86	preserve	-	Malediktus			module author names
+e473cdeebf	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	74	translate	P1	Enrage in {0:f1}s	enrage=狂暴#bossmod-jargon	狂暴 {0:f1} 秒後	hint; Loc.F in module
 dc5d305654	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	88	preserve	-				
-1764dc8de7	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	106	review	-	Malediktus			encounter module, later round
-b20fb091a2	BossMod/Modules/RealmReborn/Dungeon/D15WanderersPalace/D152GiantBavarois.cs	29	review	-	Single-target damage	Single-target=單體#Addon:9610:0		encounter module, later round
-bcb1c902ab	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	32	review	-	Interruptible tankbuster			encounter module, later round
-6a8ced46af	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	33	review	-	Interruptible raidwide			encounter module, later round
-43ffcd3b0d	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	34	review	-	Interruptible debuff			encounter module, later round
-7cdc3d2aef	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	43	review	-	Enrage			encounter module, later round
-9963cbd716	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	43	review	-	Boss death	boss=頭目#glossary		encounter module, later round
-e84a7056f2	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	113	review	-	GTFO from wind area!			encounter module, later round
-ece1584f13	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	117	review	-	Leave unsafe area!			encounter module, later round
-bbc156771a	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	117	review	-	 {0:F1}s until activation.			encounter module, later round
-5b4bcaab96	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	143	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-9efdf45c57	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	85	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-63bde1c544	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D262Yeti.cs	78	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-ad86009629	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D263Fenrir.cs	101	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-7510f6e5d0	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	54	review	-	Run through a DPS!	Run Through=貫通#Action:37110:0;DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;DPS=物攻系#Addon:10670:0		encounter module, later round
-28d3643116	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	61	review	-	Slime			encounter module, later round
-a053b54bcf	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	61	review	-	slimed			encounter module, later round
-c97dcd0489	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	74	review	-	Zaventh			encounter module, later round
-62544c4272	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D272CaptainMadison.cs	47	review	-	Zaventh			encounter module, later round
-f48ebb5fd9	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D291Einhander.cs	42	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-ce53f15003	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D292MagitekGunship.cs	100	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-3bd3403a79	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	142	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
-4cc400b3ed	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/AethericBoom.cs	6	review	-	Knockback + orbs			encounter module, later round
-894459fe0e	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/Aetheroplasm.cs	17	review	-	Kite the orb!			encounter module, later round
-45139cd0f9	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/EyeOfTheStormGeocrush.cs	16	review	-	Stand near inner edge			encounter module, later round
-a47c54ecfe	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/EyeOfTheStormGeocrush.cs	18	review	-	Go to edge!			encounter module, later round
-0e748d901d	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/ViscousAetheroplasm.cs	19	review	-	Pass aggro to co-tank!	Pass=放棄#Addon:392:0;aggro=仇恨#glossary		encounter module, later round
-a049cccecd	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/ViscousAetheroplasm.cs	19	review	-	Taunt boss!	boss=頭目#glossary		encounter module, later round
-b2933c39a8	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	10	review	-	Plumes			encounter module, later round
-5e707ee3df	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	30	review	-	Forced phase end			encounter module, later round
-9e00452e26	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	35	review	-	Disappear			encounter module, later round
-fac7c291d8	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	42	review	-	Reappear			encounter module, later round
-8bf9b3d861	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	44	review	-	Hide behind pillars			encounter module, later round
+1764dc8de7	BossMod/Modules/RealmReborn/Dungeon/D14Praetorium/D143Gaius.cs	106	preserve	-	Malediktus			module author names
+b20fb091a2	BossMod/Modules/RealmReborn/Dungeon/D15WanderersPalace/D152GiantBavarois.cs	29	translate	P1	Single-target damage	Single-target=單體#Addon:9610:0	單體傷害	component hint (SingleTargetCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+bcb1c902ab	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	32	translate	P1	Interruptible tankbuster	tankbuster=死刑#bossmod-jargon	可打斷的死刑	component hint (SingleTargetCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+6a8ced46af	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	33	translate	P1	Interruptible raidwide	raidwide=全體攻擊#bossmod-jargon	可打斷的全體攻擊	component hint (RaidwideCast); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+43ffcd3b0d	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	34	translate	P1	Interruptible debuff	debuff=減益#bossmod-jargon	可打斷的減益	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+7cdc3d2aef	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	43	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9963cbd716	BossMod/Modules/RealmReborn/Dungeon/D16Amdapor/D161Psycheflayer.cs	43	translate	P1	Boss death	boss=頭目#glossary	頭目死亡	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+e84a7056f2	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	113	translate	P1	GTFO from wind area!	GTFO=快離開#bossmod-jargon	快離開風區！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ece1584f13	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	117	translate	P1	Leave unsafe area!		離開不安全的區域！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+bbc156771a	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	117	translate	P1	 {0:F1}s until activation.		 {0:F1} 秒後發動。	hint; Loc.F in module
+5b4bcaab96	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D260NorthernBateleur.cs	143	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+9efdf45c57	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D261Wandil.cs	85	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+63bde1c544	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D262Yeti.cs	78	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+ad86009629	BossMod/Modules/RealmReborn/Dungeon/D26Snowcloak/D263Fenrir.cs	101	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+7510f6e5d0	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	54	translate	P1	Run through a DPS!	!Run Through=貫通#Action:37110:0;!DPS=單位傷害#Addon:511:0;!DPS=進攻職業#Addon:2786:0;!DPS=物攻系#Addon:10670:0	穿過一名 DPS！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+28d3643116	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	61	translate	P1	Slime	Slime=黏液#Status:569:0	黏液	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+a053b54bcf	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	61	translate	P1	slimed	Slime=黏液#Status:569:0	沾上黏液	cleansable debuff noun/adjective; wrapped at use: BossMod/Components/CleansableDebuff.cs Loc.F(..., Loc.T(...))
+c97dcd0489	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D271Karlabos.cs	74	preserve	-	Zaventh			module author names
+62544c4272	BossMod/Modules/RealmReborn/Dungeon/D27SastashaHard/D272CaptainMadison.cs	47	preserve	-	Zaventh			module author names
+f48ebb5fd9	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D291Einhander.cs	42	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+ce53f15003	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D292MagitekGunship.cs	100	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+3bd3403a79	BossMod/Modules/RealmReborn/Dungeon/D29KeeperOfTheLake/D293Midgardsormr.cs	142	preserve	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		module author names
+4cc400b3ed	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/AethericBoom.cs	6	translate	P1	Knockback + orbs	knockback=擊退#bossmod-jargon	擊退 + 球	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+894459fe0e	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/Aetheroplasm.cs	17	translate	P1	Kite the orb!		風箏球！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+45139cd0f9	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/EyeOfTheStormGeocrush.cs	16	translate	P1	Stand near inner edge		站在內側邊緣附近	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+a47c54ecfe	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/EyeOfTheStormGeocrush.cs	18	translate	P1	Go to edge!		到邊緣！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+0e748d901d	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/ViscousAetheroplasm.cs	19	translate	P1	Pass aggro to co-tank!	!Pass=放棄#Addon:392:0;aggro=仇恨#glossary	把仇恨交給另一名坦克！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+a049cccecd	BossMod/Modules/RealmReborn/Extreme/Ex1Ultima/ViscousAetheroplasm.cs	19	translate	P1	Taunt boss!	boss=頭目#glossary	挑釁頭目！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+b2933c39a8	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	10	translate	P1	Plumes	Razor Plume=剛羽#BNpcName:1647:0	剛羽	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+5e707ee3df	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	30	translate	P1	Forced phase end		強制結束階段	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9e00452e26	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	35	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+fac7c291d8	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	42	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+8bf9b3d861	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	44	translate	P1	Hide behind pillars		躲到柱子後方	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
 58c4afd5a7	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	62	preserve	-	???			
-b9235c4db3	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	67	review	-	Disappear			encounter module, later round
-487604be2d	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	80	review	-	Reappear			encounter module, later round
-36299786e5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	81	review	-	Raidwide			encounter module, later round
-3ea5cc8a14	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	86	review	-	Disappear			encounter module, later round
-d22f8bd76c	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	92	review	-	Reappear			encounter module, later round
-4b2c78e256	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	93	review	-	Raidwide			encounter module, later round
-3c45d19dd0	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	94	review	-	Disappear			encounter module, later round
-ef7f8585e5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	96	review	-	Reappear			encounter module, later round
-3105d590d5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	101	review	-	Disappear			encounter module, later round
-951d17e0e6	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	115	review	-	Reappear			encounter module, later round
-84cd6cdf9f	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	117	review	-	Raidwide			encounter module, later round
-2f11d1d814	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/SpinyShield.cs	14	review	-	Go inside shield			encounter module, later round
-08489a2d7a	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/WickedWheel.cs	11	review	-	Wicked wheel in ~{0}s	Wicked Wheel=邪輪旋風#Action:658:0		encounter module, later round
-1fb886e16b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	review	-	AI Experiment			encounter module, later round
-c7ac0569b7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	review	-	Experimental encounter-specific rotation	encounter=戰鬥#glossary		encounter module, later round
-6c0030d69d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	review	-	Encounter AI	encounter=戰鬥#glossary		encounter module, later round
-99ccd7ca23	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	review	-	veyn			encounter module, later round
-8c27d55e8f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	15	review	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		encounter module, later round
-9cc602305f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	15	review	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		encounter module, later round
-88ca3bac84	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	16	review	-	None			encounter module, later round
-2e4a29cc2c	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	16	review	-	No automatic movement			encounter module, later round
-5178b2ba33	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	17	review	-	Pathfind			encounter module, later round
-5409fd48b2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	17	review	-	Use standard pathfinding to move			encounter module, later round
-b97735e232	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	18	review	-	Explicit			encounter module, later round
-a396a10704	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	18	review	-	Move to specific point			encounter module, later round
-a8e0270e19	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	10	review	-	Phase 1	Phase=工程#Addon:6638:0		encounter module, later round
-5db8f54c67	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	15	review	-	Intermission 1			encounter module, later round
-ef27d4b0b9	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	17	review	-	Phase 2	Phase=工程#Addon:6638:0		encounter module, later round
-79f1a44e06	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	24	review	-	Intermission 2			encounter module, later round
-95950b3a3b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	26	review	-	Phase 3	Phase=工程#Addon:6638:0		encounter module, later round
-9d85998d3d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	33	review	-	Intermission 3			encounter module, later round
+b9235c4db3	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	67	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+487604be2d	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	80	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+36299786e5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	81	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+3ea5cc8a14	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	86	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+d22f8bd76c	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	92	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+4b2c78e256	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	93	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+3c45d19dd0	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	94	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+ef7f8585e5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	96	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+3105d590d5	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	101	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+951d17e0e6	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	115	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+84cd6cdf9f	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/Ex2GarudaStates.cs	117	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+2f11d1d814	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/SpinyShield.cs	14	translate	P1	Go inside shield		進入護盾內	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+08489a2d7a	BossMod/Modules/RealmReborn/Extreme/Ex2Garuda/WickedWheel.cs	11	translate	P1	Wicked wheel in ~{0}s	Wicked Wheel=邪輪旋風#Action:658:0	邪輪旋風約 {0} 秒後	hint; Loc.F in module
+1fb886e16b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	translate	P1	AI Experiment		AI 實驗	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
+c7ac0569b7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	translate	P1	Experimental encounter-specific rotation	encounter=戰鬥#glossary	實驗性的特定戰鬥循環	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
+6c0030d69d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	translate	P1	Encounter AI	encounter=戰鬥#glossary	戰鬥 AI	module category; wrapped at use: BossMod/Autorotation/UIPresetEditor.cs AddAvailableModule
+99ccd7ca23	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	14	preserve	-	veyn			module author names
+8c27d55e8f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	15	internal-id	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		strategy internal name, shown only by its display name
+9cc602305f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	15	internal-id	-	Movement	Movement=移動#Addon:1302:0;Movement=移動動作#Addon:5990:0;Movement=移動方式#Addon:8313:0;Movement=行動方式#Addon:15323:0		strategy internal name, shown only by its display name
+88ca3bac84	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	16	internal-id	-	None			strategy internal name, shown only by its display name
+2e4a29cc2c	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	16	translate	P1	No automatic movement		不自動移動	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs; zh from inventory
+5178b2ba33	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	17	internal-id	-	Pathfind			strategy internal name, shown only by its display name
+5409fd48b2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	17	translate	P1	Use standard pathfinding to move		使用標準尋路移動	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs
+b97735e232	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	18	internal-id	-	Explicit			strategy internal name, shown only by its display name
+a396a10704	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanAI.cs	18	translate	P1	Move to specific point		移動到特定位置	wrapped at use: Loc.T(UIName/DisplayName/Description) in BossMod/Autorotation/UIPresetEditor.cs, UIStrategyValue.cs, UIRotationModule.cs; zh from inventory
+a8e0270e19	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	10	translate	P1	Phase 1	!Phase=工程#Addon:6638:0	階段 1	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+5db8f54c67	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	15	translate	P1	Intermission 1	intermission=轉場#bossmod-jargon	轉場 1	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+ef27d4b0b9	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	17	translate	P1	Phase 2	!Phase=工程#Addon:6638:0	階段 2	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+79f1a44e06	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	24	translate	P1	Intermission 2	intermission=轉場#bossmod-jargon	轉場 2	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+95950b3a3b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	26	translate	P1	Phase 3	!Phase=工程#Addon:6638:0	階段 3	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9d85998d3d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	33	translate	P1	Intermission 3	intermission=轉場#bossmod-jargon	轉場 3	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
 a81155be2c	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	49	preserve	-	???			
 97f23a5215	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	76	preserve	-	???			
-6faa83e61f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	93	review	-	Disappear			encounter module, later round
-5e919bbeb7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	94	review	-	Heart appears			encounter module, later round
-de6042fc1a	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	108	review	-	Heart enrage			encounter module, later round
-dba6eac2a7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	113	review	-	Reappear + raidwide			encounter module, later round
+6faa83e61f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	93	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+5e919bbeb7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	94	translate	P1	Heart appears	Heart of the Mountain=土神的心石#Status:328:0	土神的心石出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+de6042fc1a	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	108	translate	P1	Heart enrage	enrage=狂暴#bossmod-jargon;Heart of the Mountain=土神的心石#Status:328:0	土神的心石狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+dba6eac2a7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	113	translate	P1	Reappear + raidwide	raidwide=全體攻擊#bossmod-jargon	再次出現 + 全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
 778bbbdc58	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	124	preserve	-	???			
-78501e1e44	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	129	review	-	Adds			encounter module, later round
-e0050c3312	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	148	review	-	Landslide			encounter module, later round
-28f314ecec	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	154	review	-	Puddles			encounter module, later round
-f88c54014f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	159	review	-	Tankbuster			encounter module, later round
-65739dd443	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	167	review	-	Tankbuster			encounter module, later round
-223e6c0889	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	175	review	-	Raidwide first			encounter module, later round
-f2482eebe2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	182	review	-	Raidwide last			encounter module, later round
-528c5f422d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	189	review	-	Disappear			encounter module, later round
-aff409e0f9	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	191	review	-	Geocrush			encounter module, later round
-f342ac97e8	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	194	review	-	Reappear			encounter module, later round
-5459a6308e	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	199	review	-	Gaol markers			encounter module, later round
-04aed5a8ed	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	205	review	-	Knockback			encounter module, later round
-2a4d9ed905	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	212	review	-	Gaol markers			encounter module, later round
-9eb2300cdf	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	218	review	-	Knockback			encounter module, later round
-63e65e890b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	231	review	-	Bombs & Landslide			encounter module, later round
-a2345c2a06	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	242	review	-	Landslide + Bombs			encounter module, later round
-02d552e0bf	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	252	review	-	Landslide			encounter module, later round
-d440bc1377	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	253	review	-	First bombs			encounter module, later round
-91ce09b9e2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	263	review	-	Landslide			encounter module, later round
-baa88a30b7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	266	review	-	First bombs			encounter module, later round
-6087a595cd	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	272	review	-	Bombs to kill			encounter module, later round
-c5a12249ea	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Geocrush.cs	11	review	-	Move closer to center!			encounter module, later round
-ce6b8bb952	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Geocrush.cs	13	review	-	Move closer to the edge!			encounter module, later round
-c8b16763d8	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	22	review	-	4 nails at ~85%			encounter module, later round
-fa98fc36cb	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	23	review	-	8 nails at ~50%			encounter module, later round
-45b97832fa	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	24	review	-	13 nails at ~30%			encounter module, later round
-cf8abe90f3	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	25	review	-	Enrage			encounter module, later round
-da8c0c2058	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	45	review	-	Nails enrage			encounter module, later round
-896776787d	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	57	review	-	Raidwide			encounter module, later round
-52362188a8	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	60	review	-	Invincible end			encounter module, later round
-0d93086d0a	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	68	review	-	Plumes			encounter module, later round
-7c8c51f3cf	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	72	review	-	Disappear			encounter module, later round
-2cf23691dc	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	77	review	-	Cyclones + Reappear			encounter module, later round
-9eba8b8277	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01ADS.cs	28	review	-	Interruptible			encounter module, later round
-b2d34685c1	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	40	review	-	Next cleave in ~{0:f1}s			encounter module, later round
-8e940c1f4f	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	78	review	-	Clone HP: {0}{1:f1}%, distance: {2:f2}, check in {3:f1}s			encounter module, later round
+78501e1e44	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	129	translate	P1	Adds	adds=小怪#bossmod-jargon	小怪	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+e0050c3312	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	148	translate	P1	Landslide	Landslide=地裂#Action:650:0	地裂	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+28f314ecec	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	154	translate	P1	Puddles	puddle=圈#bossmod-jargon	圈	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+f88c54014f	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	159	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+65739dd443	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	167	translate	P1	Tankbuster	tankbuster=死刑#bossmod-jargon	死刑	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+223e6c0889	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	175	translate	P1	Raidwide first	raidwide=全體攻擊#bossmod-jargon	先全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+f2482eebe2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	182	translate	P1	Raidwide last	raidwide=全體攻擊#bossmod-jargon	最後全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+528c5f422d	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	189	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+aff409e0f9	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	191	translate	P1	Geocrush	Geocrush=大地撞擊#Action:651:0	大地撞擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+f342ac97e8	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	194	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+5459a6308e	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	199	translate	P1	Gaol markers	Granite Gaol=花崗石牢#BNpcName:1804:0	花崗石牢標記	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+04aed5a8ed	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	205	translate	P1	Knockback	knockback=擊退#bossmod-jargon	擊退	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+2a4d9ed905	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	212	translate	P1	Gaol markers	Granite Gaol=花崗石牢#BNpcName:1804:0	花崗石牢標記	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9eb2300cdf	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	218	translate	P1	Knockback	knockback=擊退#bossmod-jargon	擊退	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+63e65e890b	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	231	translate	P1	Bombs & Landslide	Landslide=地裂#Action:650:0;Bomb Boulder=爆破岩石#BNpcName:1803:0	爆破岩石 & 地裂	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+a2345c2a06	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	242	translate	P1	Landslide + Bombs	Landslide=地裂#Action:650:0;Bomb Boulder=爆破岩石#BNpcName:1803:0	地裂 + 爆破岩石	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+02d552e0bf	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	252	translate	P1	Landslide	Landslide=地裂#Action:650:0	地裂	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+d440bc1377	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	253	translate	P1	First bombs	Bomb Boulder=爆破岩石#BNpcName:1803:0	第一批爆破岩石	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+91ce09b9e2	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	263	translate	P1	Landslide	Landslide=地裂#Action:650:0	地裂	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+baa88a30b7	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	266	translate	P1	First bombs	Bomb Boulder=爆破岩石#BNpcName:1803:0	第一批爆破岩石	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+6087a595cd	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Ex3TitanStates.cs	272	translate	P1	Bombs to kill	Bomb Boulder=爆破岩石#BNpcName:1803:0	要擊殺的爆破岩石	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+c5a12249ea	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Geocrush.cs	11	translate	P1	Move closer to center!		靠近中央！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ce6b8bb952	BossMod/Modules/RealmReborn/Extreme/Ex3Titan/Geocrush.cs	13	translate	P1	Move closer to the edge!		靠近邊緣！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+c8b16763d8	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	22	translate	P1	4 nails at ~85%	Infernal Nail=火獄之楔#BNpcName:1186:0	約 85% 時 4 根火獄之楔	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through NailsSubphase)
+fa98fc36cb	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	23	translate	P1	8 nails at ~50%	Infernal Nail=火獄之楔#BNpcName:1186:0	約 50% 時 8 根火獄之楔	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through NailsSubphase)
+45b97832fa	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	24	translate	P1	13 nails at ~30%	Infernal Nail=火獄之楔#BNpcName:1186:0	約 30% 時 13 根火獄之楔	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through NailsSubphase)
+cf8abe90f3	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	25	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+da8c0c2058	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	45	translate	P1	Nails enrage	enrage=狂暴#bossmod-jargon;Infernal Nail=火獄之楔#BNpcName:1186:0	火獄之楔狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+896776787d	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	57	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+52362188a8	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	60	translate	P1	Invincible end		無敵結束	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+0d93086d0a	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	68	translate	P1	Plumes	!Razor Plume=剛羽#BNpcName:1647:0	剛羽	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders; shares the catalog key Plumes with Ex2Garuda (Razor Plume adds 剛羽); here Radiant Plume 光輝炎柱 Action:456:0
+7c8c51f3cf	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	72	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+2cf23691dc	BossMod/Modules/RealmReborn/Extreme/Ex4Ifrit/Ex4IfritStates.cs	77	translate	P1	Cyclones + Reappear	Crimson Cyclone=深紅旋風#Action:457:0	深紅旋風 + 再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9eba8b8277	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01ADS.cs	28	translate	P1	Interruptible		可打斷	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+b2d34685c1	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	40	translate	P1	Next cleave in ~{0:f1}s	cleave=順劈#bossmod-jargon	下次順劈約 {0:f1} 秒後	hint; Loc.F in module
+8e940c1f4f	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	78	translate	P1	Clone HP: {0}{1:f1}%, distance: {2:f2}, check in {3:f1}s		分身 HP：{0}{1:f1}%，距離：{2:f2}，{3:f1} 秒後檢查	hint; Loc.F in module
 b25d1a6c77	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	78	preserve	-	+			
 dc1aedf1db	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	78	preserve	-				
-e03ee7c21f	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	92	review	-	Enrage			encounter module, later round
-ad384adb37	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	92	review	-	Boss death	boss=頭目#glossary		encounter module, later round
-a1b63cec80	BossMod/Modules/RealmReborn/Raid/T02MultiADS/AllaganRot.cs	16	review	-	Rot: {0:f1}s			encounter module, later round
-538ac4854c	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	33	review	-	Move behind rook!			encounter module, later round
-e02324ab07	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	77	review	-	Gauntlet			encounter module, later round
-c5c7577934	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	117	review	-	2x Soldiers + 2x Knights			encounter module, later round
-29a5eccc74	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	128	review	-	Dreadnaught + 4x Bugs			encounter module, later round
-1575da89d5	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	139	review	-	2x Rooks + 4x Bugs			encounter module, later round
-fac92b25e5	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	171	review	-	Dreadnaught + Soldier + Knight			encounter module, later round
-2e5e281834	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	212	review	-	Dreadnaught + Soldier + Knight + Rook + 2x Bugs			encounter module, later round
-9e7b1b083d	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	214	review	-	Soft enrage			encounter module, later round
-98d9097361	BossMod/Modules/RealmReborn/Raid/T05Twintania/Common.cs	41	review	-	Next death sentence in ~{0:f1}s	Death Sentence=死刑#Action:1241:0		encounter module, later round
-7ebded31b5	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase2.cs	15	review	-	Next fireball in ~{0:f1}s			encounter module, later round
-544c96987f	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase2.cs	49	review	-	Next conflagrate in ~{0:f1}s			encounter module, later round
-f6728c3a94	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase4.cs	25	review	-	Move!			encounter module, later round
-9287850bce	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase5.cs	33	review	-	Go to neurolink!			encounter module, later round
-e1a1286b4c	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	76	review	-	P1: adds and tankbusters (until 85%)			encounter module, later round
-5cdeda06aa	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	84	review	-	P2: fireballs/conflags (until 55%)			encounter module, later round
-ce6d2cfb81	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	96	review	-	P4: twisters/dreadknights (until 30%)			encounter module, later round
-2e443b2876	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	106	review	-	P5: hatch/liquid hell	Liquid Hell=液體地獄#Action:670:0		encounter module, later round
-ed552d32f6	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	114	review	-	Disappear			encounter module, later round
-51dac94dec	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	116	review	-	Divebomb 1			encounter module, later round
-e3532cb42e	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	117	review	-	Divebomb 2			encounter module, later round
-c68b94157b	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	118	review	-	Divebomb 3			encounter module, later round
-c70ea9cac3	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	119	review	-	Adds			encounter module, later round
-3a72b92920	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	122	review	-	Divebomb 4			encounter module, later round
-fa23cb674f	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	123	review	-	Divebomb 5			encounter module, later round
-b452c30f85	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	124	review	-	Divebomb 6			encounter module, later round
-57d8b63b72	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	125	review	-	Reappear			encounter module, later round
-1a2a436fbd	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	127	review	-	Raidwide			encounter module, later round
-9b183a4ad8	BossMod/Modules/RealmReborn/Trial/T01IfritN/T01IfritN.cs	36	review	-	Nail enrage in: {0:f1}s			encounter module, later round
-f4355a5128	BossMod/Modules/RealmReborn/Trial/T02TitanN/T02TitanN.cs	38	review	-	Heart enrage in: {0:f1}s			encounter module, later round
-da37eb8af7	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	59	review	-	Prepare to soak the orbs!			encounter module, later round
-2657bdb260	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	95	review	-	Soak the orbs!			encounter module, later round
-cfe75ffa5d	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	141	review	-	Enrage!			encounter module, later round
-836ad37dc3	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	162	review	-	Malediktus			encounter module, later round
-5ce4c9a83c	BossMod/Modules/RealmReborn/Trial/T05IfritH/T05IfritH.cs	38	review	-	Nail enrage in: {0:f1}s			encounter module, later round
-71d21952e2	BossMod/Modules/RealmReborn/Trial/T07TitanH/T07TitanH.cs	45	review	-	Heart enrage in: {0:f1}s			encounter module, later round
-4aada90fa3	BossMod/Modules/RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	103	review	-	Enrage			encounter module, later round
-0bfd14534b	BossMod/Modules/RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	103	review	-	Single phase			encounter module, later round
-d59f57afa0	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterH.cs	61	review	-	taurenkey, Malediktus			encounter module, later round
-08de39855c	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	10	review	-	Activate the {0} or wipe!			encounter module, later round
-1e17d27e37	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	19	review	-	Kill Sahagins or lose control!			encounter module, later round
-65f0bcb2e5	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	31	review	-	Destroy the spumes!	Destroy=捨棄#Addon:11654:0		encounter module, later round
-ad39f53520	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	45	review	-	Attack the head! (Attacking the tail will reflect damage onto you)	Attack=攻擊#Addon:57:0		encounter module, later round
-574bbd343c	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	47	review	-	Attack the tail! (Attacking the head will reflect damage onto you)	Attack=攻擊#Addon:57:0		encounter module, later round
+e03ee7c21f	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	92	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+ad384adb37	BossMod/Modules/RealmReborn/Raid/T01Caduceus/T01Caduceus.cs	92	translate	P1	Boss death	boss=頭目#glossary	頭目死亡	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+a1b63cec80	BossMod/Modules/RealmReborn/Raid/T02MultiADS/AllaganRot.cs	16	translate	P1	Rot: {0:f1}s	Allagan Rot=亞拉戈古病毒#Status:333:0	亞拉戈古病毒：{0:f1} 秒	hint; Loc.F in module
+538ac4854c	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	33	translate	P1	Move behind rook!	Spinner-rook=轉盤堡#BNpcName:1476:0	移到轉盤堡後方！	component hint (GenericAOEs); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+e02324ab07	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	77	translate	P1	Gauntlet		車輪戰	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+c5c7577934	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	117	translate	P1	2x Soldiers + 2x Knights	Clockwork Soldier=亞拉戈發條士兵#BNpcName:1475:0;Clockwork Knight=亞拉戈發條騎士#BNpcName:1477:0	2x 亞拉戈發條士兵 + 2x 亞拉戈發條騎士	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+29a5eccc74	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	128	translate	P1	Dreadnaught + 4x Bugs	Clockwork Dreadnaught=恐慌裝甲#BNpcName:1478:0;Clockwork Bug=亞拉戈發條蟲#BNpcName:1474:0	恐慌裝甲 + 4x 亞拉戈發條蟲	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+1575da89d5	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	139	translate	P1	2x Rooks + 4x Bugs	Spinner-rook=轉盤堡#BNpcName:1476:0;Clockwork Bug=亞拉戈發條蟲#BNpcName:1474:0	2x 轉盤堡 + 4x 亞拉戈發條蟲	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+fac92b25e5	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	171	translate	P1	Dreadnaught + Soldier + Knight	Clockwork Dreadnaught=恐慌裝甲#BNpcName:1478:0;Clockwork Soldier=亞拉戈發條士兵#BNpcName:1475:0;Clockwork Knight=亞拉戈發條騎士#BNpcName:1477:0	恐慌裝甲 + 亞拉戈發條士兵 + 亞拉戈發條騎士	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+2e5e281834	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	212	translate	P1	Dreadnaught + Soldier + Knight + Rook + 2x Bugs	Clockwork Dreadnaught=恐慌裝甲#BNpcName:1478:0;Clockwork Soldier=亞拉戈發條士兵#BNpcName:1475:0;Clockwork Knight=亞拉戈發條騎士#BNpcName:1477:0;Spinner-rook=轉盤堡#BNpcName:1476:0;Clockwork Bug=亞拉戈發條蟲#BNpcName:1474:0	恐慌裝甲 + 亞拉戈發條士兵 + 亞拉戈發條騎士 + 轉盤堡 + 2x 亞拉戈發條蟲	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9e7b1b083d	BossMod/Modules/RealmReborn/Raid/T04Gauntlet/T04Gauntlet.cs	214	translate	P1	Soft enrage	enrage=狂暴#bossmod-jargon	軟狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+98d9097361	BossMod/Modules/RealmReborn/Raid/T05Twintania/Common.cs	41	translate	P1	Next death sentence in ~{0:f1}s	Death Sentence=死刑#Action:1241:0	下次死刑約 {0:f1} 秒後	hint; Loc.F in module
+7ebded31b5	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase2.cs	15	translate	P1	Next fireball in ~{0:f1}s	Fireball=火球#Action:1246:0	下次火球約 {0:f1} 秒後	hint; Loc.F in module
+544c96987f	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase2.cs	49	translate	P1	Next conflagrate in ~{0:f1}s	Conflagration=火焰流#BNpcName:2170:0	下次火焰流約 {0:f1} 秒後	hint; Loc.F in module
+f6728c3a94	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase4.cs	25	translate	P1	Move!		移動！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+9287850bce	BossMod/Modules/RealmReborn/Raid/T05Twintania/Phase5.cs	33	translate	P1	Go to neurolink!	Neurolink=亞拉戈拘束具#BNpcName:2171:0	到亞拉戈拘束具！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+e1a1286b4c	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	76	translate	P1	P1: adds and tankbusters (until 85%)	tankbuster=死刑#bossmod-jargon;adds=小怪#bossmod-jargon	P1：小怪與死刑（到 85% 為止）	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+5cdeda06aa	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	84	translate	P1	P2: fireballs/conflags (until 55%)	Fireball=火球#Action:1246:0;Conflagration=火焰流#BNpcName:2170:0	P2：火球/火焰流（到 55% 為止）	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+ce6d2cfb81	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	96	translate	P1	P4: twisters/dreadknights (until 30%)	Twister=旋風#Action:1249:0;Dreadknight=恐慌騎士#BNpcName:1485:0	P4：旋風/恐慌騎士（到 30% 為止）	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+2e443b2876	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	106	translate	P1	P5: hatch/liquid hell	Liquid Hell=液體地獄#Action:670:0;Hatch=魔力爆散#Action:1255:0	P5：魔力爆散/液體地獄	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+ed552d32f6	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	114	translate	P1	Disappear		消失	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+51dac94dec	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	116	translate	P1	Divebomb 1	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 1	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+e3532cb42e	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	117	translate	P1	Divebomb 2	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 2	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+c68b94157b	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	118	translate	P1	Divebomb 3	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 3	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+c70ea9cac3	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	119	translate	P1	Adds	adds=小怪#bossmod-jargon	小怪	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+3a72b92920	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	122	translate	P1	Divebomb 4	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 4	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+fa23cb674f	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	123	translate	P1	Divebomb 5	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 5	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+b452c30f85	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	124	translate	P1	Divebomb 6	Divebomb=爆破俯衝#Action:1456:0	爆破俯衝 6	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders (through Divebomb)
+57d8b63b72	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	125	translate	P1	Reappear		再次出現	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+1a2a436fbd	BossMod/Modules/RealmReborn/Raid/T05Twintania/T05Twintania.cs	127	translate	P1	Raidwide	raidwide=全體攻擊#bossmod-jargon	全體攻擊	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+9b183a4ad8	BossMod/Modules/RealmReborn/Trial/T01IfritN/T01IfritN.cs	36	translate	P1	Nail enrage in: {0:f1}s	enrage=狂暴#bossmod-jargon;Infernal Nail=火獄之楔#BNpcName:1186:0	火獄之楔狂暴：{0:f1} 秒後	hint; Loc.F in module
+f4355a5128	BossMod/Modules/RealmReborn/Trial/T02TitanN/T02TitanN.cs	38	translate	P1	Heart enrage in: {0:f1}s	enrage=狂暴#bossmod-jargon;Heart of the Mountain=土神的心石#Status:328:0	土神的心石狂暴：{0:f1} 秒後	hint; Loc.F in module
+da37eb8af7	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	59	translate	P1	Prepare to soak the orbs!	soak=踩#bossmod-jargon	準備踩球！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+2657bdb260	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	95	translate	P1	Soak the orbs!	soak=踩#bossmod-jargon	踩球！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+cfe75ffa5d	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	141	translate	P1	Enrage!	enrage=狂暴#bossmod-jargon	狂暴！	component hint (CastHint); wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+836ad37dc3	BossMod/Modules/RealmReborn/Trial/T04PortaDecumana/T04PortaDecumana2.cs	162	preserve	-	Malediktus			module author names
+5ce4c9a83c	BossMod/Modules/RealmReborn/Trial/T05IfritH/T05IfritH.cs	38	translate	P1	Nail enrage in: {0:f1}s	enrage=狂暴#bossmod-jargon;Infernal Nail=火獄之楔#BNpcName:1186:0	火獄之楔狂暴：{0:f1} 秒後	hint; Loc.F in module
+71d21952e2	BossMod/Modules/RealmReborn/Trial/T07TitanH/T07TitanH.cs	45	translate	P1	Heart enrage in: {0:f1}s	enrage=狂暴#bossmod-jargon;Heart of the Mountain=土神的心石#Status:328:0	土神的心石狂暴：{0:f1} 秒後	hint; Loc.F in module
+4aada90fa3	BossMod/Modules/RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	103	translate	P1	Enrage	enrage=狂暴#bossmod-jargon	狂暴	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+0bfd14534b	BossMod/Modules/RealmReborn/Trial/T08ThornmarchH/T08ThornmarchH.cs	103	translate	P1	Single phase		單一階段	state name; wrapped at use: StateMachine.BuildComplexStateNameAndDuration, phase sliders
+d59f57afa0	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterH.cs	61	preserve	-	taurenkey, Malediktus			module author names
+08de39855c	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	10	translate	P1	Activate the {0} or wipe!		啟動{0}，否則團滅！	hint; Loc.F in module
+1e17d27e37	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	19	translate	P1	Kill Sahagins or lose control!	Sahagin=魚人#TripleTriadCard:18:0	擊殺魚人，否則會失去控制！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+65f0bcb2e5	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	31	translate	P1	Destroy the spumes!	!Destroy=捨棄#Addon:11654:0	破壞泡沫！	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+ad39f53520	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	45	translate	P1	Attack the head! (Attacking the tail will reflect damage onto you)	Attack=攻擊#Addon:57:0	攻擊頭部！（攻擊尾巴會把傷害反射到你身上）	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
+574bbd343c	BossMod/Modules/RealmReborn/Trial/T09WhorleaterH/T09WhorleaterHHints.cs	47	translate	P1	Attack the tail! (Attacking the head will reflect damage onto you)	Attack=攻擊#Addon:57:0	攻擊尾巴！（攻擊頭部會把傷害反射到你身上）	hint; wrapped at use: BossModule.DrawPlayerHints/DrawGlobalHints, ZoneModule.DrawGlobalHints
 0de7e93565	BossMod/Modules/Shadowbringers/Alliance/A13Engels/A13Engels.cs	49	review	-	The Combat Reborn Team	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
 9ecef02257	BossMod/Modules/Shadowbringers/Alliance/A20Trash/A20HeavyArtilleryUnit.cs	151	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round
 af9149dfd0	BossMod/Modules/Shadowbringers/Alliance/A20Trash/A20LightArtilleryUnit.cs	115	review	-	The Combat Reborn Team (Malediktus)	Team=小隊#Addon:4759:0;Team=陣營#Addon:11341:0		encounter module, later round

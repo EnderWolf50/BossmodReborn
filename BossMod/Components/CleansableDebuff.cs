@@ -65,18 +65,18 @@ public abstract class CleansableDebuff(BossModule module, uint statusID, string 
             {
                 if (!(actor.Role == Role.Healer || actor.Class == Class.BRD))
                 {
-                    hints.Add($"You were {Adjective}! Get cleansed fast.");
+                    hints.Add(Loc.F("You were {0}! Get cleansed fast.", Loc.T(Adjective)));
                 }
                 else
                 {
-                    hints.Add($"Cleanse yourself! ({Noun}).");
+                    hints.Add(Loc.F("Cleanse yourself! ({0}).", Loc.T(Noun)));
                 }
             }
             else if (actor.Role == Role.Healer || actor.Class == Class.BRD)
             {
                 for (var i = 0; i < count; ++i)
                 {
-                    hints.Add($"Cleanse {_affected[i].Name}! ({Noun})");
+                    hints.Add(Loc.F("Cleanse {0}! ({1})", _affected[i].Name, Loc.T(Noun)));
                 }
             }
         }

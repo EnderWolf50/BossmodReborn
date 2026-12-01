@@ -114,7 +114,7 @@ sealed class Frostbite(BossModule module) : Components.GenericAOEs(module)
                 }
                 else
                 {
-                    hints.Add("Leave unsafe area!" + $" {(aoe.Activation - WorldState.CurrentTime).TotalSeconds:F1}s until activation.");
+                    hints.Add(Loc.T("Leave unsafe area!") + Loc.F(" {0:F1}s until activation.", (aoe.Activation - WorldState.CurrentTime).TotalSeconds));
                 }
                 return;
             }

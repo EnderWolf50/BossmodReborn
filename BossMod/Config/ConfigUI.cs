@@ -511,7 +511,7 @@ public sealed class ConfigUI : IDisposable
                 continue;
 
             foreach (var n in group.Names)
-                ImGui.TableSetupColumn(n);
+                ImGui.TableSetupColumn(Loc.T(n));
             ImGui.TableSetupColumn("----");
             ImGui.TableSetupColumn(Loc.T("Name"));
             ImGui.TableHeadersRow();
@@ -551,7 +551,7 @@ public sealed class ConfigUI : IDisposable
     {
         foreach (var preset in member.GetCustomAttributes<GroupPresetAttribute>())
         {
-            if (ImGui.MenuItem(preset.Name))
+            if (ImGui.MenuItem(Loc.Label(preset.Name)))
             {
                 for (var i = 0; i < preset.Preset.Length; ++i)
                     v.Assignments[i] = preset.Preset[i];
