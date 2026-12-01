@@ -9,7 +9,7 @@ sealed class P6HPCheck(BossModule module) : BossComponent(module)
         if (bossmodule._NidhoggP6 is Actor nidhogg && bossmodule._HraesvelgrP6 is Actor hraesvelgr)
         {
             var diff = (int)(nidhogg.HPMP.CurHP - hraesvelgr.HPMP.CurHP) * 100.0f / nidhogg.HPMP.MaxHP;
-            hints.Add($"Nidhogg HP: {(diff > 0 ? "+" : "")}{diff:f1}%");
+            hints.Add(Loc.F("Nidhogg HP: {0}{1:f1}%", (diff > 0 ? "+" : ""), diff));
         }
     }
 }

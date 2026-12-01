@@ -108,7 +108,7 @@ sealed class GabrielStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i;
-            var desc = $"Baited voidzone {i}";
+            var desc = Loc.FDeferred("Baited voidzone {0}", i);
             var cond = ComponentCondition<MagitekCannonVoidzone>(offset, i == 1 ? 7.1f : 3.3f, comp => comp.NumCasts == casts, desc);
             if (i == 5)
             {

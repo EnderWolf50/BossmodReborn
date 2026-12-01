@@ -24,7 +24,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"Use Bomb Toss to stun {Module.PrimaryActor.Name} when he casts Inflammable Fumes.\nUse Ice Spikes to instantly kill roselets once they become aggressive.\n{Module.PrimaryActor.Name} is weak against water and strong against earth spells.");
+        hints.Add(Loc.F("Use Bomb Toss to stun {0} when he casts Inflammable Fumes.\nUse Ice Spikes to instantly kill roselets once they become aggressive.\n{1} is weak against water and strong against earth spells.", Module.PrimaryActor.Name, Module.PrimaryActor.Name));
     }
 }
 

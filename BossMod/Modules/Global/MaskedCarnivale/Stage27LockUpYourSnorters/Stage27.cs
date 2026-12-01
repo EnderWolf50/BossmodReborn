@@ -151,7 +151,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} will spawn Bombs and Magitek Explosives throughout the fight.\nUse Snort to push away Bombs from Magitek Explosives and bait Fireballs\naway from the MEs. Meanwhile destroy the MEs asap because they will blow\nup on their own after about 35s. If any ME detonates you will be wiped.\nThe MEs are weak against water abilities and strong against fire attacks.");
+        hints.Add(Loc.F("{0} will spawn Bombs and Magitek Explosives throughout the fight.\nUse Snort to push away Bombs from Magitek Explosives and bait Fireballs\naway from the MEs. Meanwhile destroy the MEs asap because they will blow\nup on their own after about 35s. If any ME detonates you will be wiped.\nThe MEs are weak against water abilities and strong against fire attacks.", Module.PrimaryActor.Name));
     }
 }
 
@@ -168,7 +168,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
         var explosive = explosives[0];
         if (!explosive.IsDead)
         {
-            hints.Add($"A {explosive!.Name} spawned, destroy it asap.");
+            hints.Add(Loc.F("A {0} spawned, destroy it asap.", explosive!.Name));
         }
     }
 
@@ -181,7 +181,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
         var explosive = explosives[0];
         if (explosive.IsTargetable)
         {
-            hints.Add($"Explosion in ca.: {Math.Max(35f - (WorldState.CurrentTime - _activation).TotalSeconds, 0.0f):f1}s");
+            hints.Add(Loc.F("Explosion in ca.: {0:f1}s", Math.Max(35f - (WorldState.CurrentTime - _activation).TotalSeconds, 0.0f)));
         }
     }
 

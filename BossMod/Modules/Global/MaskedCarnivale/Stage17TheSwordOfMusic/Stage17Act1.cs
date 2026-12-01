@@ -21,14 +21,14 @@ sealed class Hints2(BossModule module) : BossComponent(module)
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (!Module.PrimaryActor.IsDead)
-            hints.Add($"{Module.PrimaryActor.Name} counters magical damage!");
+            hints.Add(Loc.F("{0} counters magical damage!", Module.PrimaryActor.Name));
         var rightClaws = Module.Enemies((uint)OID.RightClaw);
         var count = rightClaws.Count;
         if (count == 0)
             return;
         var claw = rightClaws[0];
         if (!claw.IsDead)
-            hints.Add($"{claw.Name} counters physical damage!");
+            hints.Add(Loc.F("{0} counters physical damage!", claw.Name));
     }
 }
 
@@ -36,7 +36,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"The {Module.PrimaryActor.Name} counters magical attacks, the {Module.Enemies((uint)OID.RightClaw)[0].Name} counters physical\nattacks. If you have healing spells you can just tank the counter damage\nand kill them however you like anyway. All opponents in this stage are\nweak to lightning.\nThe Ram's Voice and Ultravibration combo can be used in Act 2.");
+        hints.Add(Loc.F("The {0} counters magical attacks, the {1} counters physical\nattacks. If you have healing spells you can just tank the counter damage\nand kill them however you like anyway. All opponents in this stage are\nweak to lightning.\nThe Ram's Voice and Ultravibration combo can be used in Act 2.", Module.PrimaryActor.Name, Module.Enemies((uint)OID.RightClaw)[0].Name));
     }
 }
 

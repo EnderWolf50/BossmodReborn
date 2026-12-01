@@ -113,13 +113,13 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         for (var i = 0; i < 4; ++i)
         {
             var baseOffset = (uint)(0x50 * i);
-            ComponentCondition<SpearpointPushBait>(id + baseOffset + 0x10u, i == 0 ? 3.8f : 5.2f, comp => comp.CurrentBaits.Count != 0, $"Baits {i + 1} appear");
+            ComponentCondition<SpearpointPushBait>(id + baseOffset + 0x10u, i == 0 ? 3.8f : 5.2f, comp => comp.CurrentBaits.Count != 0, Loc.FDeferred("Baits {0} appear", i + 1));
             if (i < 3)
-                ComponentCondition<Towers2>(id + baseOffset + 0x20u, 1f, comp => comp.Towers.Count != 0, $"Towers {i + 1} appear");
-            ComponentCondition<SpearpointPushAOE>(id + baseOffset + (i > 2 ? 0x20u : 0x30u), i == 3 ? 5.3f : 4.3f, comp => comp.AOEs.Count != 0, $"Baits {i + 1} end + AOEs {i + 1} appear");
-            ComponentCondition<SpearpointPushAOE>(id + baseOffset + (i > 2 ? 0x30u : 0x40u), 1.5f, comp => comp.AOEs.Count == 0, $"AOEs {i + 1} resolve");
+                ComponentCondition<Towers2>(id + baseOffset + 0x20u, 1f, comp => comp.Towers.Count != 0, Loc.FDeferred("Towers {0} appear", i + 1));
+            ComponentCondition<SpearpointPushAOE>(id + baseOffset + (i > 2 ? 0x20u : 0x30u), i == 3 ? 5.3f : 4.3f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Baits {0} end + AOEs {1} appear", i + 1, i + 1));
+            ComponentCondition<SpearpointPushAOE>(id + baseOffset + (i > 2 ? 0x30u : 0x40u), 1.5f, comp => comp.AOEs.Count == 0, Loc.FDeferred("AOEs {0} resolve", i + 1));
             if (i < 3)
-                ComponentCondition<Towers2>(id + baseOffset + 0x50u, 0.3f, comp => comp.Towers.Count == 0, $"Towers {i + 1} resolve");
+                ComponentCondition<Towers2>(id + baseOffset + 0x50u, 0.3f, comp => comp.Towers.Count == 0, Loc.FDeferred("Towers {0} resolve", i + 1));
         }
     }
 
@@ -147,7 +147,7 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var time = 1f;
-            var desc = $"Cone AOE {i}";
+            var desc = Loc.FDeferred("Cone AOE {0}", i);
             var casts = i;
             ComponentCondition<ThunderSlash>(offset, time, comp => comp.NumCasts == casts, desc);
         }
@@ -158,7 +158,7 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var time = 1f;
-            var desc = $"Cone AOE {i}";
+            var desc = Loc.FDeferred("Cone AOE {0}", i);
             var casts = i;
             var cond = ComponentCondition<ThunderSlash>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 6)
@@ -247,7 +247,7 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         {
             var offset = id + extra + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? delay1 : 3.1f;
-            var desc = $"Baits {i}";
+            var desc = Loc.FDeferred("Baits {0}", i);
             var casts = i * 4;
             var cond = ComponentCondition<EscelonsFall>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 4)
@@ -273,7 +273,7 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         {
             var offset = id + 0x30u + (uint)((i - 1) * 0x10u);
             var time = 1f;
-            var desc = $"Cone AOE {i}";
+            var desc = Loc.FDeferred("Cone AOE {0}", i);
             var casts = i;
             ComponentCondition<ThunderSlash>(offset, time, comp => comp.NumCasts == casts, desc);
         }
@@ -286,7 +286,7 @@ sealed class Ex4ZeleniaStates : StateMachineBuilder
         {
             var offset = id + 0x40u + (uint)((i - 1) * 0x10u);
             var time = 1f;
-            var desc = $"Cone AOE {i}";
+            var desc = Loc.FDeferred("Cone AOE {0}", i);
             var casts = i;
             var cond = ComponentCondition<ThunderSlash>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 6)

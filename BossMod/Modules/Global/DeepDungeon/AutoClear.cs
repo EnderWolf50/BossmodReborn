@@ -287,7 +287,7 @@ public abstract class AutoClear : ZoneModule
 
     public override bool WantDrawExtra() => Config.EnableMinimap && !Palace.IsBossFloor;
 
-    public sealed override string WindowName() => "BMR DD minimap###BMRDD";
+    public sealed override string WindowName() => Loc.T("BMR DD minimap") + "###BMRDD";
 
     public override void DrawExtra()
     {
@@ -296,18 +296,18 @@ public abstract class AutoClear : ZoneModule
         if (targetRoom >= 0)
             DesiredRoom = targetRoom;
 
-        ImGui.Text($"Kills: {Kills}");
+        ImGui.Text(Loc.F("Kills: {0}", Kills));
 
         var maxPull = Config.MaxPull;
 
         ImGui.SetNextItemWidth(200);
-        if (ImGui.DragInt("Max mobs to pull", ref maxPull, 0.05f, 0, 15))
+        if (ImGui.DragInt(Loc.Label("Max mobs to pull"), ref maxPull, 0.05f, 0, 15))
         {
             Config.MaxPull = maxPull;
             Config.Modified.Fire();
         }
 
-        if (ImGui.Button("Reload obstacles"))
+        if (ImGui.Button(Loc.Label("Reload obstacles")))
         {
             _obstacles.Dispose();
             _obstacles = new(World);
@@ -320,16 +320,16 @@ public abstract class AutoClear : ZoneModule
         if (entry == null)
         {
             ImGui.SameLine();
-            UIMisc.HelpMarker(() => "Obstacle map missing for floor!", Dalamud.Interface.FontAwesomeIcon.ExclamationTriangle);
+            UIMisc.HelpMarker(() => Loc.T("Obstacle map missing for floor!"), Dalamud.Interface.FontAwesomeIcon.ExclamationTriangle);
         }
 
         if (data != null && data.PixelSize != 0.5f)
         {
             ImGui.SameLine();
-            UIMisc.HelpMarker(() => $"Wrong resolution for map; should be 0.5, got {data.PixelSize}", Dalamud.Interface.FontAwesomeIcon.ExclamationTriangle);
+            UIMisc.HelpMarker(() => Loc.F("Wrong resolution for map; should be 0.5, got {0}", data.PixelSize), Dalamud.Interface.FontAwesomeIcon.ExclamationTriangle);
         }
 
-        if (ImGui.Button("Set closest trap location as ignored"))
+        if (ImGui.Button(Loc.Label("Set closest trap location as ignored")))
         {
             WPos? pos = null;
             var minDistanceSq = float.MaxValue;

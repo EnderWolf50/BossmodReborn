@@ -76,7 +76,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
         {
             var offset = id + 0x20u + (uint)((i - 1) * 0x10u);
             var casts = i;
-            var condition = ComponentCondition<PrimordialChaos>(offset, i == 1 ? 4f : 2.5f, comp => comp.NumTelegraphCasts == casts, $"Color AOE telegraphs {i}");
+            var condition = ComponentCondition<PrimordialChaos>(offset, i == 1 ? 4f : 2.5f, comp => comp.NumTelegraphCasts == casts, Loc.FDeferred("Color AOE telegraphs {0}", i));
             if (i == 1)
             {
                 condition
@@ -89,7 +89,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
         {
             var offset = id + 0x50u + (uint)(i * 0x10u);
             var casts = i * 4;
-            var condition = ComponentCondition<PrimordialChaos>(offset, i == 1 ? 4f : 5.6f, comp => comp.NumCasts == casts, $"Color AOEs {i}");
+            var condition = ComponentCondition<PrimordialChaos>(offset, i == 1 ? 4f : 5.6f, comp => comp.NumCasts == casts, Loc.FDeferred("Color AOEs {0}", i));
             if (i == 4)
             {
                 condition.DeactivateOnExit<PrimordialChaos>();
@@ -171,7 +171,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
         {
             var offset = id + 0x10u + (uint)((i - 1) * 0x10u);
             var casts = i * 2;
-            var condition = ComponentCondition<Snowboulder>(offset, i == 1 ? 14.5f : 2.6f, comp => comp.NumCasts == casts, $"Wild charges {i}");
+            var condition = ComponentCondition<Snowboulder>(offset, i == 1 ? 14.5f : 2.6f, comp => comp.NumCasts == casts, Loc.FDeferred("Wild charges {0}", i));
             if (i == 1)
             {
                 condition
@@ -220,7 +220,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
         {
             var offset = id + 0x70u + (uint)((i - 1) * 0x10);
             var casts = 8 * i;
-            var cond = ComponentCondition<GeothermalRupture>(offset, (i == 1) ? 7.7f : 2f, comp => comp.NumCasts == casts, $"Baited circles {i}");
+            var cond = ComponentCondition<GeothermalRupture>(offset, (i == 1) ? 7.7f : 2f, comp => comp.NumCasts == casts, Loc.FDeferred("Baited circles {0}", i));
             if (i == 1)
                 cond
                     .ActivateOnEnter<FlameThrower>()
@@ -260,7 +260,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
 
         void FireSpread(uint id, int castCount, float delay, int index)
         {
-            var cond = ComponentCondition<FireSpread>(id, delay, comp => comp.NumCasts == castCount, $"Baited cones {index}");
+            var cond = ComponentCondition<FireSpread>(id, delay, comp => comp.NumCasts == castCount, Loc.FDeferred("Baited cones {0}", index));
             if (index == 6)
             {
                 cond
@@ -286,7 +286,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
             {
                 var offset = id + (uint)((i - 1) * 0x10u);
                 var casts = i * 3;
-                var condition = ComponentCondition<CollateralColdGasHeatJet>(offset, i == 1 ? first ? 11.6f : 10f : 2f, comp => comp.NumCasts == casts, $"Cone AOEs {i + (first ? 0 : 2)}");
+                var condition = ComponentCondition<CollateralColdGasHeatJet>(offset, i == 1 ? first ? 11.6f : 10f : 2f, comp => comp.NumCasts == casts, Loc.FDeferred("Cone AOEs {0}", i + (first ? 0 : 2)));
                 if (i == 1)
                 {
                     condition
@@ -303,7 +303,7 @@ sealed class FTB2DeadStarsStates : StateMachineBuilder
             {
                 var offset = id + 0x20u + (uint)((i - 1) * 0x10u);
                 var casts = i <= 5 ? i * 8 : 41;
-                var condition = ComponentCondition<CollateralDamage>(offset, i == 1 ? 5.2f : 1f, comp => comp.NumCasts >= casts, $"Spreads {i + (first ? 0 : 6)}");
+                var condition = ComponentCondition<CollateralDamage>(offset, i == 1 ? 5.2f : 1f, comp => comp.NumCasts >= casts, Loc.FDeferred("Spreads {0}", i + (first ? 0 : 6)));
                 if (i == 6)
                 {
                     condition

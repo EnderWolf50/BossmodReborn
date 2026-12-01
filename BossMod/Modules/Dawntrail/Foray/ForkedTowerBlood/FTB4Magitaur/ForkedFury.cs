@@ -98,7 +98,7 @@ sealed class ForkedFury(BossModule module) : Components.GenericAOEs(module)
     {
         if (active)
         {
-            hints.Add($"Targets closest and farthest player per square!");
+            hints.Add(Loc.F("Targets closest and farthest player per square!"));
         }
     }
 

@@ -90,7 +90,7 @@ sealed class ElevateAndEviscerate(BossModule module) : Components.GenericKnockba
     {
         base.AddHints(slot, actor, hints);
         if (CurrentTarget == actor)
-            hints.Add($"{(CurrentKnockbackDistance > 0 ? Loc.T("Knockback") : Loc.T("Hit"))} in {Math.Max(default, (CurrentDeadline - WorldState.CurrentTime).TotalSeconds):f1}s", false);
+            hints.Add(Loc.F("{0} in {1:f1}s", (CurrentKnockbackDistance > 0 ? Loc.T("Knockback") : Loc.T("Hit")), Math.Max(default, (CurrentDeadline - WorldState.CurrentTime).TotalSeconds)), false);
     }
 
     public override void OnCastStarted(Actor caster, ActorCastInfo spell)

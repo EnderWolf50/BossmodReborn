@@ -88,14 +88,14 @@ sealed class Adds(BossModule module) : BossComponent(module)
         {
             if (windtether == default)
                 return;
-            var tether = windtether[slot] ? "Earth" : "Wind";
-            hints.Add($"Target: {tether} wolf", false);
+            var tether = windtether[slot] ? Loc.T("Earth") : Loc.T("Wind");
+            hints.Add(Loc.F("Target: {0} wolf", tether), false);
         }
         else if (actor.Role == Role.Tank)
         {
-            var badOrb = Windpack[slot] ? "wind" : "earth";
-            var goodWolf = Windpack[slot] ? "earth" : "wind";
-            hints.Add($"Don't let the {badOrb} orb catch the {goodWolf} wolf", false);
+            var badOrb = Windpack[slot] ? Loc.T("wind") : Loc.T("earth");
+            var goodWolf = Windpack[slot] ? Loc.T("earth") : Loc.T("wind");
+            hints.Add(Loc.F("Don't let the {0} orb catch the {1} wolf", badOrb, goodWolf), false);
         }
     }
 }
@@ -110,7 +110,7 @@ sealed class EarthWindborneEnd(BossModule module) : BossComponent(module)
         ref readonly var player = ref expirationBySlot[slot];
         if (player != default)
         {
-            hints.Add($"Order: {player.Order} - {(player.wind ? "wind" : "earth")}", Math.Max(0d, (player.Expiration - WorldState.CurrentTime).TotalSeconds) < 9d);
+            hints.Add(Loc.F("Order: {0} - {1}", player.Order, (player.wind ? Loc.T("wind") : Loc.T("earth"))), Math.Max(0d, (player.Expiration - WorldState.CurrentTime).TotalSeconds) < 9d);
         }
     }
 

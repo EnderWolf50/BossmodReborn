@@ -7,7 +7,7 @@ sealed class BrutalSmash(BossModule module) : Components.GenericSharedTankbuster
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (Source != null)
-            hints.Add($"Proximity shared tankbuster");
+            hints.Add(Loc.F("Proximity shared tankbuster"));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)

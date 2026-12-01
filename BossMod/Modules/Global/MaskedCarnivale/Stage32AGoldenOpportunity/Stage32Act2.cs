@@ -173,7 +173,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
     {
         if (Module.PrimaryActor.FindStatus((uint)SID.MagicResistance) != null)
         {
-            hints.Add($"{Module.PrimaryActor.Name} is immune to magic damage! (Destroy crystal to remove buff)");
+            hints.Add(Loc.F("{0} is immune to magic damage! (Destroy crystal to remove buff)", Module.PrimaryActor.Name));
         }
     }
 
@@ -181,7 +181,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
     {
         if (actor.FindStatus((uint)SID.Electrocution) != null)
         {
-            hints.Add($"Cleanse Electrocution!");
+            hints.Add(Loc.F("Cleanse Electrocution!"));
         }
         if (actor.FindStatus((uint)SID.Heavy) != null)
         {

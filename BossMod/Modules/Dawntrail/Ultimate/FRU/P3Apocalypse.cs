@@ -106,7 +106,7 @@ sealed class P3ApocalypseDarkWater(BossModule module) : Components.UniformStackS
     {
         ref var state = ref States[slot];
         if (state.AssignedGroup > 0)
-            hints.Add($"Group: {state.AssignedGroup}", false);
+            hints.Add(Loc.F("Group: {0}", state.AssignedGroup), false);
         if (state.Order > 0)
             hints.Add(Loc.F("Order: {0}", state.Order), false);
     }

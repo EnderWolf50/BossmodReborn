@@ -64,7 +64,7 @@ class NaturalAlignment(BossModule module) : Components.GenericStackSpread(module
             _ => ""
         };
         if (hint.Length > 0)
-            hints.Add($"Next NA: {hint}");
+            hints.Add(Loc.F("Next NA: {0}", hint));
     }
 
     public override void OnStatusGain(Actor actor, ActorStatus status)

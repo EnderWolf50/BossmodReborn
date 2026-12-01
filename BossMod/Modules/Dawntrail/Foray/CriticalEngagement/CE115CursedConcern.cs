@@ -351,7 +351,7 @@ sealed class WhatreYouBuying(BossModule module) : Components.GenericAOEs(module)
                 hints.Add("Deliver the coins!", false);
             else
             {
-                hints.Add($"Fetch {delta} more coin{(delta == 1 ? "" : "s")}!");
+                hints.Add(Loc.F("Fetch {0} more coin{1}!", delta, (delta == 1 ? "" : "s")));
             }
         }
     }

@@ -39,7 +39,7 @@ sealed class AuraBurstHoly(BossModule module) : BossComponent(module)
                 var c = conduits[i];
                 if (c.HPMP.CurHP > 1u)
                 {
-                    hints.Add($"Destroy the {c.Name}s, tanks infront!");
+                    hints.Add(Loc.F("Destroy the {0}s, tanks infront!", c.Name));
                     return;
                 }
             }
@@ -108,11 +108,11 @@ sealed class ArcaneReaction(BossModule module) : Components.GenericBaitAway(modu
             var isPhantomBerserker = actor.FindStatus((uint)Data.PhantomSID.PhantomBerserker) != null;
             if (!isPhantomBerserker && bait.Target == actor)
             {
-                hints.Add($"GTFO from {conduit!.Name}!");
+                hints.Add(Loc.F("GTFO from {0}!", conduit!.Name));
             }
             else if (isPhantomBerserker && bait.Target != actor && bait.Target.FindStatus((uint)Data.PhantomSID.PhantomBerserker) == null)
             {
-                hints.Add($"Get closer to {conduit!.Name}!!");
+                hints.Add(Loc.F("Get closer to {0}!!", conduit!.Name));
             }
         }
     }
@@ -262,7 +262,7 @@ sealed class ArcaneRecoil(BossModule module) : BossComponent(module)
                 }
             }
 
-            hints.Add($"Bait a {conduits[0].Name}", !isTarget && anyNonTank);
+            hints.Add(Loc.F("Bait a {0}", conduits[0].Name), !isTarget && anyNonTank);
         }
         else
         {

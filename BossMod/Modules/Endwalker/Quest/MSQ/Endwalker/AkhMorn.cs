@@ -8,7 +8,7 @@ sealed class AkhMorn(BossModule module) : Components.GenericBaitAway(module, cen
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (_activation != default)
-            hints.Add($"Tankbuster x{NumExpectedCasts()}");
+            hints.Add(Loc.F("Tankbuster x{0}", NumExpectedCasts()));
     }
 
     public override void AddAIHints(int slot, Actor actor, PartyRolesConfig.Assignment assignment, AIHints hints)

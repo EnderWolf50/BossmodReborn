@@ -131,7 +131,7 @@ sealed class Ex7SuzakuStates : StateMachineBuilder
         for (var i = 0; i < 16; ++i)
         {
             var casts = i + 1;
-            var condition = ComponentCondition<Hotspot>(id + (uint)(casts * 0x10u), delays[i], comp => comp.NumCasts == casts, $"Hotspot {casts}");
+            var condition = ComponentCondition<Hotspot>(id + (uint)(casts * 0x10u), delays[i], comp => comp.NumCasts == casts, Loc.FDeferred("Hotspot {0}", casts));
             if (i == 15)
             {
                 condition.DeactivateOnExit<Hotspot>();
@@ -147,14 +147,14 @@ sealed class Ex7SuzakuStates : StateMachineBuilder
         for (var i = 0; i < 8; ++i)
         {
             var casts = i + 1;
-            ComponentCondition<Hotspot>(id + 0x10u + (uint)(casts * 0x10u), delays[i], comp => comp.NumCasts == casts, $"Hotspot {casts}");
+            ComponentCondition<Hotspot>(id + 0x10u + (uint)(casts * 0x10u), delays[i], comp => comp.NumCasts == casts, Loc.FDeferred("Hotspot {0}", casts));
         }
         Cast(id + 0xA0u, (uint)AID.SouthronStar, 1.4f, 4f, "Raidwide")
             .SetHint(StateMachine.StateHint.Raidwide);
         for (var i = 8; i < 16; ++i)
         {
             var casts = i + 1;
-            var condition = ComponentCondition<Hotspot>(id + 0xA0u + (uint)((casts - 8) * 0x10u), delays[i], comp => comp.NumCasts == casts, $"Hotspot {casts}");
+            var condition = ComponentCondition<Hotspot>(id + 0xA0u + (uint)((casts - 8) * 0x10u), delays[i], comp => comp.NumCasts == casts, Loc.FDeferred("Hotspot {0}", casts));
             if (i == 15)
             {
                 condition.DeactivateOnExit<Hotspot>();
@@ -176,14 +176,14 @@ sealed class Ex7SuzakuStates : StateMachineBuilder
         for (var i = 0; i < 4; ++i)
         {
             var casts = i + 1;
-            var condition = ComponentCondition<Hotspot>(id + 0x30u + (uint)(casts * 0x10), delays[i], comp => comp.NumCasts == casts, $"Hotspot {casts}");
+            var condition = ComponentCondition<Hotspot>(id + 0x30u + (uint)(casts * 0x10), delays[i], comp => comp.NumCasts == casts, Loc.FDeferred("Hotspot {0}", casts));
         }
         ComponentCondition<PayThePiperHotspotCombo>(id + 0x80u, 5f, comp => comp.State.Count != 0, "Forced march tethers");
         ComponentCondition<PayThePiperHotspotCombo>(id + 0x90u, 10.3f, comp => comp.NumActiveForcedMarches != 0, "Forced march starts");
         for (var i = 4; i < 8; ++i)
         {
             var casts = i + 1;
-            ComponentCondition<Hotspot>(id + 0x90u + (uint)((casts - 4) * 0x10u), delays[i], comp => comp.NumCasts == casts, $"Hotspot {casts}");
+            ComponentCondition<Hotspot>(id + 0x90u + (uint)((casts - 4) * 0x10u), delays[i], comp => comp.NumCasts == casts, Loc.FDeferred("Hotspot {0}", casts));
             if (i == 6)
             {
                 ComponentCondition<PayThePiperHotspotCombo>(id + 0xC1u, 1f, comp => comp.NumActiveForcedMarches == 0, "Forced march ends");
@@ -194,13 +194,13 @@ sealed class Ex7SuzakuStates : StateMachineBuilder
         for (var i = 8; i < 12; ++i)
         {
             var casts = i + 1;
-            ComponentCondition<Hotspot>(id + 0xE0u + (uint)((casts - 8) * 0x10u), delays[i], comp => comp.NumCasts + 8 == casts, $"Hotspot {casts}");
+            ComponentCondition<Hotspot>(id + 0xE0u + (uint)((casts - 8) * 0x10u), delays[i], comp => comp.NumCasts + 8 == casts, Loc.FDeferred("Hotspot {0}", casts));
         }
         PhantomFlurry(id + 0x130u, 3.2f);
         for (var i = 12; i < 16; ++i)
         {
             var casts = i + 1;
-            var condition = ComponentCondition<Hotspot>(id + 0x160u + (uint)((casts - 12) * 0x10u), delays[i], comp => comp.NumCasts + 8 == casts, $"Hotspot {casts}");
+            var condition = ComponentCondition<Hotspot>(id + 0x160u + (uint)((casts - 12) * 0x10u), delays[i], comp => comp.NumCasts + 8 == casts, Loc.FDeferred("Hotspot {0}", casts));
             if (i == 15)
             {
                 condition.DeactivateOnExit<Hotspot>();

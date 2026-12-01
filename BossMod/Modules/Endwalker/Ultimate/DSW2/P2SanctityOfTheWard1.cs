@@ -213,7 +213,7 @@ sealed class P2SanctityOfTheWard1Hints(BossModule module) : BossComponent(module
             _groupEast = config.P2SanctityGroups.BuildGroupMask(1, Raid);
             if (_groupEast.None())
             {
-                _groupSwapHints = "unconfigured";
+                _groupSwapHints = Loc.T("unconfigured");
             }
             else
             {
@@ -280,9 +280,9 @@ sealed class P2SanctityOfTheWard1Hints(BossModule module) : BossComponent(module
         if (!_inited)
             return;
         if (_groupSwapHints.Length > 0)
-            hints.Add($"Swap: {_groupSwapHints}");
+            hints.Add(Loc.F("Swap: {0}", _groupSwapHints));
         if (_flares != null && _flares.ChargeAngle != default)
-            hints.Add($"Move: {(_flares.ChargeAngle.Rad < 0 ? "clockwise" : "counterclockwise")} {(_chargeEarly ? "early" : "late")}");
+            hints.Add(Loc.F("Move: {0} {1}", (_flares.ChargeAngle.Rad < 0 ? Loc.T("clockwise") : Loc.T("counterclockwise")), (_chargeEarly ? Loc.T("early") : Loc.T("late"))));
     }
 
     public override void DrawArenaForeground(int pcSlot, Actor pc)

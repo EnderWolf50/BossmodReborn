@@ -25,7 +25,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} is weak to lightning spells.\nDuring the fight he will spawn 6 beetles.\nIf available use the Ram's Voice + Ultravibration combo for the instant kill.");
+        hints.Add(Loc.F("{0} is weak to lightning spells.\nDuring the fight he will spawn 6 beetles.\nIf available use the Ram's Voice + Ultravibration combo for the instant kill.", Module.PrimaryActor.Name));
     }
 }
 
@@ -33,7 +33,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} is weak against lightning spells and can be frozen.");
+        hints.Add(Loc.F("{0} is weak against lightning spells and can be frozen.", Module.PrimaryActor.Name));
     }
 }
 

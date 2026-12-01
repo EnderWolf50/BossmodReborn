@@ -46,7 +46,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"Hit the {Module.PrimaryActor.Name} from a safe distance to win this act.");
+        hints.Add(Loc.F("Hit the {0} from a safe distance to win this act.", Module.PrimaryActor.Name));
     }
 }
 

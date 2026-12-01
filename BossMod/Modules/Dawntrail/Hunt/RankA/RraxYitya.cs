@@ -58,12 +58,12 @@ sealed class Wingblade(BossModule module) : Components.GenericAOEs(module)
         var count = offsets.Count;
         if (count != 0)
         {
-            var sequenceBuilder = new StringBuilder("Sequence: ", 33);
+            var sequenceBuilder = new StringBuilder(Loc.T("Sequence: "), 33);
             for (var i = 0; i < count; ++i)
             {
                 if (i > 0)
                     sequenceBuilder.Append(" -> ");
-                sequenceBuilder.Append(offsets[i].Rad < 0 ? "Right" : "Left");
+                sequenceBuilder.Append(offsets[i].Rad < 0 ? Loc.T("Right") : Loc.T("Left"));
             }
             hints.Add(sequenceBuilder.ToString());
         }

@@ -21,7 +21,7 @@ class DaemoniacBonds(BossModule module) : Components.UniformStackSpread(module, 
         if (_spreadResolve == default || _stackResolve == default)
             return;
         var stackHint = MinStackSize == 2 ? Loc.T("Pairs") : Loc.T("Groups");
-        var orderHint = _spreadResolve > _stackResolve ? $"{stackHint} -> Spread" : $"Spread -> {stackHint}";
+        var orderHint = _spreadResolve > _stackResolve ? Loc.F("{0} -> Spread", stackHint) : Loc.F("Spread -> {0}", stackHint);
         hints.Add(Loc.F("Debuff order: {0}", orderHint));
     }
 

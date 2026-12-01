@@ -80,7 +80,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
             var magus = magi[i];
             if (!magus.IsDead)
             {
-                hints.Add($"Kill {magus.Name} fast or wipe!\nUse ranged physical attacks.");
+                hints.Add(Loc.F("Kill {0} fast or wipe!\nUse ranged physical attacks.", magus.Name));
                 return;
             }
         }
@@ -91,7 +91,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} spawns two adds when casting Boneshaker. These should be a\npriority or they will explode and wipe you. To kill them without touching\nthe electric field use a ranged physical attack such as Fire Angon.\nYou can start the Final Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting)");
+        hints.Add(Loc.F("{0} spawns two adds when casting Boneshaker. These should be a\npriority or they will explode and wipe you. To kill them without touching\nthe electric field use a ranged physical attack such as Fire Angon.\nYou can start the Final Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting)", Module.PrimaryActor.Name));
     }
 }
 

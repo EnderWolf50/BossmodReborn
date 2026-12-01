@@ -9,7 +9,7 @@ sealed class P4FateCalibrationAlphaStillnessMotion(BossModule module) : Componen
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (_first != Requirement.None)
-            hints.Add($"Movement: {_first} -> {(_second != Requirement.None ? _second.ToString() : "???")}");
+            hints.Add(Loc.F("Movement: {0} -> {1}", Loc.T(_first.ToString()), (_second != Requirement.None ? Loc.T(_second.ToString()) : "???")));
     }
 
     public override void OnEventCast(Actor caster, ActorCastEvent spell)

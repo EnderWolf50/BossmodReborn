@@ -118,7 +118,7 @@ sealed class FTB3MarbleDragonStates : StateMachineBuilder
                 2 => 3,
                 _ => 7
             };
-            var condition = ComponentCondition<ImitationBlizzard>(offset, i == 1 ? 3.7f : 4f, comp => comp.NumCasts >= casts, $"Ice puddle AOEs {i}");
+            var condition = ComponentCondition<ImitationBlizzard>(offset, i == 1 ? 3.7f : 4f, comp => comp.NumCasts >= casts, Loc.FDeferred("Ice puddle AOEs {0}", i));
             if (i == 3)
             {
                 condition
@@ -234,12 +234,12 @@ sealed class FTB3MarbleDragonStates : StateMachineBuilder
             .ExecOnEnter<DraconiformMotion>(comp => comp.Color = Colors.Danger)
             .DeactivateOnExit<DraconiformMotionBait>()
             .DeactivateOnExit<DraconiformMotion>();
-        ComponentCondition<ImitationBlizzard>(id + (first ? 0x30u : 0x20u), first ? 3.7f : 1.7f, comp => comp.NumCasts == 2, $"Ice puddle AOEs 1")
+        ComponentCondition<ImitationBlizzard>(id + (first ? 0x30u : 0x20u), first ? 3.7f : 1.7f, comp => comp.NumCasts == 2, Loc.FDeferred("Ice puddle AOEs 1"))
             .ExecOnExit<ImitationBlizzard>(comp => comp.Show = false);
         ComponentCondition<ImitationBlizzardTowers>(id + (first ? 0x40u : 0x30u), 4f, comp => comp.NumCasts == 6, Loc.FDeferred("Towers"))
             .ExecOnExit<ImitationBlizzard>(comp => comp.Show = true)
             .DeactivateOnExit<ImitationBlizzardTowers>();
-        ComponentCondition<ImitationBlizzard>(id + (first ? 0x50u : 0x40u), 6f, comp => comp.NumCasts == 4, $"Ice puddle AOEs 2")
+        ComponentCondition<ImitationBlizzard>(id + (first ? 0x50u : 0x40u), 6f, comp => comp.NumCasts == 4, Loc.FDeferred("Ice puddle AOEs 2"))
             .DeactivateOnExit<BallOfIce>()
             .DeactivateOnExit<ImitationBlizzard>();
     }
@@ -256,7 +256,7 @@ sealed class FTB3MarbleDragonStates : StateMachineBuilder
                 3 => 7,
                 _ => 8
             };
-            var condition = ComponentCondition<ImitationBlizzard>(offset, i == 1 ? 4.2f : 1f, comp => comp.NumCasts == casts, $"Ice puddle AOEs {i}");
+            var condition = ComponentCondition<ImitationBlizzard>(offset, i == 1 ? 4.2f : 1f, comp => comp.NumCasts == casts, Loc.FDeferred("Ice puddle AOEs {0}", i));
             if (i == 4)
             {
                 condition

@@ -280,7 +280,7 @@ sealed class Ex5NecronStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? delay : 2.8f;
-            var desc = $"AOE resolve {i}";
+            var desc = Loc.FDeferred("AOE resolve {0}", i);
             var casts = i;
             var hints = 4 - i;
             var cond = ComponentCondition<Aetherblight>(offset, time, i == 1 ? comp => comp.NumCasts == casts : comp => comp.Hints.Count == hints, desc);
@@ -317,7 +317,7 @@ sealed class Ex5NecronStates : StateMachineBuilder
         {
             var offset = id + 0x10u + (uint)((i - 1) * 0x10u);
             var time = i == 3 ? 2.3f : 5f;
-            var desc = $"Donut AOE {i}";
+            var desc = Loc.FDeferred("Donut AOE {0}", i);
             var casts = i;
             var cond = ComponentCondition<CircleOfLives>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 5)

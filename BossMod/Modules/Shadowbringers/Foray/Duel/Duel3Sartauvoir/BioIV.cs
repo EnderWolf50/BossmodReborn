@@ -25,7 +25,7 @@ sealed class BioIV(BossModule module) : BossComponent(module)
     public override void AddHints(int slot, Actor actor, TextHints hints)
     {
         if (poisoned)
-            hints.Add($"Cleanse yourself fast (poison).");
+            hints.Add(Loc.F("Cleanse yourself fast (poison)."));
     }
 
     public override void AddAIHints(int slot, Actor actor, PartyRolesConfig.Assignment assignment, AIHints hints)

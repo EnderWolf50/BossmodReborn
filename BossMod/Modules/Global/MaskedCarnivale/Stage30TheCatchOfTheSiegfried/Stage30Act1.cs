@@ -100,7 +100,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
     {
         if (Module.PrimaryActor.FindStatus((uint)SID.MagitekField) != null)
         {
-            hints.Add($"{Module.PrimaryActor.Name} will reflect all magic damage!");
+            hints.Add(Loc.F("{0} will reflect all magic damage!", Module.PrimaryActor.Name));
         }
     }
 
@@ -117,7 +117,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} will have phases where all magic damage gets reflected.\nExuviation, a melee ability and fire, wind and ice spells are recommended.");
+        hints.Add(Loc.F("{0} will have phases where all magic damage gets reflected.\nExuviation, a melee ability and fire, wind and ice spells are recommended.", Module.PrimaryActor.Name));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)

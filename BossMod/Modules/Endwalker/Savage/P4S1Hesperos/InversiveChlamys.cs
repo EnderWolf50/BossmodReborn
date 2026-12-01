@@ -95,7 +95,7 @@ class InversiveChlamys(BossModule module) : BossComponent(module)
         var forbidden = Raid.WithSlot(true, true, true).IncludedInMask(_tetherForbidden).FirstOrDefault().Item2;
         if (forbidden != null)
         {
-            hints.Add($"Intercept: {(forbidden.Role is Role.Tank or Role.Healer ? Loc.T("DD") : Loc.T("Tanks/Healers"))}");
+            hints.Add(Loc.F("Intercept: {0}", (forbidden.Role is Role.Tank or Role.Healer ? Loc.T("DD") : Loc.T("Tanks/Healers"))));
         }
     }
 

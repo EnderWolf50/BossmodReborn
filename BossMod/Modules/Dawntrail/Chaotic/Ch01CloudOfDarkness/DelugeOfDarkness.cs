@@ -45,7 +45,7 @@ sealed class Phase2InnerCells(BossModule module) : Components.GenericAOEs(module
         if (breakTime != default)
         {
             var remaining = Math.Max(0d, (breakTime - WorldState.CurrentTime).TotalSeconds);
-            hints.Add($"Cell breaks in {remaining:f1}s", remaining < 10d);
+            hints.Add(Loc.F("Cell breaks in {0:f1}s", remaining), remaining < 10d);
         }
     }
 

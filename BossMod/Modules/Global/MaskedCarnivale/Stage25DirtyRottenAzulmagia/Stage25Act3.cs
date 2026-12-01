@@ -103,7 +103,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"In this act {Module.PrimaryActor.Name} will switch between magic and physical reflects.\nSpend attention to that so you don't accidently kill yourself.\nAs soon as he starts casting Web go to the edge to bait Meteor, then use Loom\nto escape. You can start the Final Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting)");
+        hints.Add(Loc.F("In this act {0} will switch between magic and physical reflects.\nSpend attention to that so you don't accidently kill yourself.\nAs soon as he starts casting Web go to the edge to bait Meteor, then use Loom\nto escape. You can start the Final Sting combination at about 50% health left.\n(Off-guard->Bristle->Moonflute->Final Sting)", Module.PrimaryActor.Name));
     }
 }
 
@@ -114,11 +114,11 @@ sealed class Hints2(BossModule module) : BossComponent(module)
         var primary = Module.PrimaryActor;
         if (primary.FindStatus((uint)SID.RepellingSpray) != null)
         {
-            hints.Add($"{primary.Name} will reflect all magic damage!");
+            hints.Add(Loc.F("{0} will reflect all magic damage!", primary.Name));
         }
         else if (primary.FindStatus((uint)SID.IceSpikes) != null)
         {
-            hints.Add($"{primary.Name} will reflect all physical damage!");
+            hints.Add(Loc.F("{0} will reflect all physical damage!", primary.Name));
         }
     }
 

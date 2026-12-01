@@ -10,7 +10,7 @@ sealed class P1HandOfPain(BossModule module) : Components.CastCounter(module, (u
         {
             var primary = Module.PrimaryActor;
             var diff = (int)(hand.HPMP.CurHP - primary.HPMP.CurHP) * 100.0f / primary.HPMP.MaxHP;
-            hints.Add($"Hand HP: {(diff > 0f ? "+" : "")}{diff:f1}%");
+            hints.Add(Loc.F("Hand HP: {0}{1:f1}%", (diff > 0f ? "+" : ""), diff));
         }
     }
 }

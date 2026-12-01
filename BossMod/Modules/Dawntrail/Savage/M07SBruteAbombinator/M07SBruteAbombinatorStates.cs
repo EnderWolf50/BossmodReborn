@@ -37,16 +37,16 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
 
     private void BrutalImpact(uint id, float delay1, float delay2, int numcasts)
     {
-        Cast(id, (uint)AID.BrutalImpactVisual, delay1, 5f, $"Raidwide x{numcasts}")
+        Cast(id, (uint)AID.BrutalImpactVisual, delay1, 5f, Loc.FDeferred("Raidwide x{0}", numcasts))
             .ActivateOnEnter<BrutalImpact>()
             .SetHint(StateMachine.StateHint.Raidwide);
-        ComponentCondition<BrutalImpact>(id + 0x10u, delay2, comp => comp.NumCasts == numcasts, $"Raidwide hit {numcasts}")
+        ComponentCondition<BrutalImpact>(id + 0x10u, delay2, comp => comp.NumCasts == numcasts, Loc.FDeferred("Raidwide hit {0}", numcasts))
             .DeactivateOnExit<BrutalImpact>();
     }
 
     private void Slaminator(uint id, float delay)
     {
-        ComponentCondition<Slaminator>(id, delay, comp => comp.NumCasts != 0, $"Tower resolves")
+        ComponentCondition<Slaminator>(id, delay, comp => comp.NumCasts != 0, Loc.FDeferred("Tower resolves"))
             .ActivateOnEnter<Slaminator>()
             .DeactivateOnExit<Slaminator>()
             .SetHint(StateMachine.StateHint.Raidwide);
@@ -67,43 +67,43 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
 
     private void AddPhase1(uint id, float delay)
     {
-        Cast(id, (uint)AID.SporeSacVisual, delay, 3f, $"Add phase 1");
-        ComponentCondition<SporeSac>(id + 0x10u, 5.1f, comp => comp.NumCasts != 0, $"Circle AOEs 1")
+        Cast(id, (uint)AID.SporeSacVisual, delay, 3f, Loc.FDeferred("Add phase 1"));
+        ComponentCondition<SporeSac>(id + 0x10u, 5.1f, comp => comp.NumCasts != 0, Loc.FDeferred("Circle AOEs 1"))
             .ActivateOnEnter<SporeSac>()
             .ActivateOnExit<Pollen>()
             .DeactivateOnExit<SporeSac>();
-        var pollen = ComponentCondition<Pollen>(id + 0x20u, 5.6f, comp => comp.NumCasts != 0, $"Circle AOEs 2")
+        var pollen = ComponentCondition<Pollen>(id + 0x20u, 5.6f, comp => comp.NumCasts != 0, Loc.FDeferred("Circle AOEs 2"))
             .ActivateOnExit<SinisterSeedsAOE>()
             .ActivateOnExit<SinisterSeedsSpread>()
             .DeactivateOnExit<Pollen>();
         if (_config.EnableSeedPrediction)
             pollen.ActivateOnExit<TendrilsOfTerrorPrediction>()
             .ActivateOnExit<TendrilsOfTerrorBait>();
-        ComponentCondition<SinisterSeedsAOE>(id + 0x30u, 2.8f, comp => comp.NumCasts != 0, $"Circle AOEs 3");
-        ComponentCondition<SinisterSeedsAOE>(id + 0x40u, 2f, comp => comp.NumCasts > 4, $"Circle AOEs 4");
+        ComponentCondition<SinisterSeedsAOE>(id + 0x30u, 2.8f, comp => comp.NumCasts != 0, Loc.FDeferred("Circle AOEs 3"));
+        ComponentCondition<SinisterSeedsAOE>(id + 0x40u, 2f, comp => comp.NumCasts > 4, Loc.FDeferred("Circle AOEs 4"));
         var sinister = ComponentCondition<SinisterSeedsSpread>(id + 0x50u, 2f, comp => comp.NumFinishedSpreads != 0, "Spreads resolve + circle AOEs 5")
             .DeactivateOnExit<SinisterSeedsSpread>()
             .ActivateOnEnter<Impact>();
         if (_config.EnableSeedPrediction)
             sinister.DeactivateOnExit<TendrilsOfTerrorBait>();
-        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x60u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils appear")
+        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x60u, 1.7f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils appear"))
             .ActivateOnEnter<TendrilsOfTerror>();
         if (_config.EnableSeedPrediction)
             tendrils.DeactivateOnExit<TendrilsOfTerrorPrediction>();
-        ComponentCondition<SinisterSeedsAOE>(id + 0x70u, 0.4f, comp => comp.NumCasts > 12, $"Circle AOEs 6")
+        ComponentCondition<SinisterSeedsAOE>(id + 0x70u, 0.4f, comp => comp.NumCasts > 12, Loc.FDeferred("Circle AOEs 6"))
             .DeactivateOnExit<SinisterSeedsAOE>();
         ComponentCondition<Impact>(id + 0x80u, 2.5f, comp => comp.NumCasts != 0, Loc.FDeferred("Stacks resolve"))
             .DeactivateOnExit<Impact>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x90u, 0.1f, comp => comp.AOEs.Count == 0, $"Tendrils resolve")
+        ComponentCondition<TendrilsOfTerror>(id + 0x90u, 0.1f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils resolve"))
             .DeactivateOnExit<TendrilsOfTerror>();
-        ComponentCondition<RootsOfEvil>(id + 0xA0u, 5.4f, comp => comp.NumCasts != 0, $"Circle AOEs 7")
+        ComponentCondition<RootsOfEvil>(id + 0xA0u, 5.4f, comp => comp.NumCasts != 0, Loc.FDeferred("Circle AOEs 7"))
             .ActivateOnEnter<RootsOfEvil>()
             .ActivateOnExit<CrossingCrosswinds>()
             .ActivateOnExit<AddInterruptHint>()
             .ActivateOnExit<WindingWildwinds>()
             .DeactivateOnExit<RootsOfEvil>();
-        ComponentCondition<CrossingCrosswinds>(id + 0xB0u, 0.7f, comp => comp.Casters.Count != 0, $"Interruptible add casts appear");
-        ComponentCondition<QuarrySwamp>(id + 0xC0u, 21.9f, comp => comp.NumCasts != 0, $"Line of sight AOE")
+        ComponentCondition<CrossingCrosswinds>(id + 0xB0u, 0.7f, comp => comp.Casters.Count != 0, Loc.FDeferred("Interruptible add casts appear"));
+        ComponentCondition<QuarrySwamp>(id + 0xC0u, 21.9f, comp => comp.NumCasts != 0, Loc.FDeferred("Line of sight AOE"))
             .ActivateOnEnter<QuarrySwamp>()
             .DeactivateOnExit<CrossingCrosswinds>()
             .DeactivateOnExit<AddInterruptHint>()
@@ -187,7 +187,7 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
         {
             var offset = id + 0x30u + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? 15.3f : 2f;
-            var desc = $"Circle AOEs {i}";
+            var desc = Loc.FDeferred("Circle AOEs {0}", i);
             var casts = i * 6;
             var cond = ComponentCondition<Sporesplosion>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 3)
@@ -219,29 +219,29 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
             .ActivateOnEnter<TendrilsOfTerrorBait>();
         CastStartMulti(id + 0x30u, [(uint)AID.Stoneringer2, (uint)AID.Stoneringer4], 5.2f, "Select AOE shape");
         ComponentCondition<StrangeSeeds>(id + 0x40u, 1f, comp => comp.NumFinishedSpreads != 0, "Spreads 1 resolve");
-        ComponentCondition<TendrilsOfTerror>(id + 0x50u, 1.6f, comp => comp.AOEs.Count != 0, $"Tendrils 1 appear")
+        ComponentCondition<TendrilsOfTerror>(id + 0x50u, 1.6f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 1 appear"))
             .ActivateOnEnter<TendrilsOfTerror>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x60u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 1 resolve");
+        ComponentCondition<TendrilsOfTerror>(id + 0x60u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 1 resolve"));
         ComponentCondition<StrangeSeeds>(id + 0x70u, 0.5f, comp => comp.NumFinishedSpreads > 2, "Spreads 2 resolve");
-        ComponentCondition<TendrilsOfTerror>(id + 0x80u, 1.6f, comp => comp.AOEs.Count != 0, $"Tendrils 2 appear");
-        ComponentCondition<TendrilsOfTerror>(id + 0x90u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 2 resolve");
+        ComponentCondition<TendrilsOfTerror>(id + 0x80u, 1.6f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 2 appear"));
+        ComponentCondition<TendrilsOfTerror>(id + 0x90u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 2 resolve"));
         ComponentCondition<StrangeSeeds>(id + 0xA0u, 0.3f, comp => comp.NumFinishedSpreads > 4, "Spreads 3 resolve");
-        ComponentCondition<TendrilsOfTerror>(id + 0xB0u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils 3 appear");
-        ComponentCondition<TendrilsOfTerror>(id + 0xC0u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 3 resolve");
+        ComponentCondition<TendrilsOfTerror>(id + 0xB0u, 1.7f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 3 appear"));
+        ComponentCondition<TendrilsOfTerror>(id + 0xC0u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 3 resolve"));
         ComponentCondition<StrangeSeeds>(id + 0xD0u, 0.3f, comp => comp.NumFinishedSpreads > 6, "Spreads 4 resolve");
-        ComponentCondition<TendrilsOfTerror>(id + 0xE0u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils 4 appear")
+        ComponentCondition<TendrilsOfTerror>(id + 0xE0u, 1.7f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 4 appear"))
             .DeactivateOnExit<StrangeSeeds>();
-        ComponentCondition<TendrilsOfTerror>(id + 0xF0u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 4 resolve");
+        ComponentCondition<TendrilsOfTerror>(id + 0xF0u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 4 resolve"));
         var killer = ComponentCondition<KillerSeeds>(id + 0x100u, 5.3f, comp => comp.NumFinishedStacks != 0, Loc.FDeferred("Stacks resolve"))
             .ActivateOnEnter<KillerSeeds>()
             .DeactivateOnExit<KillerSeeds>();
         if (_config.EnableSeedPrediction)
             killer.DeactivateOnExit<TendrilsOfTerrorBait>();
-        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x110u, 1.6f, comp => comp.AOEs.Count != 0, $"Tendrils 5 appear")
+        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x110u, 1.6f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 5 appear"))
             .ActivateOnExit<BrutalSwing>();
         if (_config.EnableSeedPrediction)
             tendrils.DeactivateOnExit<TendrilsOfTerrorPrediction>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x120u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 5 resolve")
+        ComponentCondition<TendrilsOfTerror>(id + 0x120u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 5 resolve"))
             .DeactivateOnExit<TendrilsOfTerror>();
         ComponentCondition<BrutalSwing>(id + 0x130u, 5.6f, comp => comp.NumCasts != 0, "Stoneringer resolves")
             .ActivateOnEnter<ElectrogeneticForce>()
@@ -298,10 +298,10 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
             .ActivateOnEnter<TendrilsOfTerrorBait>();
         ComponentCondition<KillerSeeds>(id + 0x30u, 3.5f, comp => comp.NumFinishedStacks != 0, Loc.FDeferred("Stacks resolve"))
             .DeactivateOnExit<KillerSeeds>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x40u, 1.7f, comp => comp.AOEs.Count != 0, $"Tendrils 1 appear")
+        ComponentCondition<TendrilsOfTerror>(id + 0x40u, 1.7f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 1 appear"))
             .ActivateOnEnter<TendrilsOfTerror>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x50u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 1 resolve");
-        ComponentCondition<QuarrySwamp>(id + 0x60u, 12.3f, comp => comp.NumCasts != 0, $"Line of sight AOE")
+        ComponentCondition<TendrilsOfTerror>(id + 0x50u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 1 resolve"));
+        ComponentCondition<QuarrySwamp>(id + 0x60u, 12.3f, comp => comp.NumCasts != 0, Loc.FDeferred("Line of sight AOE"))
             .ActivateOnEnter<QuarrySwamp>()
             .DeactivateOnExit<QuarrySwamp>();
         ComponentCondition<SinisterSeedsAOE>(id + 0x70u, 15.4f, comp => comp.NumCasts != 0, "Circle AOEs 3")
@@ -314,13 +314,13 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
             seeds.DeactivateOnExit<TendrilsOfTerrorBait>();
         ComponentCondition<SinisterSeedsAOE>(id + 0xA0u, 2f, comp => comp.NumCasts > 12, "Circle AOEs 5")
             .DeactivateOnExit<SinisterSeedsAOE>();
-        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0xB0u, 1.6f, comp => comp.AOEs.Count != 0, $"Tendrils 2 appear")
+        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0xB0u, 1.6f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 2 appear"))
             .DeactivateOnEnter<ThornsOfDeath>()
             .ActivateOnEnter<PulpSmash>()
             .ActivateOnEnter<RootsOfEvil>();
         if (_config.EnableSeedPrediction)
             tendrils.DeactivateOnExit<TendrilsOfTerrorPrediction>();
-        ComponentCondition<TendrilsOfTerror>(id + 0xC0u, 3f, comp => comp.AOEs.Count == 0, $"Tendrils 2 resolve")
+        ComponentCondition<TendrilsOfTerror>(id + 0xC0u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 2 resolve"))
             .DeactivateOnExit<TendrilsOfTerror>();
         ComponentCondition<RootsOfEvil>(id + 0xD0u, 0.2f, comp => comp.NumCasts != 0, "Circle AOEs 6")
             .DeactivateOnExit<RootsOfEvil>();
@@ -336,20 +336,20 @@ sealed class M07SBruteAbombinatorStates : StateMachineBuilder
             stoneringer.ActivateOnExit<TendrilsOfTerrorPrediction>()
             .ActivateOnEnter<TendrilsOfTerrorBait>();
         ComponentCondition<StrangeSeeds>(id + 0x10u, 18.1f, comp => comp.NumFinishedSpreads != 0, "Spreads 1 resolve");
-        ComponentCondition<TendrilsOfTerror>(id + 0x20u, 2.1f, comp => comp.AOEs.Count != 0, $"Tendrils 1 appear")
+        ComponentCondition<TendrilsOfTerror>(id + 0x20u, 2.1f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 1 appear"))
             .ActivateOnEnter<TendrilsOfTerror>();
         ComponentCondition<BrutalSwing>(id + 0x30u, 2.8f, comp => comp.NumCasts != 0, "Stoneringer 1 resolves");
-        ComponentCondition<TendrilsOfTerror>(id + 0x40u, 0.2f, comp => comp.AOEs.Count == 0, $"Tendrils 1 resolve");
-        ComponentCondition<LashingLariat>(id + 0x50u, 4.9f, comp => comp.NumCasts != 0, $"Huge cleave")
+        ComponentCondition<TendrilsOfTerror>(id + 0x40u, 0.2f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Tendrils 1 resolve"));
+        ComponentCondition<LashingLariat>(id + 0x50u, 4.9f, comp => comp.NumCasts != 0, Loc.FDeferred("Huge cleave"))
             .DeactivateOnExit<LashingLariat>();
         var seeds = ComponentCondition<StrangeSeeds>(id + 0x60u, 4.1f, comp => comp.NumFinishedSpreads > 4, "Spreads 2 resolve")
             .DeactivateOnExit<StrangeSeeds>();
         if (_config.EnableSeedPrediction)
             seeds.DeactivateOnExit<TendrilsOfTerrorBait>();
-        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x70u, 2.2f, comp => comp.AOEs.Count != 0, $"Tendrils 1 appear");
+        var tendrils = ComponentCondition<TendrilsOfTerror>(id + 0x70u, 2.2f, comp => comp.AOEs.Count != 0, Loc.FDeferred("Tendrils 1 appear"));
         if (_config.EnableSeedPrediction)
             tendrils.DeactivateOnExit<TendrilsOfTerrorPrediction>();
-        ComponentCondition<TendrilsOfTerror>(id + 0x80u, 3f, comp => comp.AOEs.Count == 0, $"Stoneringer 2 + Tendrils 2 resolve")
+        ComponentCondition<TendrilsOfTerror>(id + 0x80u, 3f, comp => comp.AOEs.Count == 0, Loc.FDeferred("Stoneringer 2 + Tendrils 2 resolve"))
             .DeactivateOnExit<BrutalSwing>()
             .DeactivateOnExit<TendrilsOfTerror>();
     }

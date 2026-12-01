@@ -33,7 +33,7 @@ class RubyGlow3(BossModule module) : RubyGlowCommon(module, (uint)AID.RubyReflec
             var safeWaymark = safe < 4 ? WaymarkForQuadrant(safe) : Waymark.Count;
             if (safeWaymark != Waymark.Count)
             {
-                hints.Add($"Safespot for third: {safeWaymark}");
+                hints.Add(Loc.F("Safespot for third: {0}", safeWaymark));
             }
         }
     }

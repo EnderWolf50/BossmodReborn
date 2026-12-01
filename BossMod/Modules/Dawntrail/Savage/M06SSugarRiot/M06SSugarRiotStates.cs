@@ -79,7 +79,7 @@ sealed class M06SSugarRiotStates : StateMachineBuilder
         {
             var offset = id + 0x20u + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? 23.4f : 3f;
-            var desc = $"Circle AOEs {i}";
+            var desc = Loc.FDeferred("Circle AOEs {0}", i);
             var casts = i * 5;
             var cond = ComponentCondition<SprayPain1>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 6)

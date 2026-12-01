@@ -207,7 +207,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
     {
         if (Module.PrimaryActor.FindStatus((uint)SID.MagitekField) != null)
         {
-            hints.Add($"{Module.PrimaryActor.Name} will reflect all magic damage!");
+            hints.Add(Loc.F("{0} will reflect all magic damage!", Module.PrimaryActor.Name));
         }
     }
 

@@ -137,7 +137,7 @@ sealed class Esuna(BossModule module) : BossComponent(module)
         if (_affected.Contains(actor))
             hints.Add("Use Esuna on yourself.");
         if (loashkana != null && _affected.Contains(loashkana))
-            hints.Add($"Use Esuna on {loashkana.Name}!");
+            hints.Add(Loc.F("Use Esuna on {0}!", loashkana.Name));
     }
 
     public override void AddAIHints(int slot, Actor actor, PartyRolesConfig.Assignment assignment, AIHints hints)

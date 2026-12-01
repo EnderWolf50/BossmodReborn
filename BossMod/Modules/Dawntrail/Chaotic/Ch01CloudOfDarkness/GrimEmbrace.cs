@@ -29,7 +29,7 @@ sealed class GrimEmbraceBait(BossModule module) : Components.GenericBaitAway(mod
     {
         ref var s = ref _states[slot];
         if (s.Shape != null && s.Activation != default)
-            hints.Add($"Dodge {(s.Shape == _shapeForward ? "backward" : "forward")} in {Math.Max(0d, (s.Activation - WorldState.CurrentTime).TotalSeconds):f1}s", false);
+            hints.Add(Loc.F("Dodge {0} in {1:f1}s", (s.Shape == _shapeForward ? Loc.T("backward") : Loc.T("forward")), Math.Max(0d, (s.Activation - WorldState.CurrentTime).TotalSeconds)), false);
         base.AddHints(slot, actor, hints);
     }
 

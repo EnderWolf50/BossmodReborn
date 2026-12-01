@@ -44,7 +44,7 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i * 6;
-            var condition = ComponentCondition<Unseal>(offset, i == 1 ? delay : 3.2f, comp => comp.NumCasts >= casts, $"Baited tankbusters {i}")
+            var condition = ComponentCondition<Unseal>(offset, i == 1 ? delay : 3.2f, comp => comp.NumCasts >= casts, Loc.FDeferred("Baited tankbusters {0}", i))
                 .SetHint(StateMachine.StateHint.Tankbuster);
             if (i == 1)
             {
@@ -65,7 +65,7 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i * 3;
-            var condition = ComponentCondition<AssassinsDagger>(offset, i == 1 ? delay : 2f, comp => comp.NumCasts == casts, $"Line AOEs {i}");
+            var condition = ComponentCondition<AssassinsDagger>(offset, i == 1 ? delay : 2f, comp => comp.NumCasts == casts, Loc.FDeferred("Line AOEs {0}", i));
             if (i == 1)
             {
                 condition
@@ -83,7 +83,7 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i * 3;
-            var condition = ComponentCondition<AssassinsDagger>(offset, 2f, comp => comp.NumCasts == casts, $"Line AOEs {i}");
+            var condition = ComponentCondition<AssassinsDagger>(offset, 2f, comp => comp.NumCasts == casts, Loc.FDeferred("Line AOEs {0}", i));
             if (i == 9)
             {
                 condition
@@ -110,7 +110,7 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var casts = i * 6 - 6;
-            var condition = ComponentCondition<Unseal>(offset, i == 2 ? 6.2f : 3.2f, comp => comp.NumCasts >= casts, $"Baited tankbusters {i}")
+            var condition = ComponentCondition<Unseal>(offset, i == 2 ? 6.2f : 3.2f, comp => comp.NumCasts >= casts, Loc.FDeferred("Baited tankbusters {0}", i))
                 .SetHint(StateMachine.StateHint.Tankbuster);
             if (i == 3)
             {
@@ -186,13 +186,13 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
             if (i is 1 or 5 or 9)
             {
                 var aoeNum = i == 1 ? "1" : i == 5 ? "2" : "3";
-                return $"Outside AOE {aoeNum}";
+                return Loc.FDeferred("Outside AOE {0}", aoeNum);
             }
             else if (i is 3 or 7 or 11)
             {
                 var stackNum = i == 3 ? "1" : i == 7 ? "2" : "3";
                 var squareNum = i == 3 ? "2" : i == 7 ? "5" : "8";
-                return $"Stack {stackNum} + square AOE {squareNum}";
+                return Loc.FDeferred("Stack {0} + square AOE {1}", stackNum, squareNum);
             }
             else
             {
@@ -205,7 +205,7 @@ sealed class FTB4MagitaurStates : StateMachineBuilder
                     10 => "7",
                     _ => "9"
                 };
-                return $"Square AOE {squareNum}";
+                return Loc.FDeferred("Square AOE {0}", squareNum);
             }
         }
         for (var i = 1; i <= 12; ++i)

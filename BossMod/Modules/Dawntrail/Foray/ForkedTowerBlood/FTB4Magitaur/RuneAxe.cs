@@ -97,7 +97,7 @@ sealed class RuneAxeStatus(BossModule module) : BossComponent(module)
     {
         if (numStatuses > 7)
         {
-            hints.Add($"Too many targets, mechanic potentially unsolveable!");
+            hints.Add(Loc.F("Too many targets, mechanic potentially unsolveable!"));
         }
     }
 }

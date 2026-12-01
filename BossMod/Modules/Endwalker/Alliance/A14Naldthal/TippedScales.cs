@@ -53,9 +53,9 @@ class TippedScales(BossModule module) : Components.GenericAOEs(module, (uint)AID
         }
 
         if (Math.Abs(westWeight - eastWeight) < 3)
-            hints.Add($"Suggestion: Stay! (Total weight west: {westWeight}, total weight east: {eastWeight})");
+            hints.Add(Loc.F("Suggestion: Stay! (Total weight west: {0}, total weight east: {1})", westWeight, eastWeight));
         else
-            hints.Add($"Suggestion: Move {(westWeight > eastWeight ? "east" : "west")!} (Total weight west: {westWeight}, total weight east: {eastWeight})");
+            hints.Add(Loc.F("Suggestion: Move {0} (Total weight west: {1}, total weight east: {2})", (westWeight > eastWeight ? Loc.T("east") : Loc.T("west"))!, westWeight, eastWeight));
     }
 
     public override void OnStatusGain(Actor actor, ActorStatus status)

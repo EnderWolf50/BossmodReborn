@@ -179,7 +179,7 @@ sealed class Aetherblight(BossModule module) : Components.GenericAOEs(module)
         var count = Hints.Count;
         if (count > 0)
         {
-            var sb = new StringBuilder("Order: ", 7 + 4 * (count - 1) + count * 5);
+            var sb = new StringBuilder(Loc.T("Order: "), 7 + 4 * (count - 1) + count * 5);
             var ord = CollectionsMarshal.AsSpan(Hints);
             for (var i = 0; i < count; ++i)
             {

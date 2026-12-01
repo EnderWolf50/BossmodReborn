@@ -53,7 +53,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
     {
         if (Module.PrimaryActor.FindStatus((uint)SID.Mimicry) != null)
         {
-            hints.Add($"Do no damage!");
+            hints.Add(Loc.F("Do no damage!"));
         }
         if (Module.PrimaryActor.FindStatus((uint)SID.CriticalStrikes) != null)
         {
@@ -66,7 +66,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"For this fight Diamondback, Exuviation, Flying Sardine and a healing\nability (preferably Pom Cure with healer mimicry) are mandatory.\nEerie Soundwave is also recommended.");
+        hints.Add(Loc.F("For this fight Diamondback, Exuviation, Flying Sardine and a healing\nability (preferably Pom Cure with healer mimicry) are mandatory.\nEerie Soundwave is also recommended."));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)

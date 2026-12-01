@@ -258,7 +258,7 @@ sealed class M08SHowlingBladeStates : StateMachineBuilder
         {
             var offset = id + 0x20u + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? 1.4f : 2f;
-            var desc = $"Halfroom cleave {i}";
+            var desc = Loc.FDeferred("Halfroom cleave {0}", i);
             var casts = i;
             var cond = ComponentCondition<MoonbeamsBite>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 4)
@@ -354,7 +354,7 @@ sealed class M08SHowlingBladeStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? delay : 7.1f;
-            var desc = $"Baits {i} resolve";
+            var desc = Loc.FDeferred("Baits {0} resolve", i);
             var casts = i;
             var cond = ComponentCondition<TwofoldTempestRect>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 1)
@@ -382,7 +382,7 @@ sealed class M08SHowlingBladeStates : StateMachineBuilder
         {
             var offset = id + (uint)((i - 1) * 0x10u);
             var time = i == 1 ? delay : 4.4f;
-            var desc = $"Rotation {i}";
+            var desc = Loc.FDeferred("Rotation {0}", i);
             var casts = i;
             var cond = ComponentCondition<ChampionsCircuit>(offset, time, comp => comp.NumCasts == casts, desc);
             if (i == 1)
@@ -421,7 +421,7 @@ sealed class M08SHowlingBladeStates : StateMachineBuilder
             var cast8Id = id + 0x20u + phaseOffset;
             var platformId = id + 0x30u + phaseOffset;
             var casts = i + 1;
-            var cond = ComponentCondition<HowlingEight>(cast1Id, i == 0 ? delay : 9.3f, comp => comp.NumCasts == casts, $"Tower {casts} cast 1");
+            var cond = ComponentCondition<HowlingEight>(cast1Id, i == 0 ? delay : 9.3f, comp => comp.NumCasts == casts, Loc.FDeferred("Tower {0} cast 1", casts));
             if (i == 0)
             {
                 cond
@@ -429,7 +429,7 @@ sealed class M08SHowlingBladeStates : StateMachineBuilder
                 .ActivateOnEnter<Mooncleaver2>()
                 .DeactivateOnEnter<LamentOfTheCloseDistant>();
             }
-            ComponentCondition<HowlingEight>(cast8Id, 6f, comp => comp.Towers.Count == 0, $"Tower {casts} cast 8")
+            ComponentCondition<HowlingEight>(cast8Id, 6f, comp => comp.Towers.Count == 0, Loc.FDeferred("Tower {0} cast 8", casts))
                 .SetHint(StateMachine.StateHint.Raidwide);
             if (i < 4)
                 ComponentCondition<Mooncleaver2>(platformId, 4.4f, comp => comp.NumCasts == casts, "Destroy platform");

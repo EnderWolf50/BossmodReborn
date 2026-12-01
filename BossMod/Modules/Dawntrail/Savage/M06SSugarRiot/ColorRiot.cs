@@ -24,7 +24,7 @@ sealed class ColorRiot(BossModule module) : Components.GenericBaitAway(module, d
     public override void AddGlobalHints(GlobalHints hints)
     {
         if (warmClose != null)
-            hints.Add($"Proximity tankbusters");
+            hints.Add(Loc.F("Proximity tankbusters"));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)

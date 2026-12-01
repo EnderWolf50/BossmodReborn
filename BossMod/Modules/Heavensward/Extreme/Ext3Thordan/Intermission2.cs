@@ -38,7 +38,7 @@ sealed class SwordShieldOfTheHeavens(BossModule module) : BossComponent(module)
         var focus = _adds.Find(a => a.buff == Buff.Sword);
         if (focus.actor != null)
         {
-            hints.Add($"Focus on {focus.actor.Name}!");
+            hints.Add(Loc.F("Focus on {0}!", focus.actor.Name));
         }
     }
 

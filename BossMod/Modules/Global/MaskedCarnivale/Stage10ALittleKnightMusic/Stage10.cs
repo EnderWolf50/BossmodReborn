@@ -34,12 +34,12 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"{Module.PrimaryActor.Name} will cast King's Will during the fight. Interrupt it with\nFlying Sardine or he will become stronger each time. After 3 casts he\nstarts using the interruptible enrage Black Nebula.");
+        hints.Add(Loc.F("{0} will cast King's Will during the fight. Interrupt it with\nFlying Sardine or he will become stronger each time. After 3 casts he\nstarts using the interruptible enrage Black Nebula.", Module.PrimaryActor.Name));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)
     {
-        hints.Add($"Requirement for achievement: Let {Module.PrimaryActor.Name} cast King's Will 3 times.", false);
+        hints.Add(Loc.F("Requirement for achievement: Let {0} cast King's Will 3 times.", Module.PrimaryActor.Name), false);
     }
 }
 

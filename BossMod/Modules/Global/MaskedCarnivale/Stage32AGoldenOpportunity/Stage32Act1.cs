@@ -103,7 +103,7 @@ sealed class Hints2(BossModule module) : BossComponent(module)
     {
         if (actor.FindStatus((uint)SID.Electrocution) != null)
         {
-            hints.Add($"Cleanse Electrocution!");
+            hints.Add(Loc.F("Cleanse Electrocution!"));
         }
         if (actor.FindStatus((uint)SID.Heavy) != null)
         {
@@ -132,7 +132,7 @@ sealed class Hints(BossModule module) : BossComponent(module)
 {
     public override void AddGlobalHints(GlobalHints hints)
     {
-        hints.Add($"For this fight The Ram's Voice, Ultravibration, Diamondback,\nExuviation, Flying Sardine, Loom, a physical dmg ability and a healing\nability (preferably Pom Cure with healer mimicry) are mandatory.");
+        hints.Add(Loc.F("For this fight The Ram's Voice, Ultravibration, Diamondback,\nExuviation, Flying Sardine, Loom, a physical dmg ability and a healing\nability (preferably Pom Cure with healer mimicry) are mandatory."));
     }
 
     public override void AddHints(int slot, Actor actor, TextHints hints)
